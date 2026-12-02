@@ -258,11 +258,11 @@
   .filter-status { color: var(--mid); font-size: .8rem; }
   @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
   @media (max-width: 700px) { .zone-sub { padding-left: 2rem; padding-right: 2rem; } }
-</style>
+:root{--paper:#f6f8fb;--ink:#122038;--accent:#174d70;--mid:#47566a;--rule:#d7e0e9}body::before{display:none}body{font-weight:400}header{padding-top:2.5rem;padding-bottom:2rem}.intro{gap:1rem}.tags{margin-left:0}.card{border-radius:14px;padding:1.4rem}.card p{font-size:.95rem;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}.card-badge{background:#174d70}.pitch,.selected{padding:3rem max(2rem,7vw)}.pitch{background:linear-gradient(125deg,#102039,#1c4158);color:white;display:grid;grid-template-columns:2fr 1fr;gap:3rem}.pitch h2{font-family:'DM Serif Display',serif;font-size:clamp(2rem,4vw,3.7rem);line-height:1.1;margin:.8rem 0 1rem}.pitch p{color:#e0e9f2}.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}.actions a{padding:.75rem 1rem;border-radius:8px;background:white;color:#102039;text-decoration:none;font-weight:500}.proof{display:grid;align-content:center;gap:.2rem;border-left:1px solid #a9bdce;padding-left:2rem}.proof strong{font-size:2rem}.proof span{font-size:.9rem;margin-bottom:1rem}.selected h2{margin-bottom:1.5rem}.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}.feature-grid a{display:block;border:1px solid var(--rule);background:white;border-radius:14px;padding:1.4rem;color:inherit;text-decoration:none;transition:transform .2s,box-shadow .2s}.feature-grid a:hover{transform:translateY(-4px);box-shadow:0 10px 25px #12203815}.feature-grid p{font-size:.9rem;color:var(--mid)}.detail{display:none;background:white;border:1px solid var(--rule);border-radius:14px;padding:2rem;margin:2rem auto;max-width:min(900px,92vw);scroll-margin-top:2rem}.detail:target{display:block;animation:fadeUp .3s ease both}.detail p{margin:1rem 0}.skip{position:absolute;left:1rem;top:-5rem;z-index:99;background:white;padding:.75rem}.skip:focus{top:1rem}@media(max-width:900px){.pitch{grid-template-columns:1fr;gap:1rem}.proof{border-left:0;border-top:1px solid #a9bdce;padding:1rem 0 0}.feature-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:550px){.feature-grid{grid-template-columns:1fr}.pitch,.selected,.projects{padding-left:1.25rem;padding-right:1.25rem}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}</style>
 </head>
 <body>
 
-<header>
+<a class="skip" href="#catalog">Skip to projects</a><header>
   <div>
     <p class="header-label">Portfolio - Engineering, Research &amp; Data Science</p>
     <h1>Brandon<br><em>Duplantier</em></h1>
@@ -280,7 +280,7 @@
       <a href="resume.pdf" target="_blank">Resume (PDF)</a>
     </p>
   </div>
-</header>
+</header><section class="pitch"><div><p>AVAILABLE FOR REMOTE OPPORTUNITIES · DAYTON, OHIO</p><h2>Turning complex problems into tested software and actionable data.</h2><p>Independent engineering, client analytics and computational biology. Explore practical evidence, technical decisions and validation.</p><div class="actions"><a href="resume.pdf">View resume</a><a href="#selected">Explore work</a><a href="mailto:brandon.duplantier@gmail.com">Contact me</a></div></div><div class="proof"><strong>8 years</strong><span>Client analytics since 2018</span><strong>28,510</strong><span>Adults in mortality analysis</span><strong>365</strong><span>Controller tests reported Nov 30</span></div></section><section class="selected" id="selected"><h2>Selected work</h2><div class="feature-grid"><a href="case-study-qsar.html"><h3>Search and rescue systems</h3><p>Operational integration and privacy-aware engineering.</p></a><a href="case-study-alterations.html"><h3>Long-term client analytics</h3><p>Reporting, attribution and business decisions.</p></a><a href="case-study-genomic-ai.html"><h3>Genomic model evaluation</h3><p>Controlled comparisons and transparent findings.</p></a><a href="#controller"><h3>Accessible controller software</h3><p>Windows input pipeline and release validation.</p></a></div></section>
 
 <div class="intro">
   <p class="intro-text">
@@ -289,7 +289,7 @@
   <nav class="portfolio-nav" aria-label="Portfolio sections"><a href="#engineering">Software engineering</a><a href="#development">Product development</a><a href="#research">Computational biology</a><a href="#client-work">Client and healthcare analytics</a><a href="#foundations">Foundations</a></nav>
   <p class="filter-label" id="filter-label">Filter by skill</p>
   <div class="tags" role="group" aria-labelledby="filter-label">
-    <button type="button" class="tag tag-all" data-filter="all" aria-pressed="true">All Projects</button>
+    <button type="button" class="tag" data-filter="testing" aria-pressed="false">Software QA</button><button type="button" class="tag" data-filter="mobile" aria-pressed="false">Mobile</button><button type="button" class="tag" data-filter="csharp" aria-pressed="false">C# / .NET</button><button type="button" class="tag" data-filter="simulation" aria-pressed="false">Simulation</button><button type="button" class="tag tag-all" data-filter="all" aria-pressed="true">All Projects</button>
     <button type="button" class="tag" data-filter="longevity" aria-pressed="false">Longevity</button>
     <button type="button" class="tag" data-filter="bioinformatics" aria-pressed="false">Bioinformatics</button>
     <button type="button" class="tag" data-filter="python" aria-pressed="false">Python</button>
@@ -307,14 +307,14 @@
   <p id="filter-status" class="filter-status" role="status" aria-live="polite">Showing all projects</p>
 </div>
 
-<div class="zone" id="engineering">
+<div id="catalog"></div><div class="zone" id="engineering">
   <div class="section-header">
     <h2>Software Engineering</h2>
   </div>
   <p class="zone-sub">Web applications I designed, deployed, and continue to maintain for real users.</p>
   <div class="projects">
 
-<a class="card" href="https://loadout-oracle.onrender.com" data-tags="flask python" target="_blank">
+<a class="card" href="#evidence-1" data-tags="flask python">
     <div class="card-top">
       <span class="card-type">Flask - Python - OAuth 2.0 - REST API</span>
       <span class="card-badge">Shipped</span>
@@ -330,7 +330,7 @@
     </div>
   </a>
 
-<a class="card" href="https://craftpath.onrender.com" data-tags="flask python" target="_blank">
+<a class="card" href="#evidence-2" data-tags="flask python">
     <div class="card-top">
       <span class="card-type">Flask - Python - REST API - Cloud Deploy</span>
       <span class="card-badge">Shipped</span>
@@ -426,14 +426,14 @@
   </div>
 </div>
 
-<div class="zone" id="research">
+<div class="zone" id="new-work"><div class="section-header"><h2>Engineering and validation labs</h2></div><div class="projects"><a class="card" href="#controller" data-tags="csharp testing operational"><span class="card-type">C# / .NET · QA</span><h3>Accessible Windows controller software</h3><p>One-handed controller and mouse input mapping, configurable response curves, diagnostics and safe release of held inputs.</p><div class="card-footer">Repository baseline November 30: 365 tests passed; one- and eight-hour endurance runs passed. Physical hardware behavior and latency remain unverified.</div></a><a class="card" href="#new-normal" data-tags="mobile testing operational"><span class="card-type">Android · Product engineering</span><h3>New Normal Android</h3><p>Local-first fitness and nutrition records, measured recipe portions, historical nutrition snapshots and encrypted backups.</p><div class="card-footer">Private 8.3.3 release reports Android 14–16 acceptance matrix passed. Physical device and external service validation remain outstanding.</div></a><a class="card" href="#simulation" data-tags="python testing simulation"><span class="card-type">Python · Simulation · QA</span><h3>Warframe mechanics research</h3><p>Reproducible model separating documented mechanics, assumptions and measured behavior; versioned references and machine-readable validation.</p><div class="card-footer">Original model includes 271 unit tests. Formula checks are not proof of in-game performance.</div></a><a class="card" href="#comparison" data-tags="python sql testing operational simulation"><span class="card-type">Python · SQLite · Data quality</span><h3>Configuration comparison laboratory</h3><p>Manually reviewed reference metadata and configuration imports with duplicate detection, provenance and shared evaluation scenarios.</p><div class="card-footer">245 reference metadata records reported November 29; no inferred configurations or unauthorized training exports.</div></a></div></div><div class="zone" id="research">
   <div class="section-header">
     <h2>Longevity and Aging Analytics</h2>
   </div>
   <p class="zone-sub">Independent research using public health and biological data to study how aging can be measured, what it predicts, and where the evidence is still limited.</p>
   <div class="projects">
 
-<a class="card featured" href="https://brandon-aging-clock.streamlit.app/" data-tags="longevity python ml bioinformatics" target="_blank">
+<a class="card featured" href="#evidence-3" data-tags="longevity python ml bioinformatics">
     <div class="card-top">
       <span class="card-type">Streamlit - Live demo - Bioinformatics</span>
       <span class="card-badge">Live</span>
@@ -448,7 +448,7 @@
     </div>
   </a>
 
-<a class="card featured" href="https://nhanes-phenoage-ojehtwzrwtgcich4ehcxvu.streamlit.app/" data-tags="longevity python ml bioinformatics healthcare" target="_blank">
+<a class="card featured" href="#evidence-4" data-tags="longevity python ml bioinformatics healthcare">
     <div class="card-top">
       <span class="card-type">Streamlit - Survival analysis - Bioinformatics</span>
       <span class="card-badge">Live</span>
@@ -464,7 +464,7 @@
     </div>
   </a>
 
-<a class="card featured" href="https://rnaseq-aging-de-jpkkcc38svluidpwzw3gag.streamlit.app/" data-tags="longevity python bioinformatics" target="_blank">
+<a class="card featured" href="#evidence-5" data-tags="longevity python bioinformatics">
     <div class="card-top">
       <span class="card-type">Streamlit - DESeq2 - Bioinformatics</span>
       <span class="card-badge">Live</span>
@@ -480,7 +480,7 @@
     </div>
   </a>
 
-<a class="card featured" href="https://longevity-evidence-explorer-puhhzncbka5z6vyox8mhzx.streamlit.app/" data-tags="longevity python bioinformatics" target="_blank">
+<a class="card featured" href="#evidence-6" data-tags="longevity python bioinformatics">
     <div class="card-top">
       <span class="card-type">Streamlit - Evidence grading - PubMed</span>
       <span class="card-badge">Live</span>
@@ -495,7 +495,7 @@
     </div>
   </a>
 
-<a class="card featured" href="https://github.com/brandonduplantier-juice/aging-clock" data-tags="longevity python ml bioinformatics" target="_blank">
+<a class="card featured" href="#evidence-7" data-tags="longevity python ml bioinformatics">
     <div class="card-top">
       <span class="card-type">Python - scikit-learn - Bioinformatics</span>
       <span class="card-badge">Repo</span>
@@ -511,7 +511,7 @@
     </div>
   </a>
 
-<a class="card featured" href="https://brandon-single-cell-aging.streamlit.app/" data-tags="longevity python bioinformatics" target="_blank">
+<a class="card featured" href="#evidence-8" data-tags="longevity python bioinformatics">
     <div class="card-top">
       <span class="card-type">Python - pydeseq2 - Bioinformatics</span>
       <span class="card-badge">Live</span>
@@ -614,7 +614,7 @@
       <span class="pill">ROC / AUC</span>
     </div>
   </div>
-<a class="card" href="https://github.com/brandonduplantier-juice/python-portfolio/tree/main/HR-Attrition-PowerBI" data-tags="power-bi python dax" target="_blank">
+<a class="card" href="#evidence-9" data-tags="power-bi python dax">
     <div class="card-top">
       <span class="card-type">Python - Power BI - HR Analytics</span>
     </div>
@@ -629,7 +629,7 @@
     </div>
   </a>
 
-<a class="card" href="https://github.com/brandonduplantier-juice/python-portfolio" data-tags="python sql pipelines" target="_blank">
+<a class="card" href="#evidence-10" data-tags="python sql pipelines">
     <div class="card-top">
       <span class="card-type">Python - Google Places API - Production</span>
     </div>
@@ -656,7 +656,7 @@
   <p class="zone-sub">Database analysis, dashboards, and earlier coursework that shows how my technical skills developed over time.</p>
   <div class="projects">
 
-<a class="card" href="https://github.com/brandonduplantier-juice/python-portfolio/tree/main/SQL-Analytics-Portfolio" data-tags="sql" target="_blank">
+<a class="card" href="#evidence-11" data-tags="sql">
     <div class="card-top">
       <span class="card-type">SQL - Multi-Domain Analysis</span>
     </div>
@@ -671,7 +671,7 @@
     </div>
   </a>
 
-<a class="card" href="https://public.tableau.com/views/global_happiness_dashboard/GlobalHappinessDashboard2019" data-tags="tableau python" target="_blank">
+<a class="card" href="#evidence-12" data-tags="tableau python">
     <div class="card-top">
       <span class="card-type">Tableau - Global Analytics</span>
     </div>
@@ -685,7 +685,7 @@
     </div>
   </a>
 
-<a class="card" href="https://github.com/brandonduplantier-juice/python-portfolio/tree/main/Grammys%20-%20Website%20Analytics%20Project" data-tags="python" target="_blank">
+<a class="card" href="#evidence-13" data-tags="python">
     <div class="card-top">
       <span class="card-type">Python - Analytics</span>
     </div>
@@ -699,7 +699,7 @@
     </div>
   </a>
 
-<a class="card" href="https://github.com/brandonduplantier-juice/python-portfolio/tree/main/LiveLab" data-tags="python" target="_blank">
+<a class="card" href="#evidence-14" data-tags="python">
     <div class="card-top">
       <span class="card-type">Python - Practice</span>
     </div>
@@ -712,7 +712,7 @@
     </div>
   </a>
 
-<a class="card" href="https://github.com/brandonduplantier-juice/python-portfolio/tree/main/SkillBuilder-01" data-tags="python" target="_blank">
+<a class="card" href="#evidence-15" data-tags="python">
     <div class="card-top">
       <span class="card-type">Python - Series</span>
     </div>
@@ -730,7 +730,206 @@
   </div>
 </div>
 
-<footer>
+<section aria-label="Project evidence"><article class="detail" id="evidence-1">
+    <div class="card-top">
+      <span class="card-type">Flask - Python - OAuth 2.0 - REST API</span>
+      <span class="card-badge">Shipped</span>
+    </div>
+    <h3>Loadout Oracle: Destiny 2 Loadout Sharing</h3>
+    <p>Loadout Oracle is a web application that lets Destiny 2 players share complete character setups with one link. It connects securely to a player's game account, retrieves live inventory data, and scores thousands of possible equipment combinations based on what the player is trying to build. The project also gave me experience maintaining a live application after launch. When an outside bot protection service started blocking legitimate traffic, I had to identify the cause and change the application so users could access it again.</p>
+    <div class="card-footer">
+      <span class="pill">Flask</span>
+      <span class="pill">Python</span>
+      <span class="pill">OAuth 2.0</span>
+      <span class="pill">Bungie API</span>
+      <span class="pill">Render</span>
+    </div>
+  <p><a href="https://loadout-oracle.onrender.com">Open original project or evidence</a></p><p><a href="#catalog">Back to catalog</a></p></article><article class="detail" id="evidence-2">
+    <div class="card-top">
+      <span class="card-type">Flask - Python - REST API - Cloud Deploy</span>
+      <span class="card-badge">Shipped</span>
+    </div>
+    <h3>CraftPath: Path of Exile 2 Optimizer</h3>
+    <p>CraftPath helps players make better decisions in a game where crafting an item can involve a large number of possible outcomes. The application calculates the odds of those outcomes and helps users compare their options before spending valuable resources. It is available as a browser application and as a downloadable version that uses live market prices. Building the calculation engine was only part of the work. I also had to manage releases, maintain versioned downloads, publish the repository, and make sure both versions stayed usable as the project changed.</p>
+    <div class="card-footer">
+      <span class="pill">Flask</span>
+      <span class="pill">Python</span>
+      <span class="pill">REST API</span>
+      <span class="pill">Render</span>
+      <span class="pill">GitHub CLI</span>
+    </div>
+  <p><a href="https://craftpath.onrender.com">Open original project or evidence</a></p><p><a href="#catalog">Back to catalog</a></p></article><article class="detail" id="evidence-3">
+    <div class="card-top">
+      <span class="card-type">Streamlit - Live demo - Bioinformatics</span>
+      <span class="card-badge">Live</span>
+    </div>
+    <h3>Interactive Biological Age Dashboard</h3>
+    <p>The age of your body can differ from the number of years since you were born. This dashboard estimates biological age from a blood sample and shows which measurements are driving the prediction. Users can move a slider and watch the estimated age change in real time. On people the model had not seen during training, its predictions were off by about 5.7 years on average. On a completely separate group of 689 people, the error was 6.4 years. That second result matters more because it shows how the model performed on data that played no role in building it, so it is the result I lead with.</p>
+    <div class="card-footer">
+      <span class="pill">Streamlit</span>
+      <span class="pill">Python</span>
+      <span class="pill">scikit-learn</span>
+      <span class="pill">Bioinformatics</span>
+    </div>
+  <p><a href="https://brandon-aging-clock.streamlit.app/">Open original project or evidence</a></p><p><a href="#catalog">Back to catalog</a></p></article><article class="detail" id="evidence-4">
+    <div class="card-top">
+      <span class="card-type">Streamlit - Survival analysis - Bioinformatics</span>
+      <span class="card-badge">Live</span>
+    </div>
+    <h3>Biological Age and Mortality Dashboard</h3>
+    <p>This project asks whether a body that appears older than its actual age is also at greater risk of dying. I tested that question using data from 28,510 adults in the United States who were followed by the government for as long as 19 years. The biological age estimate uses nine routine blood measurements available through a standard laboratory panel. Each additional year of biological age was associated with about a 4.4 percent higher mortality hazard (hazard ratio 1.044). Biological age also predicted survival better than chronological age alone. The dashboard lets users filter the population by age and sex and compare the survival curves directly.</p>
+    <div class="card-footer">
+      <span class="pill">Streamlit</span>
+      <span class="pill">lifelines</span>
+      <span class="pill">Cox PH</span>
+      <span class="pill">Kaplan-Meier</span>
+      <span class="pill">Bioinformatics</span>
+    </div>
+  <p><a href="https://nhanes-phenoage-ojehtwzrwtgcich4ehcxvu.streamlit.app/">Open original project or evidence</a></p><p><a href="#catalog">Back to catalog</a></p></article><article class="detail" id="evidence-5">
+    <div class="card-top">
+      <span class="card-type">Streamlit - DESeq2 - Bioinformatics</span>
+      <span class="card-badge">Live</span>
+    </div>
+    <h3>RNA Sequencing Aging Explorer</h3>
+    <p>This project looks at which genes behave differently in older brain tissue compared with younger brain tissue. I found 119 genes whose activity changed reliably with age. Many of the strongest changes involved the material that insulates nerve fibers and helps signals move through the brain. The interactive explorer lets users search for any gene and see how its activity changed between the two groups. It also provides a plain language explanation of the gene's function using information pulled from the national genetics database.</p>
+    <div class="card-footer">
+      <span class="pill">Streamlit</span>
+      <span class="pill">DESeq2</span>
+      <span class="pill">pydeseq2</span>
+      <span class="pill">Plotly</span>
+      <span class="pill">Bioinformatics</span>
+    </div>
+  <p><a href="https://rnaseq-aging-de-jpkkcc38svluidpwzw3gag.streamlit.app/">Open original project or evidence</a></p><p><a href="#catalog">Back to catalog</a></p></article><article class="detail" id="evidence-6">
+    <div class="card-top">
+      <span class="card-type">Streamlit - Evidence grading - PubMed</span>
+      <span class="card-badge">Live</span>
+    </div>
+    <h3>Longevity Intervention Evidence Explorer</h3>
+    <p>Claims about supplements, diets, and fasting are everywhere, but the amount of attention an idea receives is not the same as the amount of evidence behind it. This tool grades longevity interventions using the same six criteria for every claim. It shows what has been tested in cells, animals, and humans, then compares the strength of that research with the intervention's popularity. Nothing receives the highest possible grade because that grade requires strong human research that follows people across an entire lifetime. No such study exists yet. Every score links back to the published research so users can review the evidence for themselves.</p>
+    <div class="card-footer">
+      <span class="pill">Streamlit</span>
+      <span class="pill">Plotly</span>
+      <span class="pill">Evidence grading</span>
+      <span class="pill">PubMed API</span>
+    </div>
+  <p><a href="https://longevity-evidence-explorer-puhhzncbka5z6vyox8mhzx.streamlit.app/">Open original project or evidence</a></p><p><a href="#catalog">Back to catalog</a></p></article><article class="detail" id="evidence-7">
+    <div class="card-top">
+      <span class="card-type">Python - scikit-learn - Bioinformatics</span>
+      <span class="card-badge">Repo</span>
+    </div>
+    <h3>DNA Methylation Aging Clock</h3>
+    <p>This is the modeling work behind the interactive aging clock. The project starts with roughly 450,000 chemical markers measured along the DNA of 656 people. The model narrows those markers down to 176 that are most useful for predicting age. On a completely separate group of 689 people, the average error was 6.4 years; on the held out portion of the training data it was 5.7 years. The separate group is the result that matters, because that data played no role in building the model. As an additional check, many of the markers selected by the model overlap with markers used by an established published aging clock. That overlap suggests the model identified a meaningful biological signal instead of only fitting patterns that were unique to its training data.</p>
+    <div class="card-footer">
+      <span class="pill">Python</span>
+      <span class="pill">scikit-learn</span>
+      <span class="pill">Elastic Net</span>
+      <span class="pill">pandas</span>
+      <span class="pill">Bioinformatics</span>
+    </div>
+  <p><a href="https://github.com/brandonduplantier-juice/aging-clock">Open original project or evidence</a></p><p><a href="#catalog">Back to catalog</a></p></article><article class="detail" id="evidence-8">
+    <div class="card-top">
+      <span class="card-type">Python - pydeseq2 - Bioinformatics</span>
+      <span class="card-badge">Live</span>
+    </div>
+    <h3>Single Cell Aging Pathway Analysis</h3>
+    <p>Aging does not affect every part of the body in the same way. It can even affect different cell types inside the same organ differently. This project examines mouse lung tissue one cell type at a time and compares age related changes across 11 cell types. The main methodological decision is just as important as the biological result. Individual cells from the same animal are not independent observations. Treating them as if they came from separate animals can make weak patterns appear statistically significant. This analysis groups the cells by animal and treats each animal as the unit of comparison, which avoids that mistake.</p>
+    <div class="card-footer">
+      <span class="pill">Python</span>
+      <span class="pill">pydeseq2</span>
+      <span class="pill">AnnData</span>
+      <span class="pill">Pseudobulk</span>
+      <span class="pill">Bioinformatics</span>
+    </div>
+  <p><a href="https://brandon-single-cell-aging.streamlit.app/">Open original project or evidence</a></p><p><a href="#catalog">Back to catalog</a></p></article><article class="detail" id="evidence-9">
+    <div class="card-top">
+      <span class="card-type">Python - Power BI - HR Analytics</span>
+    </div>
+    <h3>Employee Attrition Risk Dashboard</h3>
+    <p>This dashboard looks at which employees are most likely to leave and where turnover is creating the greatest risk. I scored each employee using eight factors commonly connected with attrition, including overtime, pay, job satisfaction, and time with the company. I then built an interactive dashboard so managers could filter the results by department and explore the factors behind each score. Sales and Marketing showed 28 percent turnover, which was 13 percentage points above the company's 15 percent target.</p>
+    <div class="card-footer">
+      <span class="pill">Python</span>
+      <span class="pill">Power BI</span>
+      <span class="pill">DAX</span>
+      <span class="pill">RANKX</span>
+      <span class="pill">HR Analytics</span>
+    </div>
+  <p><a href="https://github.com/brandonduplantier-juice/python-portfolio/tree/main/HR-Attrition-PowerBI">Open original project or evidence</a></p><p><a href="#catalog">Back to catalog</a></p></article><article class="detail" id="evidence-10">
+    <div class="card-top">
+      <span class="card-type">Python - Google Places API - Production</span>
+    </div>
+    <h3>Google Places Lead Sourcing Pipeline</h3>
+    <p>I built this tool to find potential clients for my own consulting practice. It runs daily, searches business listings across 1,037 cities in 38 states, and records the results in a spreadsheet that tracks outreach and follow up. The hardest part is not collecting the businesses. It is keeping the results clean. Nearby cities often return the same listings, so the pipeline has to recognize duplicate businesses and avoid counting them more than once. This is a production tool I use for my own work, not a practice exercise.</p>
+    <div class="card-footer">
+      <span class="pill">Python</span>
+      <span class="pill">REST APIs</span>
+      <span class="pill">Google Places API</span>
+      <span class="pill">Deduplication</span>
+      <span class="pill">Data Validation</span>
+      <span class="pill">Apps Script</span>
+      <span class="pill">Scheduled Jobs</span>
+    </div>
+  <p><a href="https://github.com/brandonduplantier-juice/python-portfolio">Open original project or evidence</a></p><p><a href="#catalog">Back to catalog</a></p></article><article class="detail" id="evidence-11">
+    <div class="card-top">
+      <span class="card-type">SQL - Multi-Domain Analysis</span>
+    </div>
+    <h3>SQL Analytics Portfolio</h3>
+    <p>This project answers six business questions across four databases and uses the SQL techniques an analyst works with regularly. The most useful finding came from a mobile game dataset. A group of 210 players generated 52 percent of all revenue while representing only 9 percent of the players who spent money. That level of concentration changes how a company should think about its customers, retention strategy, and the risks of relying on a small group for most of its revenue.</p>
+    <div class="card-footer">
+      <span class="pill">PostgreSQL</span>
+      <span class="pill">CTEs</span>
+      <span class="pill">Window Functions</span>
+      <span class="pill">CASE</span>
+      <span class="pill">DATE_TRUNC</span>
+    </div>
+  <p><a href="https://github.com/brandonduplantier-juice/python-portfolio/tree/main/SQL-Analytics-Portfolio">Open original project or evidence</a></p><p><a href="#catalog">Back to catalog</a></p></article><article class="detail" id="evidence-12">
+    <div class="card-top">
+      <span class="card-type">Tableau - Global Analytics</span>
+    </div>
+    <h3>Global Happiness Dashboard</h3>
+    <p>This Tableau dashboard explores reported happiness across 156 countries and compares it with national wealth. Users can select a country, examine its individual results, and use the trend line to see how much of the difference in happiness can be explained by income. The project was built to be explored interactively rather than read as a fixed report.</p>
+    <div class="card-footer">
+      <span class="pill">Tableau</span>
+      <span class="pill">Choropleth Map</span>
+      <span class="pill">Trend Line</span>
+      <span class="pill">Python Prep</span>
+    </div>
+  <p><a href="https://public.tableau.com/views/global_happiness_dashboard/GlobalHappinessDashboard2019">Open original project or evidence</a></p><p><a href="#catalog">Back to catalog</a></p></article><article class="detail" id="evidence-13">
+    <div class="card-top">
+      <span class="card-type">Python - Analytics</span>
+    </div>
+    <h3>Grammy Website Analytics</h3>
+    <p>This was one of my earlier analytics projects. It explores Grammy Awards data to look for patterns in who receives nominations and who wins. The analysis is straightforward, but the dataset gave me useful experience cleaning inconsistent information and turning it into charts that could answer a clear question. I keep it in the portfolio because it shows where I started and how my work has developed since then.</p>
+    <div class="card-footer">
+      <span class="pill">Python</span>
+      <span class="pill">Pandas</span>
+      <span class="pill">Matplotlib</span>
+      <span class="pill">Jupyter</span>
+    </div>
+  <p><a href="https://github.com/brandonduplantier-juice/python-portfolio/tree/main/Grammys%20-%20Website%20Analytics%20Project">Open original project or evidence</a></p><p><a href="#catalog">Back to catalog</a></p></article><article class="detail" id="evidence-14">
+    <div class="card-top">
+      <span class="card-type">Python - Practice</span>
+    </div>
+    <h3>Python LiveLab Exercises</h3>
+    <p>These are practice exercises from my coursework covering the fundamentals of working with data in Python. They include basic cleaning, transformation, analysis, and problem solving. I include them for completeness and to show the foundation behind the larger projects, not as one of the main portfolio highlights.</p>
+    <div class="card-footer">
+      <span class="pill">Python</span>
+      <span class="pill">Data Wrangling</span>
+      <span class="pill">Jupyter</span>
+    </div>
+  <p><a href="https://github.com/brandonduplantier-juice/python-portfolio/tree/main/LiveLab">Open original project or evidence</a></p><p><a href="#catalog">Back to catalog</a></p></article><article class="detail" id="evidence-15">
+    <div class="card-top">
+      <span class="card-type">Python - Series</span>
+    </div>
+    <h3>SkillBuilder Series</h3>
+    <p>This nine part coursework series moves from basic data cleaning into statistical analysis and visualization. The exercises use sales, retail, and bike sharing data to build each skill in sequence. I keep the series in the portfolio to show the progression from early practice work to the larger independent and client projects above.</p>
+    <div class="card-footer">
+      <span class="pill">Python</span>
+      <span class="pill">Pandas</span>
+      <span class="pill">NumPy</span>
+      <span class="pill">Seaborn</span>
+      <span class="pill">9 Projects</span>
+    </div>
+  <p><a href="https://github.com/brandonduplantier-juice/python-portfolio/tree/main/SkillBuilder-01">Open original project or evidence</a></p><p><a href="#catalog">Back to catalog</a></p></article><article class="detail" id="controller"><p>Private development · AI-assisted engineering</p><h2>Accessible Windows controller software</h2><h3>Problem and approach</h3><p>One-handed controller and mouse input mapping, configurable response curves, diagnostics and safe release of held inputs.</p><h3>Validation and limitations</h3><p>Repository baseline November 30: 365 tests passed; one- and eight-hour endurance runs passed. Physical hardware behavior and latency remain unverified.</p><p><a href="#catalog">Back to catalog</a></p></article><article class="detail" id="new-normal"><p>Private development · AI-assisted engineering</p><h2>New Normal Android</h2><h3>Problem and approach</h3><p>Local-first fitness and nutrition records, measured recipe portions, historical nutrition snapshots and encrypted backups.</p><h3>Validation and limitations</h3><p>Private 8.3.3 release reports Android 14–16 acceptance matrix passed. Physical device and external service validation remain outstanding.</p><p><a href="#catalog">Back to catalog</a></p></article><article class="detail" id="simulation"><p>Private development · AI-assisted engineering</p><h2>Warframe mechanics research</h2><h3>Problem and approach</h3><p>Reproducible model separating documented mechanics, assumptions and measured behavior; versioned references and machine-readable validation.</p><h3>Validation and limitations</h3><p>Original model includes 271 unit tests. Formula checks are not proof of in-game performance.</p><p><a href="#catalog">Back to catalog</a></p></article><article class="detail" id="comparison"><p>Private development · AI-assisted engineering</p><h2>Configuration comparison laboratory</h2><h3>Problem and approach</h3><p>Manually reviewed reference metadata and configuration imports with duplicate detection, provenance and shared evaluation scenarios.</p><h3>Validation and limitations</h3><p>245 reference metadata records reported November 29; no inferred configurations or unauthorized training exports.</p><p><a href="#catalog">Back to catalog</a></p></article></section><footer>
   <p>Brandon Duplantier - Software Engineering, Computational Biology &amp; Data Science - Dayton, OH - Open to remote roles</p>
   <p>
     <a href="mailto:brandon.duplantier@gmail.com">brandon.duplantier@gmail.com</a> -
