@@ -13,7 +13,10 @@
 <script defer src="studio/site.js"></script><script defer src="studio/directory.js"></script><style>.unphucked-feature .project-art { background: #293b33; display: flex; justify-content: center; align-items: end; gap: 24px; padding: 35px 30px 0; min-height: 460px; position: relative; }
 .unphucked-feature .project-art img { width: min(42%,190px); height: auto; border: 5px solid #26332c; border-bottom: 0; border-radius: 24px 24px 0 0; }
 .unphucked-feature .project-art img:nth-child(2) { margin-bottom: -42px; }
-.unphucked-feature .project-art figcaption { position: absolute; bottom: 10px; left: 14px; background: #111d18ec; color: #f3f0e9; font-size: .65rem; padding: 3px 7px; }</style></head>
+.unphucked-feature .project-art figcaption { position: absolute; bottom: 10px; left: 14px; background: #111d18ec; color: #f3f0e9; font-size: .65rem; padding: 3px 7px; }
+@media (min-width:761px) { .featured-grid > .project:last-child { grid-column:1/-1; display:grid; grid-template-columns:1.05fr 1fr; } }
+@media (max-width:760px) { .unphucked-feature .project-art { min-height:300px; max-height:420px; } }
+</style></head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="mast">
 <div class="frame mast-inner"><a class="brand" href="index.html" aria-label="Brandon Duplantier home"><img class="brand-symbol" src="studio/mark.svg" width="35" height="35" alt=""><span>Brandon Duplantier</span></a><a class="mobile-projects" href="index.html#projects">Projects</a><button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" hidden>Menu</button>
