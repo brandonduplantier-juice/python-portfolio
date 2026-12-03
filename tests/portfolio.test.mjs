@@ -24,6 +24,7 @@ test('case studies and recruiter pathways retain navigable evidence and resumes'
   }
   for(const file of readdirSync(root).filter(x=>x.endsWith('.html'))){
     const page=readFileSync(new URL(file,root),'utf8');
+    assert.equal([...page.matchAll(/<h1\b/g)].length,1,'Single page heading in '+file);
     const anchors=[...page.matchAll(/\bid="([^"]+)"/g)].map(x=>x[1]);
     assert.equal(new Set(anchors).size,anchors.length,'Duplicate anchor in '+file);
     for(const [,href] of page.matchAll(/href="([^"]+)"/g)){
@@ -50,8 +51,8 @@ const zones = sections.map(section => {
 const cards = zones.flatMap(z=>z.cards);
 const tags = [...html.matchAll(/<button[^>]*class="tag[^"]*" data-filter="([^"]+)"/g)].map(m=>make({filter:m[1]}));
 const links = [...html.matchAll(/<nav[^>]*class="portfolio-nav"[^>]*>(.*?)<\/nav>/gs)].flatMap(m=>[...m[1].matchAll(/href="#([^"]+)"/g)]).map(m=>make({target:m[1]}));
-const status = {};
-const doc = {querySelectorAll(s){return {'.tag[data-filter]':tags,'.card[data-tags]':cards,'.zone':zones,'.portfolio-nav a':links}[s]},getElementById(){return status}};
+const status = {}, scope = {};
+const doc = {querySelectorAll(s){return {'.tag[data-filter]':tags,'.card[data-tags]':cards,'.zone':zones,'.portfolio-nav a':links}[s]},getElementById(id){return id==='skill-description'?scope:status}};
 const script = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].at(-1)[1];
 test('all project cards, sections and local links exist',()=>{
   assert.equal(cards.length,30); assert.equal(tags.length,14);
@@ -70,6 +71,8 @@ test('actual filter script updates cards, sections, pressed state and counts',()
     const expected=cards.filter(c=>filter==='all'||c.dataset.tags.split(' ').includes(filter));
     assert.deepEqual(cards.filter(c=>!c.classList.contains('hidden')),expected);
     assert.equal(status.textContent,`Showing ${expected.length} of ${cards.length} projects`);
+    assert.ok(scope.textContent.length>25);
+    assert.ok(!scope.textContent.startsWith('See the skill index for scope'),'Missing description for '+filter);
     for(const t of tags)assert.equal(t.attrs['aria-pressed'],String(t===tag));
     for(const z of zones)assert.equal(z.classList.contains('hidden'),!z.cards.some(c=>expected.includes(c)));
   }
