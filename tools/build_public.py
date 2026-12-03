@@ -9,11 +9,12 @@ PUBLIC_FOLDERS = {
     "studio": {".css", ".js", ".mjs", ".json", ".woff2", ".svg", ".webp", ".txt"},
     "resumes": {".pdf"},
     "img": {".jpg", ".png", ".webp"},
+    "samples": {".pdf", ".csv", ".json", ".py"},
 }
 
 
 def build():
-    files = [*ROOT.glob("*.html"), ROOT / "resume.pdf", ROOT / "project-evidence.json"]
+    files = [*ROOT.glob("*.html"), ROOT / "resume.pdf", *[ROOT / name for name in ["project-evidence.json", "work-samples.json", "publication-review.json", "unphucked-evidence.json"]]]
     for folder, extensions in PUBLIC_FOLDERS.items():
         files.extend(path for path in (ROOT / folder).iterdir() if path.suffix in extensions)
     for path in files:

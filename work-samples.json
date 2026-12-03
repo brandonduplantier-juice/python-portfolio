@@ -1,0 +1,659 @@
+[
+  {
+    "id": "unphucked-screens",
+    "title": "UNPHUCKED: actual Android screens",
+    "projects": [
+      "unphucked-money-body-and-life-app"
+    ],
+    "skills": [
+      "Mobile UI/UX",
+      "Component architecture",
+      "Accessibility"
+    ],
+    "technologies": [
+      "React Native",
+      "Expo",
+      "TypeScript"
+    ],
+    "type": "Application screenshots",
+    "description": "Explore eight genuine Android emulator captures from the internal synthetic-data candidate.",
+    "source": "Private UNPHUCKED acceptance record, source 8e18ca9, November 28–29, 2026.",
+    "limitation": "These are captures of an earlier candidate, not a live application or proof that every current feature works on a device.",
+    "body": "",
+    "url": "case-study-unphucked.html#screens",
+    "safety": "Approved for public release",
+    "sanitization": "Only pre-existing public material or reviewed synthetic captures; no personal records.",
+    "contribution": "Product requirements, boundary decisions and AI-assisted development/review; this portfolio example was newly created in December 2026.",
+    "pathways": [
+      "software-engineering",
+      "software-qa",
+      "ai-automation",
+      "data-analytics",
+      "business-operations"
+    ]
+  },
+  {
+    "id": "review-undo",
+    "title": "Approve, detect a stale proposal, preserve later edits",
+    "projects": [
+      "unphucked-money-body-and-life-app"
+    ],
+    "skills": [
+      "Workflow automation",
+      "Data validation",
+      "Software QA"
+    ],
+    "technologies": [
+      "JavaScript"
+    ],
+    "type": "Interactive example",
+    "description": "Change a routine estimate, approve once, then try to undo after a later edit.",
+    "source": "New independent example; informed by the reviewed approval/undo contracts in UNPHUCKED.",
+    "limitation": "Generic version checks, not the private Autopilot planner. No actions outside this page.",
+    "body": "review",
+    "url": "sample-review-undo.html",
+    "safety": "Approved as a simplified demonstration only",
+    "sanitization": "Fictional records; independent portfolio implementation; no private engine code.",
+    "contribution": "Product requirements, boundary decisions and AI-assisted development/review; this portfolio example was newly created in December 2026.",
+    "pathways": [
+      "software-engineering",
+      "software-qa",
+      "ai-automation",
+      "data-analytics",
+      "business-operations"
+    ]
+  },
+  {
+    "id": "offline-replay",
+    "title": "A lost receipt must not become a duplicate",
+    "projects": [
+      "unphucked-money-body-and-life-app",
+      "building-for-a-search-and-rescue-team-in-western-alaska"
+    ],
+    "skills": [
+      "Systems integration",
+      "Idempotency",
+      "Software QA"
+    ],
+    "technologies": [
+      "JavaScript"
+    ],
+    "type": "Interactive example",
+    "description": "Lose a simulated reply after a write, then retry with the same event identity.",
+    "source": "New independent example; reviewed UNPHUCKED offline contract and published CASEVAC duplicate-prevention discussion.",
+    "limitation": "All storage is in page memory. This does not reproduce the encrypted vault, networking or operational deployment.",
+    "body": "replay",
+    "url": "sample-offline-replay.html",
+    "safety": "Approved as a simplified demonstration only",
+    "sanitization": "Fictional records; independent portfolio implementation; no private engine code.",
+    "contribution": "Product requirements, boundary decisions and AI-assisted development/review; this portfolio example was newly created in December 2026.",
+    "pathways": [
+      "software-engineering",
+      "software-qa",
+      "ai-automation",
+      "data-analytics",
+      "business-operations"
+    ]
+  },
+  {
+    "id": "known-budget",
+    "title": "Unknown is different from zero",
+    "projects": [
+      "unphucked-money-body-and-life-app"
+    ],
+    "skills": [
+      "Data validation",
+      "Financial calculations"
+    ],
+    "technologies": [
+      "JavaScript"
+    ],
+    "type": "Interactive example",
+    "description": "Clear an amount and see why a remaining-balance figure must become unknown.",
+    "source": "New independent arithmetic example; UNPHUCKED money summary contract.",
+    "limitation": "Synthetic monthly figures. No bank connection, forecast engine or financial advice.",
+    "body": "budget",
+    "url": "sample-known-budget.html",
+    "safety": "Approved as a simplified demonstration only",
+    "sanitization": "Fictional records; independent portfolio implementation; no private engine code.",
+    "contribution": "Product requirements, boundary decisions and AI-assisted development/review; this portfolio example was newly created in December 2026.",
+    "pathways": [
+      "software-engineering",
+      "software-qa",
+      "ai-automation",
+      "data-analytics",
+      "business-operations"
+    ]
+  },
+  {
+    "id": "measured-portion",
+    "title": "A measured portion, with missing data preserved",
+    "projects": [
+      "new-normal",
+      "unphucked-money-body-and-life-app"
+    ],
+    "skills": [
+      "Data processing",
+      "Data validation"
+    ],
+    "technologies": [
+      "JavaScript"
+    ],
+    "type": "Interactive example",
+    "description": "Scale a known batch total by measured finished weight; keep an unknown nutrient unknown.",
+    "source": "New independent arithmetic example; inspected UNPHUCKED weighedRecipe.ts and existing New Normal recipe evidence.",
+    "limitation": "Not the private recipe engine, a nutrition database or a clinical tool.",
+    "body": "portion",
+    "url": "sample-measured-portion.html",
+    "safety": "Approved as a simplified demonstration only",
+    "sanitization": "Fictional records; independent portfolio implementation; no private engine code.",
+    "contribution": "Product requirements, boundary decisions and AI-assisted development/review; this portfolio example was newly created in December 2026.",
+    "pathways": [
+      "software-engineering",
+      "software-qa",
+      "bioinformatics",
+      "ai-automation",
+      "data-analytics",
+      "business-operations"
+    ]
+  },
+  {
+    "id": "response-curve",
+    "title": "Feel the effect of a deadzone and response curve",
+    "projects": [
+      "controller-software"
+    ],
+    "skills": [
+      "Front-end development",
+      "Mathematical modeling",
+      "Software QA"
+    ],
+    "technologies": [
+      "JavaScript",
+      "SVG"
+    ],
+    "type": "Interactive example",
+    "description": "Adjust a synthetic analog value, deadzone and exponent; inspect the normalized output.",
+    "source": "New independent implementation of a standard normalized deadzone/power curve; controller source review.",
+    "limitation": "No HID hardware, device latency or proprietary calibration logic is used.",
+    "body": "curve",
+    "url": "sample-response-curve.html",
+    "safety": "Approved as a simplified demonstration only",
+    "sanitization": "Fictional records; independent portfolio implementation; no private engine code.",
+    "contribution": "Product requirements, boundary decisions and AI-assisted development/review; this portfolio example was newly created in December 2026.",
+    "pathways": [
+      "software-engineering",
+      "software-qa"
+    ]
+  },
+  {
+    "id": "independent-trials",
+    "title": "Why more attempts do not guarantee a result",
+    "projects": [
+      "warframe-research"
+    ],
+    "skills": [
+      "Probability",
+      "Simulation",
+      "Data visualization"
+    ],
+    "technologies": [
+      "JavaScript",
+      "SVG"
+    ],
+    "type": "Interactive example",
+    "description": "Compare an exact independent-trial probability with the tempting linear estimate.",
+    "source": "New mathematical example: 1 − (1 − p)^n. Related to the project’s model-validation work.",
+    "limitation": "Not a Warframe damage calculator or verified game model. Assumes independent trials with fixed probability.",
+    "body": "probability",
+    "url": "sample-independent-trials.html",
+    "safety": "Approved as a simplified demonstration only",
+    "sanitization": "Fictional records; independent portfolio implementation; no private engine code.",
+    "contribution": "Product requirements, boundary decisions and AI-assisted development/review; this portfolio example was newly created in December 2026.",
+    "pathways": [
+      "software-engineering",
+      "software-qa",
+      "ai-automation",
+      "data-analytics"
+    ]
+  },
+  {
+    "id": "classification",
+    "title": "Inspect a classification metric before trusting it",
+    "projects": [
+      "does-genomic-ai-beat-the-cheap-baselines"
+    ],
+    "skills": [
+      "Model evaluation",
+      "Data analysis",
+      "Data validation"
+    ],
+    "technologies": [
+      "JavaScript"
+    ],
+    "type": "Interactive example",
+    "description": "Change a synthetic confusion matrix; inspect precision, recall and undefined denominators.",
+    "source": "New independent textbook-metric example; connected to the Genomic AI baseline-comparison case study.",
+    "limitation": "Synthetic counts, not the project’s experimental results, a trained model or a clinical classifier.",
+    "body": "classification",
+    "url": "sample-classification.html",
+    "safety": "Approved as a simplified demonstration only",
+    "sanitization": "Fictional records; independent portfolio implementation; no private engine code.",
+    "contribution": "Product requirements, boundary decisions and AI-assisted development/review; this portfolio example was newly created in December 2026.",
+    "pathways": [
+      "ai-automation",
+      "bioinformatics",
+      "software-qa",
+      "software-engineering"
+    ]
+  },
+  {
+    "id": "controller-pipeline",
+    "title": "Inspect a controller input pipeline",
+    "projects": [
+      "controller-software"
+    ],
+    "skills": [
+      "Software architecture",
+      "Technical documentation"
+    ],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "type": "Interactive demonstration",
+    "description": "Switch Input, Calibration and Mapping to inspect the responsibilities between stages.",
+    "source": "Existing Portfolio Interface Lab, based on the published controller case study.",
+    "limitation": "Simplified diagram; not a connection to physical hardware.",
+    "body": "",
+    "url": "lab.html#controller-pipeline",
+    "safety": "Approved for public release",
+    "sanitization": "Only pre-existing public material or reviewed synthetic captures; no personal records.",
+    "contribution": "Product requirements, boundary decisions and AI-assisted development/review; this portfolio example was newly created in December 2026.",
+    "pathways": [
+      "software-engineering",
+      "software-qa"
+    ]
+  },
+  {
+    "id": "workflow-gates",
+    "title": "Stop a workflow when its result is missing",
+    "projects": [
+      "omega"
+    ],
+    "skills": [
+      "Workflow automation",
+      "Software QA"
+    ],
+    "technologies": [
+      "JavaScript"
+    ],
+    "type": "Interactive demonstration",
+    "description": "Introduce a missing result and see the validation gate refuse progress.",
+    "source": "Existing Portfolio Interface Lab; generic workflow example.",
+    "limitation": "Not Omega’s private orchestration engine, policy system or proof of unattended reliability.",
+    "body": "",
+    "url": "lab.html#workflow-simulation",
+    "safety": "Approved for public release",
+    "sanitization": "Only pre-existing public material or reviewed synthetic captures; no personal records.",
+    "contribution": "Product requirements, boundary decisions and AI-assisted development/review; this portfolio example was newly created in December 2026.",
+    "pathways": [
+      "ai-automation",
+      "software-engineering",
+      "business-operations"
+    ]
+  },
+  {
+    "id": "client-traffic",
+    "title": "Compare recorded client traffic in three units",
+    "projects": [
+      "alterations-client-analytics"
+    ],
+    "skills": [
+      "Data visualization",
+      "Business intelligence"
+    ],
+    "technologies": [
+      "JavaScript"
+    ],
+    "type": "Data visualization",
+    "description": "Compare 927 annual website visits in 2018 with 3,020 in 2025 using absolute values, index and gain.",
+    "source": "Previously approved aggregate client analytics in the published Alterations by Josetta case study.",
+    "limitation": "Only two annual aggregates. The visualization cannot establish that campaigns caused the change.",
+    "body": "",
+    "url": "lab.html#client-traffic",
+    "safety": "Approved for public release",
+    "sanitization": "Only pre-existing public material or reviewed synthetic captures; no personal records.",
+    "contribution": "Product requirements, boundary decisions and AI-assisted development/review; this portfolio example was newly created in December 2026.",
+    "pathways": [
+      "data-analytics",
+      "ai-automation",
+      "business-operations"
+    ]
+  },
+  {
+    "id": "sql-analytics",
+    "title": "SQL analytics: inspect the original queries",
+    "projects": [
+      "sql-analytics"
+    ],
+    "skills": [
+      "Reproducibility",
+      "Technical documentation"
+    ],
+    "technologies": [
+      "SQL",
+      "PostgreSQL"
+    ],
+    "type": "SQL queries",
+    "description": "Inspect the actual published repository or source artifact, with its methods, tests and stated limitations.",
+    "source": "Original owner-published GitHub project; linked without copying its datasets or dependencies.",
+    "limitation": "Repository availability does not establish production reliability or independent validation.",
+    "body": "",
+    "url": "https://github.com/brandonduplantier-juice/python-portfolio/tree/main/SQL-Analytics-Portfolio",
+    "safety": "Approved for public release",
+    "sanitization": "Only pre-existing public material or reviewed synthetic captures; no personal records.",
+    "contribution": "See the linked project case study for the specific personal contribution and AI-assisted implementation boundary.",
+    "pathways": [
+      "data-analytics"
+    ]
+  },
+  {
+    "id": "hrrp-source",
+    "title": "Hospital scoring: inspect the analysis script",
+    "projects": [
+      "what-the-readmissions-program-cannot-see"
+    ],
+    "skills": [
+      "Reproducibility",
+      "Technical documentation"
+    ],
+    "technologies": [
+      "Python",
+      "SQL"
+    ],
+    "type": "Code artifact",
+    "description": "Inspect the actual published repository or source artifact, with its methods, tests and stated limitations.",
+    "source": "Original owner-published GitHub project; linked without copying its datasets or dependencies.",
+    "limitation": "Repository availability does not establish production reliability or independent validation.",
+    "body": "",
+    "url": "https://github.com/brandonduplantier-juice/python-portfolio/blob/main/hrrp_analysis.py",
+    "safety": "Approved for public release",
+    "sanitization": "Only pre-existing public material or reviewed synthetic captures; no personal records.",
+    "contribution": "See the linked project case study for the specific personal contribution and AI-assisted implementation boundary.",
+    "pathways": [
+      "data-analytics",
+      "ai-automation"
+    ]
+  },
+  {
+    "id": "aging-clock-source",
+    "title": "Aging clock: inspect the reproducible analysis",
+    "projects": [
+      "dna-methylation"
+    ],
+    "skills": [
+      "Reproducibility",
+      "Technical documentation"
+    ],
+    "technologies": [
+      "Python"
+    ],
+    "type": "Research repository",
+    "description": "Inspect the actual published repository or source artifact, with its methods, tests and stated limitations.",
+    "source": "Original owner-published GitHub project; linked without copying its datasets or dependencies.",
+    "limitation": "Repository availability does not establish production reliability or independent validation.",
+    "body": "",
+    "url": "https://github.com/brandonduplantier-juice/aging-clock",
+    "safety": "Approved for public release",
+    "sanitization": "Only pre-existing public material or reviewed synthetic captures; no personal records.",
+    "contribution": "See the linked project case study for the specific personal contribution and AI-assisted implementation boundary.",
+    "pathways": [
+      "ai-automation",
+      "bioinformatics"
+    ]
+  },
+  {
+    "id": "single-cell-source",
+    "title": "Single-cell aging: inspect the pseudobulk workflow",
+    "projects": [
+      "single-cell"
+    ],
+    "skills": [
+      "Reproducibility",
+      "Technical documentation"
+    ],
+    "technologies": [
+      "R",
+      "Python"
+    ],
+    "type": "Research repository",
+    "description": "Inspect the actual published repository or source artifact, with its methods, tests and stated limitations.",
+    "source": "Original owner-published GitHub project; linked without copying its datasets or dependencies.",
+    "limitation": "Repository availability does not establish production reliability or independent validation.",
+    "body": "",
+    "url": "https://github.com/brandonduplantier-juice/single-cell-aging",
+    "safety": "Approved for public release",
+    "sanitization": "Only pre-existing public material or reviewed synthetic captures; no personal records.",
+    "contribution": "See the linked project case study for the specific personal contribution and AI-assisted implementation boundary.",
+    "pathways": [
+      "ai-automation",
+      "bioinformatics"
+    ]
+  },
+  {
+    "id": "rnaseq-source",
+    "title": "RNA sequencing: inspect the research workflow",
+    "projects": [
+      "rna-sequencing"
+    ],
+    "skills": [
+      "Reproducibility",
+      "Technical documentation"
+    ],
+    "technologies": [
+      "R"
+    ],
+    "type": "Research repository",
+    "description": "Inspect the actual published repository or source artifact, with its methods, tests and stated limitations.",
+    "source": "Original owner-published GitHub project; linked without copying its datasets or dependencies.",
+    "limitation": "Repository availability does not establish production reliability or independent validation.",
+    "body": "",
+    "url": "https://github.com/brandonduplantier-juice/rnaseq-aging-de",
+    "safety": "Approved for public release",
+    "sanitization": "Only pre-existing public material or reviewed synthetic captures; no personal records.",
+    "contribution": "See the linked project case study for the specific personal contribution and AI-assisted implementation boundary.",
+    "pathways": [
+      "ai-automation",
+      "bioinformatics"
+    ]
+  },
+  {
+    "id": "career-ops-source",
+    "title": "Configuration imports: inspect the public contribution",
+    "projects": [
+      "career-ops-contribution"
+    ],
+    "skills": [
+      "Reproducibility",
+      "Technical documentation"
+    ],
+    "technologies": [
+      "Python"
+    ],
+    "type": "Code artifact",
+    "description": "Inspect the actual published repository or source artifact, with its methods, tests and stated limitations.",
+    "source": "Original owner-published GitHub project; linked without copying its datasets or dependencies.",
+    "limitation": "Repository availability does not establish production reliability or independent validation.",
+    "body": "",
+    "url": "https://github.com/brandonduplantier-juice/career-ops",
+    "safety": "Approved for public release",
+    "sanitization": "Only pre-existing public material or reviewed synthetic captures; no personal records.",
+    "contribution": "See the linked project case study for the specific personal contribution and AI-assisted implementation boundary.",
+    "pathways": [
+      "software-qa",
+      "ai-automation"
+    ]
+  },
+  {
+    "id": "field-atlas-source",
+    "title": "This evidence platform: inspect its source",
+    "projects": [
+      "field-atlas"
+    ],
+    "skills": [
+      "Reproducibility",
+      "Technical documentation"
+    ],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "type": "Code artifact",
+    "description": "Inspect the actual published repository or source artifact, with its methods, tests and stated limitations.",
+    "source": "Original owner-published GitHub project; linked without copying its datasets or dependencies.",
+    "limitation": "Repository availability does not establish production reliability or independent validation.",
+    "body": "",
+    "url": "https://github.com/brandonduplantier-juice/python-portfolio",
+    "safety": "Approved for public release",
+    "sanitization": "Only pre-existing public material or reviewed synthetic captures; no personal records.",
+    "contribution": "See the linked project case study for the specific personal contribution and AI-assisted implementation boundary.",
+    "pathways": [
+      "software-engineering",
+      "software-qa"
+    ]
+  },
+  {
+    "id": "unphucked-engineering-brief",
+    "title": "UNPHUCKED engineering evidence brief",
+    "projects": [
+      "unphucked-money-body-and-life-app"
+    ],
+    "skills": [
+      "Software architecture",
+      "Software QA",
+      "Technical documentation"
+    ],
+    "technologies": [
+      "React Native",
+      "Django",
+      "PostgreSQL"
+    ],
+    "type": "Technical report",
+    "description": "Read a concise, newly prepared source review: capabilities, dated test evidence, release boundaries and unresolved verification.",
+    "source": "Inspected integration branch 83748c0; candidate source e6aa802; corrected capture source 8e18ca9.",
+    "limitation": "A portfolio summary of recorded project evidence, not an independent security certification or a newly rerun application test suite.",
+    "body": "",
+    "url": "artifact-viewer.html?artifact=unphucked-engineering-brief",
+    "safety": "Approved for public release",
+    "sanitization": "Only pre-existing public material or reviewed synthetic captures; no personal records.",
+    "contribution": "Product requirements, boundary decisions and AI-assisted development/review; this portfolio example was newly created in December 2026.",
+    "pathways": [
+      "software-engineering",
+      "software-qa",
+      "ai-automation",
+      "data-analytics",
+      "business-operations"
+    ],
+    "download": "samples/unphucked-engineering-brief.pdf"
+  },
+  {
+    "id": "commerce-boundary",
+    "title": "A storefront is not a merchant console",
+    "projects": [
+      "beauty-storefront-and-merchant-platform"
+    ],
+    "skills": [
+      "Software Architecture",
+      "Authorization",
+      "API Development"
+    ],
+    "technologies": [
+      "HTML",
+      "CSS"
+    ],
+    "type": "Architecture explanation",
+    "description": "Inspect three responsibilities and the authorization boundary between public shopping and business operations.",
+    "source": "New simplified public diagram, based on the existing published Beauty merchant-platform case study.",
+    "limitation": "Not the private deployed topology, schema or an interactive copy of the actual merchant interface.",
+    "body": "commerce-boundary",
+    "url": "sample-commerce-boundary.html",
+    "safety": "Approved as a simplified demonstration only",
+    "sanitization": "Fictional records; independent portfolio implementation; no private engine code.",
+    "contribution": "Product requirements, boundary decisions and AI-assisted development/review; this portfolio example was newly created in December 2026.",
+    "pathways": [
+      "data-analytics",
+      "software-engineering",
+      "ai-automation",
+      "software-qa",
+      "business-operations"
+    ]
+  },
+  {
+    "id": "small-counts",
+    "title": "A small cell can identify a person",
+    "projects": [
+      "building-for-a-search-and-rescue-team-in-western-alaska"
+    ],
+    "skills": [
+      "Privacy-Aware Reporting",
+      "Data Validation",
+      "Python"
+    ],
+    "technologies": [
+      "Python",
+      "JavaScript"
+    ],
+    "type": "Interactive example",
+    "description": "Change a fictional category count and inspect the previously published small-count suppression rule.",
+    "source": "Python excerpt already published in the approved search-and-rescue case study; new JavaScript equivalent for this portfolio.",
+    "limitation": "No operational records or locations. This one-cell rule is not a complete disclosure-control system.",
+    "body": "public-count",
+    "url": "sample-small-counts.html",
+    "safety": "Approved as a simplified demonstration only",
+    "sanitization": "Fictional records; independent portfolio implementation; no private engine code.",
+    "contribution": "Product requirements, boundary decisions and AI-assisted development/review; this portfolio example was newly created in December 2026.",
+    "pathways": [
+      "data-analytics",
+      "ai-automation",
+      "software-qa",
+      "software-engineering",
+      "business-operations"
+    ]
+  },
+  {
+    "id": "portfolio-test-plan",
+    "title": "Test the example, not just the happy path",
+    "projects": [
+      "field-atlas",
+      "unphucked-money-body-and-life-app",
+      "controller-software"
+    ],
+    "skills": [
+      "Software QA",
+      "Regression Testing",
+      "Technical Documentation"
+    ],
+    "technologies": [
+      "JavaScript",
+      "Playwright"
+    ],
+    "type": "Technical report",
+    "description": "Inspect the newly prepared acceptance plan for the public examples: stale approvals, ambiguous retries, invalid values and browser behavior.",
+    "source": "New portfolio test plan, December 3, 2026; linked to the actual unit and browser tests.",
+    "limitation": "This is a new test specification, not a historical project QA result or independent certification.",
+    "body": "",
+    "url": "artifact-viewer.html?artifact=portfolio-test-plan",
+    "safety": "Approved for public release",
+    "sanitization": "Synthetic inputs only; no private test logs or records.",
+    "contribution": "New AI-assisted portfolio engineering and acceptance criteria, created for this evidence platform.",
+    "pathways": [
+      "software-qa",
+      "software-engineering",
+      "ai-automation"
+    ],
+    "download": "samples/portfolio-test-plan.pdf"
+  }
+]

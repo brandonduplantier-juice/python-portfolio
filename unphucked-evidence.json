@@ -1,0 +1,208 @@
+{
+  "review_date": "2026-12-03",
+  "source_commit": "83748c08d2bad7ecf5bb86c38127a4628d54a540",
+  "source_branch": "integration/strategic-20261127",
+  "capture_source": "8e18ca9",
+  "test_record_source": "e6aa802",
+  "test_record_date": "2026-11-30",
+  "screens": [
+    {
+      "id": "today",
+      "label": "Today",
+      "title": "A quiet daily starting point",
+      "description": "The actual captured empty/sample state separates the absence of planned items from a fabricated recommendation.",
+      "capability": "Component states and progressive disclosure"
+    },
+    {
+      "id": "money",
+      "label": "Money",
+      "title": "An unknown amount stays unknown",
+      "description": "The captured Money screen refuses to invent an available balance and distinguishes reviewing a bill from paying it.",
+      "capability": "Data completeness and honest UI"
+    },
+    {
+      "id": "body",
+      "label": "Body",
+      "title": "Separate sensitive record areas",
+      "description": "This capture shows navigation boundaries. It does not prove that every health module is enabled or device-verified.",
+      "capability": "Privacy boundaries and mobile information architecture"
+    },
+    {
+      "id": "life",
+      "label": "Life",
+      "title": "A routine has an explicit state",
+      "description": "The sample list exposes due, upcoming, completed and skipped states without publishing personal routines.",
+      "capability": "State modeling and accessible filtering"
+    },
+    {
+      "id": "training",
+      "label": "Training",
+      "title": "A plan is not a medical prescription",
+      "description": "The captured synthetic plan shows weekly scheduling and a clear fitness-information limitation. It is an earlier candidate, not current engine acceptance.",
+      "capability": "Rule-based planning and product boundaries"
+    },
+    {
+      "id": "appearance",
+      "label": "Appearance",
+      "title": "A reusable visual system",
+      "description": "The original settings capture shows theme and palette choices applied to a component preview.",
+      "capability": "Design tokens, state and responsive components"
+    },
+    {
+      "id": "coach",
+      "label": "Coach",
+      "title": "Explain what is behind a suggestion",
+      "description": "The captured Coach explicitly says rules are used and no AI is used. Later AI experiments are separate and gated.",
+      "capability": "Explainability and truthful product language"
+    },
+    {
+      "id": "account",
+      "label": "Settings",
+      "title": "Separate sample mode from connected accounts",
+      "description": "The captured account screen identifies sample mode and the lack of a server connection in this build.",
+      "capability": "Authentication boundaries and error prevention"
+    }
+  ],
+  "modules": [
+    {
+      "name": "Today",
+      "status": "Emulator-captured earlier candidate",
+      "description": "Daily plan, explanations, completion and reversible actions. Later scheduling changes are source-inspected separately."
+    },
+    {
+      "name": "Money",
+      "status": "Captured UI + source implementation",
+      "description": "Accounts, bills, transaction rules, duplicate checks and explicit missing-data states. No bank connection or payment execution is claimed."
+    },
+    {
+      "name": "Body",
+      "status": "Captured navigation; some modules gated",
+      "description": "Nutrition, training and separately protected health record areas. Clinical validation is not claimed."
+    },
+    {
+      "name": "Life",
+      "status": "Captured routines; later tasks in source",
+      "description": "Routine states plus task, subtask, focus and reminder implementations in the later integration branch."
+    },
+    {
+      "name": "Life Autopilot",
+      "status": "Source implemented / activation gated",
+      "description": "Reviewable proposals, conflict checks and undo contracts across domains. No blanket native acceptance or autonomous execution claim."
+    },
+    {
+      "name": "Financial planning",
+      "status": "Source implemented; walkthrough incomplete",
+      "description": "Budget, debt and forecast calculations. No verified banking integration, financial advice or money movement."
+    },
+    {
+      "name": "Nutrition and meals",
+      "status": "Source implemented; mixed verification",
+      "description": "Food search, meal/recipe calculations, measured portions, pantry and grocery planning. Provider datasets retain their licensing and attribution boundaries."
+    },
+    {
+      "name": "Training",
+      "status": "Earlier emulator view + source tests",
+      "description": "Workout plans, logs, progression and safety holds. Physical outcomes and professional certification are outside the evidence."
+    },
+    {
+      "name": "Privacy and security",
+      "status": "Source and recorded tests; review incomplete",
+      "description": "Owner-scoped APIs, platform-backed local encryption and guarded migrations. Local-first coverage and production activation remain qualified."
+    },
+    {
+      "name": "Application settings",
+      "status": "Actual synthetic-data captures",
+      "description": "Appearance, help and account-mode boundaries, with explicitly labeled sample states."
+    },
+    {
+      "name": "Imports and synchronization",
+      "status": "Source implemented; guarded paths",
+      "description": "CSV/PDF import paths and retry/recovery handling. Some import, scanner and migration capabilities remain gated."
+    },
+    {
+      "name": "AI experiments",
+      "status": "Experimental / gated",
+      "description": "Later coordinator and optional model integrations are not the rules-only Coach shown in the screenshots, and do not establish useful on-device model operation."
+    },
+    {
+      "name": "Android delivery",
+      "status": "Frozen internal candidates",
+      "description": "Build provenance, regression records and controlled upgrade work. Not a public release or an iOS/physical-device acceptance claim."
+    }
+  ],
+  "skill_groups": [
+    {
+      "name": "Mobile interface",
+      "skills": [
+        "React Native",
+        "Expo",
+        "TypeScript",
+        "Mobile UI/UX",
+        "Component Architecture",
+        "Design Tokens",
+        "State Management",
+        "Accessibility"
+      ]
+    },
+    {
+      "name": "API and records",
+      "skills": [
+        "Python",
+        "Django",
+        "Django REST Framework",
+        "PostgreSQL",
+        "REST APIs",
+        "Authentication",
+        "Authorization",
+        "Account Isolation",
+        "Database Migrations"
+      ]
+    },
+    {
+      "name": "Reliability",
+      "skills": [
+        "Local-First Architecture",
+        "Offline Synchronization",
+        "Transactional Consistency",
+        "Idempotency",
+        "Data Validation",
+        "Error Handling",
+        "Conflict Detection",
+        "Undo and Recovery"
+      ]
+    },
+    {
+      "name": "Domain and automation",
+      "skills": [
+        "Financial Calculations",
+        "Financial Forecasting",
+        "CSV and PDF Processing",
+        "Nutrition Calculations",
+        "Workout Planning",
+        "Rule-Based Automation",
+        "Approval Workflows"
+      ]
+    },
+    {
+      "name": "Delivery and contribution",
+      "skills": [
+        "Automated Testing",
+        "Integration Testing",
+        "Regression Testing",
+        "CI/CD",
+        "Android Builds",
+        "Release Management",
+        "Product Management",
+        "AI-Assisted Development"
+      ]
+    }
+  ],
+  "recorded_tests": {
+    "mobile_passed": 3094,
+    "mobile_skipped": 37,
+    "sqlite_backend_ok": 1476,
+    "sqlite_backend_skipped": 48,
+    "live_server_e2e_passed": 37
+  },
+  "verification_boundary": "Project test reports were inspected, not rerun for the portfolio. Earlier emulator captures do not validate every later workflow. Physical-device/iOS acceptance, production activation and independent security certification are not established."
+}

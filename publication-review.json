@@ -1,0 +1,1071 @@
+{
+  "review_date": "2026-12-03",
+  "projects": [
+    {
+      "project": "loadout-oracle",
+      "name": "Loadout Oracle",
+      "case_study": "case-study-loadout-oracle.html",
+      "demonstrated_skills": [
+        "Flask",
+        "Python",
+        "OAuth 2.0",
+        "Bungie API",
+        "Render"
+      ],
+      "career_pathways": [
+        "software-engineering",
+        "ai-automation"
+      ],
+      "curated_samples": [],
+      "existing_public_references": [
+        "https://github.com/brandonduplantier-juice/loadout-oracle"
+      ],
+      "sample_review": "Approved for public release",
+      "decision": "Publish only the curated safe samples and already public source links.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "craftpath",
+      "name": "CraftPath",
+      "case_study": "case-study-craftpath.html",
+      "demonstrated_skills": [
+        "Flask",
+        "Python",
+        "REST API",
+        "Render",
+        "GitHub CLI"
+      ],
+      "career_pathways": [
+        "software-engineering",
+        "ai-automation"
+      ],
+      "curated_samples": [],
+      "existing_public_references": [
+        "https://github.com/brandonduplantier-juice/CraftPath"
+      ],
+      "sample_review": "Approved for public release",
+      "decision": "Publish only the curated safe samples and already public source links.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "beauty-storefront-and-merchant-platform",
+      "name": "Beauty merchant platform",
+      "case_study": "case-study-beauty-platform.html",
+      "demonstrated_skills": [
+        "Python",
+        "Flask",
+        "PostgreSQL",
+        "JavaScript",
+        "pytest",
+        "Playwright",
+        "API Development",
+        "Database Architecture",
+        "Authentication",
+        "Data Validation",
+        "Regression Testing"
+      ],
+      "career_pathways": [
+        "data-analytics",
+        "software-engineering",
+        "ai-automation",
+        "software-qa",
+        "business-operations"
+      ],
+      "curated_samples": [
+        "commerce-boundary"
+      ],
+      "existing_public_references": [],
+      "sample_review": "Approved for public release",
+      "decision": "Publish only the curated safe samples and already public source links.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "unphucked-money-body-and-life-app",
+      "name": "UNPHUCKED",
+      "case_study": "case-study-unphucked.html",
+      "demonstrated_skills": [
+        "React Native",
+        "Expo",
+        "TypeScript",
+        "Python",
+        "Django",
+        "Django REST Framework",
+        "PostgreSQL",
+        "REST APIs",
+        "Mobile UI/UX",
+        "Component Architecture",
+        "Design Tokens",
+        "State Management",
+        "Authentication",
+        "Authorization",
+        "Account Isolation",
+        "Local-First Architecture",
+        "Offline Synchronization",
+        "Transactional Consistency",
+        "Idempotency",
+        "Data Validation",
+        "Error Handling",
+        "Database Migrations",
+        "Financial Calculations",
+        "Financial Forecasting",
+        "CSV and PDF Processing",
+        "Nutrition Calculations",
+        "Workout Planning",
+        "Rule-Based Automation",
+        "Approval Workflows",
+        "Conflict Detection",
+        "Undo and Recovery",
+        "Accessibility",
+        "Automated Testing",
+        "Integration Testing",
+        "Regression Testing",
+        "CI/CD",
+        "Android Builds",
+        "Release Management",
+        "Product Management",
+        "AI-Assisted Development"
+      ],
+      "career_pathways": [
+        "software-engineering",
+        "software-qa",
+        "ai-automation",
+        "data-analytics",
+        "business-operations"
+      ],
+      "curated_samples": [
+        "unphucked-screens",
+        "review-undo",
+        "offline-replay",
+        "known-budget",
+        "measured-portion",
+        "unphucked-engineering-brief",
+        "portfolio-test-plan"
+      ],
+      "existing_public_references": [],
+      "sample_review": "Approved for public release",
+      "decision": "Publish only the curated safe samples and already public source links.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "night-shift-working-title-co-op-physics-comedy-game",
+      "name": "Night Shift",
+      "case_study": "case-study-night-shift.html",
+      "demonstrated_skills": [
+        "Unity 6",
+        "C#",
+        "Netcode",
+        "Python",
+        "Blender",
+        "Automated Testing"
+      ],
+      "career_pathways": [
+        "software-engineering",
+        "software-qa"
+      ],
+      "curated_samples": [],
+      "existing_public_references": [],
+      "sample_review": "Requires owner approval",
+      "decision": "No additional private code, screenshots or operational data published; retain the verified public case study.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "does-genomic-ai-beat-the-cheap-baselines",
+      "name": "Genomic AI vs. baselines",
+      "case_study": "case-study-genomic-ai.html",
+      "demonstrated_skills": [
+        "Python",
+        "PyTorch",
+        "Evo 2",
+        "Bioinformatics",
+        "Research Methods",
+        "Model Evaluation",
+        "Statistical Analysis",
+        "Reproducibility",
+        "Experimental Design"
+      ],
+      "career_pathways": [
+        "ai-automation",
+        "bioinformatics",
+        "software-qa",
+        "software-engineering"
+      ],
+      "curated_samples": [
+        "classification"
+      ],
+      "existing_public_references": [],
+      "sample_review": "Approved for public release",
+      "decision": "Publish only the curated safe samples and already public source links.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "biological-age-mortality",
+      "name": "Biological age and mortality",
+      "case_study": "case-study-biological-age-mortality.html",
+      "demonstrated_skills": [
+        "Streamlit",
+        "lifelines",
+        "Cox PH",
+        "Kaplan-Meier",
+        "Bioinformatics"
+      ],
+      "career_pathways": [
+        "ai-automation",
+        "bioinformatics"
+      ],
+      "curated_samples": [],
+      "existing_public_references": [
+        "https://github.com/brandonduplantier-juice/nhanes-phenoage"
+      ],
+      "sample_review": "Approved for public release",
+      "decision": "Publish only the curated safe samples and already public source links.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "rna-sequencing",
+      "name": "RNA sequencing aging explorer",
+      "case_study": "case-study-rna-sequencing.html",
+      "demonstrated_skills": [
+        "Streamlit",
+        "DESeq2",
+        "pydeseq2",
+        "Plotly",
+        "Bioinformatics"
+      ],
+      "career_pathways": [
+        "ai-automation",
+        "bioinformatics"
+      ],
+      "curated_samples": [
+        "rnaseq-source"
+      ],
+      "existing_public_references": [
+        "https://github.com/brandonduplantier-juice/rnaseq-aging-de"
+      ],
+      "sample_review": "Approved for public release",
+      "decision": "Publish only the curated safe samples and already public source links.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "longevity-evidence",
+      "name": "Longevity evidence explorer",
+      "case_study": "case-study-longevity-evidence.html",
+      "demonstrated_skills": [
+        "Streamlit",
+        "Plotly",
+        "Evidence grading",
+        "PubMed API"
+      ],
+      "career_pathways": [
+        "ai-automation",
+        "bioinformatics"
+      ],
+      "curated_samples": [],
+      "existing_public_references": [
+        "https://github.com/brandonduplantier-juice/longevity-evidence-explorer"
+      ],
+      "sample_review": "Approved for public release",
+      "decision": "Publish only the curated safe samples and already public source links.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "dna-methylation",
+      "name": "DNA methylation aging clock",
+      "case_study": "case-study-dna-methylation.html",
+      "demonstrated_skills": [
+        "Python",
+        "scikit-learn",
+        "Elastic Net",
+        "pandas",
+        "Bioinformatics"
+      ],
+      "career_pathways": [
+        "ai-automation",
+        "bioinformatics"
+      ],
+      "curated_samples": [
+        "aging-clock-source"
+      ],
+      "existing_public_references": [
+        "https://github.com/brandonduplantier-juice/aging-clock"
+      ],
+      "sample_review": "Approved for public release",
+      "decision": "Publish only the curated safe samples and already public source links.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "single-cell",
+      "name": "Single-cell aging pathways",
+      "case_study": "case-study-single-cell.html",
+      "demonstrated_skills": [
+        "Python",
+        "pydeseq2",
+        "AnnData",
+        "Pseudobulk",
+        "Bioinformatics"
+      ],
+      "career_pathways": [
+        "ai-automation",
+        "bioinformatics"
+      ],
+      "curated_samples": [
+        "single-cell-source"
+      ],
+      "existing_public_references": [
+        "https://github.com/brandonduplantier-juice/single-cell-aging"
+      ],
+      "sample_review": "Approved for public release",
+      "decision": "Publish only the curated safe samples and already public source links.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "building-for-a-search-and-rescue-team-in-western-alaska",
+      "name": "Search and rescue systems",
+      "case_study": "case-study-qsar.html",
+      "demonstrated_skills": [
+        "Python",
+        "SQL",
+        "Data Privacy",
+        "Small Samples",
+        "Systems Integration",
+        "Testing",
+        "Search and Rescue",
+        "Idempotency",
+        "Data Validation",
+        "Privacy-Aware Reporting"
+      ],
+      "career_pathways": [
+        "data-analytics",
+        "ai-automation",
+        "software-qa",
+        "software-engineering",
+        "business-operations"
+      ],
+      "curated_samples": [
+        "offline-replay",
+        "small-counts"
+      ],
+      "existing_public_references": [],
+      "sample_review": "Approved for public release",
+      "decision": "Publish only the curated safe samples and already public source links.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "alterations-client-analytics",
+      "name": "Alterations by Josetta",
+      "case_study": "case-study-alterations.html",
+      "demonstrated_skills": [
+        "Google Analytics",
+        "Seasonality",
+        "Funnel Analysis",
+        "Campaign Attribution",
+        "Data Quality",
+        "Client Reporting"
+      ],
+      "career_pathways": [
+        "data-analytics",
+        "ai-automation",
+        "business-operations"
+      ],
+      "curated_samples": [
+        "client-traffic"
+      ],
+      "existing_public_references": [],
+      "sample_review": "Approved for public release",
+      "decision": "Publish only the curated safe samples and already public source links.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "what-the-readmissions-program-cannot-see",
+      "name": "Hospital readmissions policy",
+      "case_study": "case-study-hrrp.html",
+      "demonstrated_skills": [
+        "SQL",
+        "DuckDB",
+        "Python",
+        "pandas",
+        "Missing Data",
+        "Health Policy",
+        "CMS HRRP"
+      ],
+      "career_pathways": [
+        "data-analytics",
+        "ai-automation"
+      ],
+      "curated_samples": [
+        "hrrp-source"
+      ],
+      "existing_public_references": [],
+      "sample_review": "Approved for public release",
+      "decision": "Publish only the curated safe samples and already public source links.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "hospital-readmission-analysis-in-six-tools",
+      "name": "Readmissions in six tools",
+      "case_study": "case-study-hospital-readmission-analysis-in-six-tools.html",
+      "demonstrated_skills": [
+        "R",
+        "Logistic Regression",
+        "Odds Ratios",
+        "scikit-learn",
+        "SQL",
+        "Power BI",
+        "DAX",
+        "Looker Studio",
+        "Excel",
+        "ROC / AUC"
+      ],
+      "career_pathways": [
+        "data-analytics",
+        "ai-automation",
+        "business-operations"
+      ],
+      "curated_samples": [],
+      "existing_public_references": [],
+      "sample_review": "Requires owner approval",
+      "decision": "No additional private code, screenshots or operational data published; retain the verified public case study.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "employee-attrition-risk-dashboard",
+      "name": "Employee attrition dashboard",
+      "case_study": "case-study-employee-attrition-risk-dashboard.html",
+      "demonstrated_skills": [
+        "Python",
+        "Power BI",
+        "DAX",
+        "RANKX",
+        "HR Analytics"
+      ],
+      "career_pathways": [
+        "data-analytics",
+        "ai-automation",
+        "business-operations"
+      ],
+      "curated_samples": [],
+      "existing_public_references": [],
+      "sample_review": "Requires owner approval",
+      "decision": "No additional private code, screenshots or operational data published; retain the verified public case study.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "google-places-lead-sourcing-pipeline",
+      "name": "Lead sourcing pipeline",
+      "case_study": "case-study-google-places-lead-sourcing-pipeline.html",
+      "demonstrated_skills": [
+        "Python",
+        "REST APIs",
+        "Google Places API",
+        "Deduplication",
+        "Data Validation",
+        "Apps Script",
+        "Scheduled Jobs"
+      ],
+      "career_pathways": [
+        "data-analytics",
+        "ai-automation",
+        "business-operations"
+      ],
+      "curated_samples": [],
+      "existing_public_references": [],
+      "sample_review": "Requires owner approval",
+      "decision": "No additional private code, screenshots or operational data published; retain the verified public case study.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "sql-analytics",
+      "name": "SQL analytics",
+      "case_study": "case-study-sql-analytics.html",
+      "demonstrated_skills": [
+        "PostgreSQL",
+        "CTEs",
+        "Window Functions",
+        "CASE",
+        "DATE_TRUNC"
+      ],
+      "career_pathways": [
+        "data-analytics"
+      ],
+      "curated_samples": [
+        "sql-analytics"
+      ],
+      "existing_public_references": [],
+      "sample_review": "Approved for public release",
+      "decision": "Publish only the curated safe samples and already public source links.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "global-happiness-dashboard",
+      "name": "Global happiness dashboard",
+      "case_study": "case-study-global-happiness-dashboard.html",
+      "demonstrated_skills": [
+        "Tableau",
+        "Choropleth Map",
+        "Trend Line",
+        "Python Prep"
+      ],
+      "career_pathways": [
+        "data-analytics",
+        "ai-automation"
+      ],
+      "curated_samples": [],
+      "existing_public_references": [],
+      "sample_review": "Requires owner approval",
+      "decision": "No additional private code, screenshots or operational data published; retain the verified public case study.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "grammy-website-analytics",
+      "name": "Grammy website analytics",
+      "case_study": "case-study-grammy-website-analytics.html",
+      "demonstrated_skills": [
+        "Python",
+        "Pandas",
+        "Matplotlib",
+        "Jupyter"
+      ],
+      "career_pathways": [
+        "ai-automation"
+      ],
+      "curated_samples": [],
+      "existing_public_references": [],
+      "sample_review": "Requires owner approval",
+      "decision": "No additional private code, screenshots or operational data published; retain the verified public case study.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "python-livelab-exercises",
+      "name": "Python LiveLab",
+      "case_study": "case-study-python-livelab-exercises.html",
+      "demonstrated_skills": [
+        "Python",
+        "Data Wrangling",
+        "Jupyter"
+      ],
+      "career_pathways": [
+        "ai-automation"
+      ],
+      "curated_samples": [],
+      "existing_public_references": [],
+      "sample_review": "Requires owner approval",
+      "decision": "No additional private code, screenshots or operational data published; retain the verified public case study.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "skillbuilder-series",
+      "name": "SkillBuilder series",
+      "case_study": "case-study-skillbuilder-series.html",
+      "demonstrated_skills": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Seaborn"
+      ],
+      "career_pathways": [
+        "ai-automation"
+      ],
+      "curated_samples": [],
+      "existing_public_references": [],
+      "sample_review": "Requires owner approval",
+      "decision": "No additional private code, screenshots or operational data published; retain the verified public case study.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "omega",
+      "name": "Omega",
+      "case_study": "case-study-omega.html",
+      "demonstrated_skills": [
+        "Python",
+        "SQLite",
+        "Workflow Design",
+        "AI-Assisted Development",
+        "Software Architecture",
+        "Validation Gates",
+        "Failure Recovery"
+      ],
+      "career_pathways": [
+        "ai-automation",
+        "software-engineering",
+        "business-operations"
+      ],
+      "curated_samples": [
+        "workflow-gates"
+      ],
+      "existing_public_references": [],
+      "sample_review": "Approved for public release",
+      "decision": "Publish only the curated safe samples and already public source links.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "new-normal",
+      "name": "New Normal",
+      "case_study": "case-study-new-normal.html",
+      "demonstrated_skills": [
+        "Android",
+        "Data Validation",
+        "Software Testing",
+        "Documentation",
+        "Record Preservation",
+        "Nutrition Calculations",
+        "Regression Testing"
+      ],
+      "career_pathways": [
+        "software-engineering",
+        "software-qa",
+        "bioinformatics"
+      ],
+      "curated_samples": [
+        "measured-portion"
+      ],
+      "existing_public_references": [],
+      "sample_review": "Approved for public release",
+      "decision": "Publish only the curated safe samples and already public source links.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "warframe-research",
+      "name": "Warframe build research",
+      "case_study": "case-study-warframe-research.html",
+      "demonstrated_skills": [
+        "Python",
+        "Simulation",
+        "Automated Testing",
+        "Data Provenance",
+        "Mathematical Modeling",
+        "Probability",
+        "Model Validation"
+      ],
+      "career_pathways": [
+        "software-engineering",
+        "software-qa",
+        "ai-automation",
+        "data-analytics"
+      ],
+      "curated_samples": [
+        "independent-trials"
+      ],
+      "existing_public_references": [],
+      "sample_review": "Approved for public release",
+      "decision": "Publish only the curated safe samples and already public source links.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "controller-software",
+      "name": "Left-handed controller",
+      "case_study": "case-study-controller-software.html",
+      "demonstrated_skills": [
+        ".NET / WPF",
+        "Requirements",
+        "Software Testing",
+        "Documentation",
+        "C#",
+        "Input Processing",
+        "Software Architecture",
+        "Regression Testing"
+      ],
+      "career_pathways": [
+        "software-engineering",
+        "software-qa"
+      ],
+      "curated_samples": [
+        "response-curve",
+        "controller-pipeline",
+        "portfolio-test-plan"
+      ],
+      "existing_public_references": [],
+      "sample_review": "Approved for public release",
+      "decision": "Publish only the curated safe samples and already public source links.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "amazon-sourcing",
+      "name": "Amazon sourcing intelligence",
+      "case_study": "case-study-amazon-sourcing.html",
+      "demonstrated_skills": [
+        "Python",
+        "Data Validation",
+        "Workflow Design",
+        "Documentation"
+      ],
+      "career_pathways": [
+        "business-operations",
+        "data-analytics",
+        "ai-automation"
+      ],
+      "curated_samples": [],
+      "existing_public_references": [],
+      "sample_review": "Requires owner approval",
+      "decision": "No additional private code, screenshots or operational data published; retain the verified public case study.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "funding-workflows",
+      "name": "Funding operations",
+      "case_study": "case-study-funding-workflows.html",
+      "demonstrated_skills": [
+        "Research",
+        "Documentation",
+        "Workflow Design",
+        "Data Quality"
+      ],
+      "career_pathways": [
+        "business-operations",
+        "ai-automation"
+      ],
+      "curated_samples": [],
+      "existing_public_references": [],
+      "sample_review": "Requires owner approval",
+      "decision": "No additional private code, screenshots or operational data published; retain the verified public case study.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "financial-tracking",
+      "name": "Financial tracking",
+      "case_study": "case-study-financial-tracking.html",
+      "demonstrated_skills": [
+        "Data Quality",
+        "Documentation"
+      ],
+      "career_pathways": [
+        "business-operations",
+        "data-analytics"
+      ],
+      "curated_samples": [],
+      "existing_public_references": [],
+      "sample_review": "Requires owner approval",
+      "decision": "No additional private code, screenshots or operational data published; retain the verified public case study.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "fame",
+      "name": "Community workflow automation",
+      "case_study": "case-study-fame.html",
+      "demonstrated_skills": [
+        "Python",
+        "Workflow Design",
+        "AI-Assisted Development"
+      ],
+      "career_pathways": [
+        "software-engineering",
+        "ai-automation"
+      ],
+      "curated_samples": [],
+      "existing_public_references": [],
+      "sample_review": "Requires owner approval",
+      "decision": "No additional private code, screenshots or operational data published; retain the verified public case study.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "field-atlas",
+      "name": "Field Atlas portfolio",
+      "case_study": "case-study-field-atlas.html",
+      "demonstrated_skills": [
+        "JavaScript",
+        "Data Validation"
+      ],
+      "career_pathways": [
+        "software-engineering",
+        "software-qa"
+      ],
+      "curated_samples": [
+        "field-atlas-source",
+        "portfolio-test-plan"
+      ],
+      "existing_public_references": [],
+      "sample_review": "Approved for public release",
+      "decision": "Publish only the curated safe samples and already public source links.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "prompt-kit",
+      "name": "Prompt Kit",
+      "case_study": "case-study-prompt-kit.html",
+      "demonstrated_skills": [
+        "Python",
+        "Documentation",
+        "Data Validation"
+      ],
+      "career_pathways": [
+        "ai-automation",
+        "software-engineering"
+      ],
+      "curated_samples": [],
+      "existing_public_references": [
+        "https://github.com/brandonduplantier-juice/prompt-kit"
+      ],
+      "sample_review": "Approved for public release",
+      "decision": "Publish only the curated safe samples and already public source links.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "aniimo-planner",
+      "name": "Aniimo Potential Planner",
+      "case_study": "case-study-aniimo-planner.html",
+      "demonstrated_skills": [
+        "JavaScript",
+        "Data Validation"
+      ],
+      "career_pathways": [
+        "software-engineering"
+      ],
+      "curated_samples": [],
+      "existing_public_references": [
+        "https://github.com/brandonduplantier-juice/aniimo-stats"
+      ],
+      "sample_review": "Approved for public release",
+      "decision": "Publish only the curated safe samples and already public source links.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "career-ops-contribution",
+      "name": "Career-Ops configuration import checks",
+      "case_study": "case-study-career-ops-contribution.html",
+      "demonstrated_skills": [
+        "Automated Testing",
+        "Documentation"
+      ],
+      "career_pathways": [
+        "software-qa",
+        "ai-automation"
+      ],
+      "curated_samples": [
+        "career-ops-source"
+      ],
+      "existing_public_references": [
+        "https://github.com/brandonduplantier-juice/career-ops/commit/1fd73458fea8fbf050a1dc2a118fb4c83deab7f7"
+      ],
+      "sample_review": "Approved for public release",
+      "decision": "Publish only the curated safe samples and already public source links.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "fisheries-imagery",
+      "name": "Fisheries imagery and labeling",
+      "case_study": "case-study-fisheries-imagery.html",
+      "demonstrated_skills": [
+        "Python",
+        "Data Validation"
+      ],
+      "career_pathways": [
+        "data-analytics",
+        "ai-automation"
+      ],
+      "curated_samples": [],
+      "existing_public_references": [],
+      "sample_review": "Requires owner approval",
+      "decision": "No additional private code, screenshots or operational data published; retain the verified public case study.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "configuration-comparison",
+      "name": "Game configuration comparison lab",
+      "case_study": "case-study-configuration-comparison.html",
+      "demonstrated_skills": [
+        "Python",
+        "SQLite",
+        "Data Quality"
+      ],
+      "career_pathways": [
+        "software-qa",
+        "data-analytics"
+      ],
+      "curated_samples": [],
+      "existing_public_references": [],
+      "sample_review": "Requires owner approval",
+      "decision": "No additional private code, screenshots or operational data published; retain the verified public case study.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "aging-clock-dashboard",
+      "name": "Interactive DNA aging-clock dashboard",
+      "case_study": "case-study-aging-clock-dashboard.html",
+      "demonstrated_skills": [
+        "Streamlit",
+        "Python",
+        "Bioinformatics"
+      ],
+      "career_pathways": [
+        "bioinformatics",
+        "data-analytics"
+      ],
+      "curated_samples": [],
+      "existing_public_references": [
+        "https://github.com/brandonduplantier-juice/aging-clock/blob/main/streamlit_app.py"
+      ],
+      "sample_review": "Approved for public release",
+      "decision": "Publish only the curated safe samples and already public source links.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "readmission-r",
+      "name": "Readmission odds in R",
+      "case_study": "case-study-readmission-r.html",
+      "demonstrated_skills": [
+        "R",
+        "Data Validation"
+      ],
+      "career_pathways": [
+        "data-analytics"
+      ],
+      "curated_samples": [],
+      "existing_public_references": [],
+      "sample_review": "Requires owner approval",
+      "decision": "No additional private code, screenshots or operational data published; retain the verified public case study.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "readmission-python",
+      "name": "Readmission classification in Python",
+      "case_study": "case-study-readmission-python.html",
+      "demonstrated_skills": [
+        "Python",
+        "scikit-learn"
+      ],
+      "career_pathways": [
+        "data-analytics"
+      ],
+      "curated_samples": [],
+      "existing_public_references": [],
+      "sample_review": "Requires owner approval",
+      "decision": "No additional private code, screenshots or operational data published; retain the verified public case study.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "readmission-power-bi",
+      "name": "Hospital readmission Power BI dashboard",
+      "case_study": "case-study-readmission-power-bi.html",
+      "demonstrated_skills": [
+        "Power BI",
+        "DAX"
+      ],
+      "career_pathways": [
+        "data-analytics"
+      ],
+      "curated_samples": [],
+      "existing_public_references": [],
+      "sample_review": "Requires owner approval",
+      "decision": "No additional private code, screenshots or operational data published; retain the verified public case study.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "readmission-excel",
+      "name": "Hospital readmission Excel workbook",
+      "case_study": "case-study-readmission-excel.html",
+      "demonstrated_skills": [
+        "Excel",
+        "Data Validation"
+      ],
+      "career_pathways": [
+        "data-analytics"
+      ],
+      "curated_samples": [],
+      "existing_public_references": [],
+      "sample_review": "Requires owner approval",
+      "decision": "No additional private code, screenshots or operational data published; retain the verified public case study.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "readmission-snowflake",
+      "name": "Snowflake readmission SQL study",
+      "case_study": "case-study-readmission-snowflake.html",
+      "demonstrated_skills": [
+        "SQL",
+        "Python"
+      ],
+      "career_pathways": [
+        "data-analytics"
+      ],
+      "curated_samples": [],
+      "existing_public_references": [],
+      "sample_review": "Requires owner approval",
+      "decision": "No additional private code, screenshots or operational data published; retain the verified public case study.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "readmission-looker",
+      "name": "Looker Studio readmission report",
+      "case_study": "case-study-readmission-looker.html",
+      "demonstrated_skills": [
+        "Looker Studio",
+        "Data Validation"
+      ],
+      "career_pathways": [
+        "data-analytics"
+      ],
+      "curated_samples": [],
+      "existing_public_references": [
+        "https://datastudio.google.com/reporting/7d8410ea-6d2c-4c91-9f24-ab16f2809e22"
+      ],
+      "sample_review": "Approved for public release",
+      "decision": "Publish only the curated safe samples and already public source links.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "readmission-sheets",
+      "name": "Google Sheets readmission analysis",
+      "case_study": "case-study-readmission-sheets.html",
+      "demonstrated_skills": [
+        "Google Sheets",
+        "Data Validation"
+      ],
+      "career_pathways": [
+        "data-analytics"
+      ],
+      "curated_samples": [],
+      "existing_public_references": [],
+      "sample_review": "Requires owner approval",
+      "decision": "No additional private code, screenshots or operational data published; retain the verified public case study.",
+      "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    }
+  ],
+  "withheld": [
+    {
+      "project": "UNPHUCKED",
+      "sample": "Private planning engines, vault internals, native modules and release artifacts",
+      "classification": "Must remain private",
+      "reason": "Proprietary implementation, security-sensitive details and non-public distribution controls."
+    },
+    {
+      "project": "UNPHUCKED",
+      "sample": "Later candidate screenshot sets",
+      "classification": "Must remain private",
+      "reason": "32 captured PNG files have invalid image signatures; not presented as rendered evidence."
+    },
+    {
+      "project": "Omega",
+      "sample": "Proprietary orchestration, policy and resource-allocation implementation",
+      "classification": "Requires owner approval",
+      "reason": "Potential intellectual-property value; generic workflow demonstration published instead."
+    },
+    {
+      "project": "Left-Handed Controller",
+      "sample": "Hardware design and non-public calibration implementation",
+      "classification": "Requires owner approval",
+      "reason": "Potential patent/IP exposure; standard independent response-curve example only."
+    },
+    {
+      "project": "New Normal",
+      "sample": "Personal health histories and private source",
+      "classification": "Must remain private",
+      "reason": "Health privacy and proprietary implementation."
+    },
+    {
+      "project": "Beauty merchant platform",
+      "sample": "Merchant records, credentials and private operational interfaces",
+      "classification": "Requires owner approval",
+      "reason": "Client/business confidentiality; published case study remains the safe boundary."
+    },
+    {
+      "project": "Search and rescue",
+      "sample": "Operational locations, casualty records and small identifiable groups",
+      "classification": "Must remain private",
+      "reason": "Operational privacy; existing approved explanation is retained."
+    },
+    {
+      "project": "Warframe Simulation Lab",
+      "sample": "Unlicensed game assets and private simulator source",
+      "classification": "Requires owner approval",
+      "reason": "Third-party rights and proprietary modeling; new generic probability example only."
+    }
+  ]
+}

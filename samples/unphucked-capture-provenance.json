@@ -1,0 +1,66 @@
+[
+  {
+    "screen": "today",
+    "source": "corrected-before_today.png",
+    "build": "8e18ca9",
+    "sha256": "16c5865bdb15290dc06ad2332c97bae1a99529857e39dab7805c0a61044dcea9",
+    "safety": "Approved for public release",
+    "sanitization": "Original synthetic/empty-state capture; no cropping, fabricated UI or personal records."
+  },
+  {
+    "screen": "money",
+    "source": "corrected-money_tab.png",
+    "build": "8e18ca9",
+    "sha256": "390c25405997bea790159b3b58ed18f8a7a363a878371e62c9b1f6b2d57f004c",
+    "safety": "Approved for public release",
+    "sanitization": "Original synthetic/empty-state capture; no cropping, fabricated UI or personal records."
+  },
+  {
+    "screen": "body",
+    "source": "corrected-body_tab.png",
+    "build": "8e18ca9",
+    "sha256": "9e9cb16e5f1420741cbc73df8e584a78e71e1613db9c41db197fb0981bf19685",
+    "safety": "Approved for public release",
+    "sanitization": "Original synthetic/empty-state capture; no cropping, fabricated UI or personal records."
+  },
+  {
+    "screen": "life",
+    "source": "corrected-life_tab.png",
+    "build": "8e18ca9",
+    "sha256": "86adb161243f88a1850f33edff081b6a73b6358af58ff3491f35fac2c71d2ff9",
+    "safety": "Approved for public release",
+    "sanitization": "Original synthetic/empty-state capture; no cropping, fabricated UI or personal records."
+  },
+  {
+    "screen": "training",
+    "source": "corrected-plan_built.png",
+    "build": "8e18ca9",
+    "sha256": "1d92b01b28fdaafbb9dae288abca02a9e11650f82c63a726af77ff09ca69aaa0",
+    "safety": "Approved for public release",
+    "sanitization": "Original synthetic/empty-state capture; no cropping, fabricated UI or personal records."
+  },
+  {
+    "screen": "appearance",
+    "source": "corrected-appearance.png",
+    "build": "8e18ca9",
+    "sha256": "aa9b4c70bbe2f93e1771998ae76416f732061ecfba2e2e193ed5d0c9e24af651",
+    "safety": "Approved for public release",
+    "sanitization": "Original synthetic/empty-state capture; no cropping, fabricated UI or personal records."
+  },
+  {
+    "screen": "coach",
+    "source": "corrected-coach.png",
+    "build": "8e18ca9",
+    "sha256": "21b588618db343a0a233b57e7bfa01a5e045068d311186a486d781f1230c1d06",
+    "safety": "Approved for public release",
+    "sanitization": "Original synthetic/empty-state capture; no cropping, fabricated UI or personal records."
+  },
+  {
+    "screen": "account",
+    "source": "corrected-account.png",
+    "build": "8e18ca9",
+    "sha256": "c94f47b08bba0d927dbf1f2cdb7129aeccdfc14ef391c2944e3f6ed7c4af8700",
+    "safety": "Approved for public release",
+    "sanitization": "Original synthetic/empty-state capture; no cropping, fabricated UI or personal records."
+  }
+]

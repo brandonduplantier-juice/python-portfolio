@@ -4,6 +4,7 @@ const base = process.env.PORTFOLIO_TEST_URL || 'http://127.0.0.1:8765/';
 const baseline = process.env.PORTFOLIO_BASELINE_URL || 'http://127.0.0.1:8766/';
 const widths = [320,390,480,760,768,1024,1280,1440,1920,2560,3440];
 const resumes = ['general','data-analytics','software-engineering','software-qa','ai-automation','business-operations','bioinformatics'];
+const capabilities = JSON.parse(readFileSync(new URL('../studio/capabilities.json',import.meta.url)));
 const observeShifts = page => page.addInitScript(() => {
   window.atlasShifts = [];
   if (PerformanceObserver.supportedEntryTypes?.includes('layout-shift'))
@@ -39,7 +40,7 @@ for(const width of widths) test(`Atlas stable through every hover, focus and sel
       await expect(node).toHaveAttribute('aria-pressed','true');
       const active=page.locator('.map-panel:not([inert])');
       await expect(active).toHaveCount(1);
-      await expect(active.locator('a')).toHaveCount(3);
+      await expect(active.locator('a')).toHaveCount(capabilities[i].projects.length+1);
       expect(await active.evaluate(x=>x.scrollHeight<=x.clientHeight+1)).toBeTruthy();
       samples.push({input,index:i,...await layout(page)});
     }

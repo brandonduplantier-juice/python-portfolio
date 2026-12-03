@@ -36,9 +36,11 @@ Technical Support Specialist | Geek Squad
 
 January 2013-December 2014 | Diagnosed and resolved computer hardware and software problems.
 
-SELECTED PROJECT
+SELECTED PROJECTS
 
 Integration testing | All 240 tests passed on a temporary combined branch. A separate compatibility check exposed a shared-import conflict before integration.
+
+UNPHUCKED | Directed AI-assisted React Native/Django development; defined review, undo and missing-data requirements. Reviewed dated Android candidate evidence, keeping source, automated tests and device acceptance distinct. Independent private project.
 
 EDUCATION AND TRAINING
 
