@@ -1494,7 +1494,7 @@ select {
   #main-nav a { position: relative; }
   #main-nav a::after { content: ''; position: absolute; height: 1px; background: var(--gold); inset: auto 0 -5px; transform: scaleX(0); transform-origin: left; transition: transform 180ms var(--ease-out); }
   #main-nav a:hover::after, #main-nav a:focus-visible::after { transform: scaleX(1); }
-  .lab-tabs button, .lab-panel button, .stage-controls button, summary { transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease; }
+  .lab-controls button, .quick button, .clear, .theme, summary { transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease; }
   .section-intro h2, .directory-heading h2 { animation: settle 450ms var(--ease-out); }
   @supports (animation-timeline: view()) {
     .project { animation: settle 1ms linear both; animation-timeline: view(); animation-range: entry 0% entry 28%; }
@@ -1505,3 +1505,19 @@ select {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* Lab descriptions share their maximum intrinsic size, just like the Atlas. */
+.stage-info { display: grid; min-height: 0; }
+.stage-panel { grid-area: 1/1; margin: 0; min-width: 0; }
+.stage-panel[inert] { visibility: hidden; pointer-events: none; }
+.lab-controls button:hover:not(:disabled), .quick button:hover, .clear:hover { border-color: var(--gold); }
+.lab-controls button:active:not(:disabled) { background: var(--lift); }
+.lab-controls button:disabled { cursor: default; opacity: .55; }
+@media (prefers-reduced-motion: no-preference) {
+  .stage-panel { transition: opacity 160ms ease, visibility 160ms; opacity: 1; }
+  .stage-panel[inert] { opacity: 0; }
+}
+
+.run-status { display: grid; }
+.run-status > p { grid-area: 1/1; }
+.run-status > [inert] { visibility: hidden; }

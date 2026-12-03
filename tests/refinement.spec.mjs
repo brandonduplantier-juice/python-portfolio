@@ -56,7 +56,7 @@ for(const width of widths) test(`Atlas stable through every hover, focus and sel
   await page.screenshot({path:info.outputPath(`after-atlas-${width}.png`)});
   const shifts=await page.evaluate(()=>window.atlasShifts);
   expect(shifts.reduce((n,s)=>n+s.value,0)).toBe(0);
-  await info.attach('interaction-layout.json',{body:JSON.stringify({samples,shifts},null,2),contentType:'application/json'});
+  await info.attach('interaction-layout.json',{body:JSON.stringify({samples,shifts,layoutShiftSupported:await page.evaluate(()=>PerformanceObserver.supportedEntryTypes?.includes('layout-shift'))},null,2),contentType:'application/json'});
 });
 for(const key of resumes) test(`PDF visibly renders and downloads: ${key}`,async({page},info)=>{
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
@@ -126,3 +126,21 @@ test('PDF failure and JavaScript-disabled pages retain useful fallbacks',async({
   await plain.goto(base);await expect(plain.locator('#projects li')).toHaveCount(44);await expect(plain.locator('h1')).toBeVisible();
   await plain.goto(base+'resume-viewer.html');await expect(plain.locator('noscript a')).toHaveCount(7);await context.close();
 });
+
+ test('Lab controls preserve surrounding layout at every width',async({page},info)=>{
+  for(const width of widths) {
+    await page.setViewportSize({width,height:900});await page.goto(base+'lab.html');
+    await page.evaluate(()=>document.fonts.ready);
+    const positions=[];
+    const measure=()=>page.evaluate(()=>({chart:document.querySelector('#traffic').getBoundingClientRect().top+scrollY,footer:document.querySelector('.foot').getBoundingClientRect().top+scrollY}));
+    for(const stage of await page.locator('[data-stage]').all()) {await stage.click();positions.push(await measure());}
+    for(const unit of await page.locator('[data-unit]').all()) {await unit.click();positions.push(await measure());}
+    await page.locator('#fault').check();
+    for(let n=0;n<3;n++){await page.locator('#advance').click();positions.push(await measure());}
+    await page.locator('#fault').uncheck();
+    for(let n=0;n<2;n++){await page.locator('#advance').click();positions.push(await measure());}
+    await page.locator('#restart').click();positions.push(await measure());
+    for(const key of ['chart','footer'])expect(Math.max(...positions.map(x=>x[key]))-Math.min(...positions.map(x=>x[key]))).toBeLessThan(.1);
+    await info.attach('lab-'+width+'.json',{body:JSON.stringify(positions),contentType:'application/json'});
+  }
+ });

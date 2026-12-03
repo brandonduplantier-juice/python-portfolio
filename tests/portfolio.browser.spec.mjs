@@ -83,7 +83,7 @@ for (const width of [320, 390, 768, 1024, 1440, 1920]) {
       await expect(page.locator("#data-validation a")).not.toHaveCount(0);
       await page.goto(base + "lab.html");
       await page.getByRole("button", { name: "Calibration" }).click();
-      await expect(page.locator("#stage-info")).toContainText(
+      await expect(page.locator("#stage-info .stage-panel:not([inert])")).toContainText(
         "Normalized value",
       );
       await page.getByRole("button", { name: "Index (2018 = 100)" }).click();

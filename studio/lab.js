@@ -1,23 +1,3 @@
-const components = [
-  [
-    "Input",
-    "Raw control values enter the parser.",
-    "Raw event",
-    "Parsed control value",
-  ],
-  [
-    "Calibration",
-    "The calibration step normalizes input for the selected control.",
-    "Parsed value and calibration settings",
-    "Normalized value",
-  ],
-  [
-    "Mapping",
-    "A mapping associates the normalized control with an intended action.",
-    "Normalized value and mapping",
-    "Mapped action",
-  ],
-];
 function exclusive(buttons, selected) {
   buttons.forEach((b) =>
     b.setAttribute("aria-pressed", String(b === selected)),
@@ -26,21 +6,10 @@ function exclusive(buttons, selected) {
 const stages = document.querySelectorAll("[data-stage]");
 function showStage(button) {
   exclusive(stages, button);
-  const [name, description, input, output] =
-    components[Number(button.dataset.stage)];
-  const info = document.getElementById("stage-info");
-  info.replaceChildren();
-  for (const [term, value] of [
-    [name, description],
-    ["Receives", input],
-    ["Produces", output],
-  ]) {
-    const dt = document.createElement("dt"),
-      dd = document.createElement("dd");
-    dt.textContent = term;
-    dd.textContent = value;
-    info.append(dt, dd);
-  }
+  document.querySelectorAll("[data-stage-panel]").forEach((panel, index) => {
+    panel.inert = index !== Number(button.dataset.stage);
+    panel.setAttribute("aria-hidden", String(panel.inert));
+  });
 }
 stages.forEach((b) => b.addEventListener("click", () => showStage(b)));
 showStage(stages[0]);

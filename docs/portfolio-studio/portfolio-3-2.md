@@ -12,6 +12,7 @@ The production general PDF URL displayed an empty dark browser surface in the in
 - Atlas descriptions occupy the same intrinsic CSS grid cell. Invisible inert panels still determine the cell size, including at narrow widths and enlarged text. No guessed fixed height, clipped content, resize observer or runtime measuring loop. Only the selected panel is focusable/readable to assistive technology.
 - The existing topographic artwork is preserved as inline SVG. Its contours draw once, selections highlight the matching connection, descriptions crossfade and nodes respond to focus/press. Content remains visible throughout entrance motion. Reduced motion disables animation, transition and smooth scrolling.
 - Wide layouts expand to a 1,680-pixel frame with bounded introduction measure. Project imagery, navigation, links and controls receive short transform/color transitions. Directory rows remain compact. No new accomplishment claims, screenshots, metrics or fabricated interfaces.
+- The Lab audit also reproduced description and workflow-message shifts. Both now reserve their longest intrinsic content, with the original demonstrations and results preserved.
 
 ## Verification and evidence
 

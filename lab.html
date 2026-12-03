@@ -27,7 +27,7 @@
 <h2>Follow a record.</h2>
 <p>Inspect a simplified input pipeline inspired by the controller software.</p><a href="case-study-controller-software.html">Read the controller case study →</a></div>
 <div>
-<div class="lab-controls" aria-label="Pipeline components"><button data-stage="0" aria-pressed="true">Input</button><button data-stage="1" aria-pressed="false">Calibration</button><button data-stage="2" aria-pressed="false">Mapping</button></div><dl id="stage-info" class="stage-info" aria-live="polite"><dt>Input</dt><dd>Raw control values enter the parser.</dd></dl></div></section>
+<div class="lab-controls" aria-label="Pipeline components"><button data-stage="0" aria-pressed="true">Input</button><button data-stage="1" aria-pressed="false">Calibration</button><button data-stage="2" aria-pressed="false">Mapping</button></div><div id="stage-info" class="stage-info" aria-live="polite"><dl class="stage-panel" data-stage-panel="0"><dt>Input</dt><dd>Raw control values enter the parser.</dd><dt>Receives</dt><dd>Raw event</dd><dt>Produces</dt><dd>Parsed control value</dd></dl><dl class="stage-panel" data-stage-panel="1" inert aria-hidden="true"><dt>Calibration</dt><dd>The calibration step normalizes input for the selected control.</dd><dt>Receives</dt><dd>Parsed value and calibration settings</dd><dt>Produces</dt><dd>Normalized value</dd></dl><dl class="stage-panel" data-stage-panel="2" inert aria-hidden="true"><dt>Mapping</dt><dd>A mapping associates the normalized control with an intended action.</dd><dt>Receives</dt><dd>Normalized value and mapping</dd><dt>Produces</dt><dd>Mapped action</dd></dl></div></div></section>
 <section class="experiment">
 <div>
 <p class="eyeline">DATA VISUALIZATION</p>
@@ -46,7 +46,7 @@
 <p>Step through a fictional job. Introduce a missing result to see how validation changes the next action.</p><a href="case-study-omega.html">Explore Omega’s architecture →</a></div>
 <div><ol id="workflow" class="steps"><li aria-current="step">Plan</li><li>Execute</li><li>Validate</li><li>Review</li><li>Complete</li></ol>
 <label class="check"><input type="checkbox" id="fault"> Simulate a missing result</label>
-<p role="status" id="run-state">Ready to execute the plan.</p>
+<div class="run-status"><p role="status" id="run-state">Ready to execute the plan.</p><p inert aria-hidden="true">Execution produced a sample result.</p><p inert aria-hidden="true">Checking the sample result.</p><p inert aria-hidden="true">Validation passed. The result is ready for review.</p><p inert aria-hidden="true">Review complete. The simulated result is accepted.</p><p inert aria-hidden="true">Validation stopped. Clear the simulated fault and validate again.</p></div>
 <div class="lab-controls"><button id="advance">Next step →</button><button id="restart">Reset</button></div></div></section>
 <details class="appendix"><summary>About these demonstrations</summary>
 <p>The traffic figures come from the tailoring shop’s analytics. The controller diagram and the job walkthrough are simulations. You can use all three with a keyboard.</p></details></div></main>
