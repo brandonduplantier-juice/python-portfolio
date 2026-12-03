@@ -1,74 +1,68 @@
-html = open('index.html', 'r', encoding='utf-8').read()
+"""Refresh the static project cards in the portfolio from project-evidence.json.
 
-# Find and replace the tags div
-old_tags = html[html.find('<div class="tags">'):html.find('</div>', html.find('<div class="tags">'))+6]
+Run without arguments to update the home, archive and six career pathways.
+Use --check to detect stale content without modifying pages.
+"""
+import argparse
+import json
+import re
+from html import escape
+from pathlib import Path
 
-new_section = '''<p class="filter-label">Filter by skill</p>
-  <div class="tags">
-    <span class="tag tag-all" data-filter="all">All Projects</span>
-    <span class="tag" data-filter="power-bi">Power BI</span>
-    <span class="tag" data-filter="tableau">Tableau</span>
-    <span class="tag" data-filter="looker">Looker Studio</span>
-    <span class="tag" data-filter="python">Python</span>
-    <span class="tag" data-filter="sql">SQL</span>
-    <span class="tag" data-filter="ml">Machine Learning</span>
-    <span class="tag" data-filter="sheets">Google Sheets</span>
-    <span class="tag" data-filter="healthcare">Healthcare</span>
-    <span class="tag" data-filter="dax">DAX</span>
-  </div>'''
+ROOT = Path(__file__).resolve().parent
+REGION = re.compile(
+    r'<!-- project-copy: ([a-z0-9-]+) -->.*?<!-- end project-copy -->',
+    re.DOTALL,
+)
 
-html = html.replace(old_tags, new_section)
 
-# Add data-tags to cards
-html = html.replace('href="https://github.com/brandonduplantier-juice/python-portfolio/tree/main/Hospital-Readmission-PowerBI"', 'href="https://github.com/brandonduplantier-juice/python-portfolio/tree/main/Hospital-Readmission-PowerBI" data-tags="power-bi healthcare dax"')
-html = html.replace('href="https://github.com/brandonduplantier-juice/python-portfolio/tree/main/HR-Attrition-PowerBI"', 'href="https://github.com/brandonduplantier-juice/python-portfolio/tree/main/HR-Attrition-PowerBI" data-tags="power-bi python dax"')
-html = html.replace('href="https://public.tableau.com/views/global_happiness_dashboard/GlobalHappinessDashboard2019"', 'href="https://public.tableau.com/views/global_happiness_dashboard/GlobalHappinessDashboard2019" data-tags="tableau python"')
-html = html.replace('href="https://datastudio.google.com/reporting/7d8410ea-6d2c-4c91-9f24-ab16f2809e22"', 'href="https://datastudio.google.com/reporting/7d8410ea-6d2c-4c91-9f24-ab16f2809e22" data-tags="looker healthcare sheets"')
-html = html.replace('href="https://github.com/brandonduplantier-juice/python-portfolio/tree/main/Readmission-Prediction-Model"', 'href="https://github.com/brandonduplantier-juice/python-portfolio/tree/main/Readmission-Prediction-Model" data-tags="python ml healthcare"')
-html = html.replace('href="https://docs.google.com/spreadsheets/d/15A3XCNeAAntAN3o3DH4Z97v85CsdN2afLzj7Zy2zYhY/edit?usp=sharing"', 'href="https://docs.google.com/spreadsheets/d/15A3XCNeAAntAN3o3DH4Z97v85CsdN2afLzj7Zy2zYhY/edit?usp=sharing" data-tags="sheets healthcare"')
-html = html.replace('href="https://github.com/brandonduplantier-juice/python-portfolio/tree/main/SQL-Analytics-Portfolio"', 'href="https://github.com/brandonduplantier-juice/python-portfolio/tree/main/SQL-Analytics-Portfolio" data-tags="sql"')
-html = html.replace('href="https://github.com/brandonduplantier-juice/python-portfolio/tree/main/Grammys%20-%20Website%20Analytics%20Project"', 'href="https://github.com/brandonduplantier-juice/python-portfolio/tree/main/Grammys%20-%20Website%20Analytics%20Project" data-tags="python"')
-html = html.replace('href="https://github.com/brandonduplantier-juice/python-portfolio/tree/main/LiveLab"', 'href="https://github.com/brandonduplantier-juice/python-portfolio/tree/main/LiveLab" data-tags="python"')
-html = html.replace('href="https://github.com/brandonduplantier-juice/python-portfolio"', 'href="https://github.com/brandonduplantier-juice/python-portfolio" data-tags="python"')
+def card_copy(project):
+    display = project["presentation"]
+    name = escape(display["name"])
+    target = escape(project["file"], quote=True)
+    links = []
+    for skill in display["skill_links"][:3]:
+        href = escape(skill["href"], quote=True)
+        links.append(f'    <a class="skill" href="{href}">{escape(skill["name"])}</a>')
+    return "\n".join([
+        f'<!-- project-copy: {project["id"]} -->',
+        '<div class="project-copy">',
+        '  <div class="project-meta">',
+        f'    <span>{escape(display["industry"])}</span>',
+        f'    <span>{escape(display["status"])}</span>',
+        '  </div>',
+        f'  <h3><a class="stretch" href="{target}">{name} <span aria-hidden="true">↗</span></a></h3>',
+        f'  <p>{escape(display["question"])}</p>',
+        f'  <p class="result">{escape(display["result"])}</p>',
+        '  <div class="skills">',
+        *links,
+        '  </div>',
+        '</div>',
+        '<!-- end project-copy -->',
+    ])
 
-# Add CSS for filter
-css_addition = '''
-  .tag-all { background: var(--accent); color: #fff; border-color: var(--accent); }
-  .tag-all.inactive { background: transparent; color: var(--mid); border-color: var(--rule); }
-  .tag { cursor: pointer; transition: all 0.15s ease; user-select: none; }
-  .tag:hover { border-color: var(--accent); color: var(--accent); }
-  .tag.active { background: var(--accent); color: #fff; border-color: var(--accent); }
-  .card.hidden { display: none; }
-  .filter-label { font-family: "DM Mono", monospace; font-size: 0.65rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--mid); margin-bottom: 0.75rem; margin-top: 1.5rem; }
-  .no-results { display: none; grid-column: 1 / -1; text-align: center; padding: 3rem; font-family: "DM Mono", monospace; font-size: 0.8rem; color: var(--mid); }'''
 
-html = html.replace('</style>', css_addition + '\n</style>')
+def refresh(check):
+    projects = json.loads((ROOT / "project-evidence.json").read_bytes())
+    catalog = {project["id"]: project for project in projects}
+    stale = []
+    for page in [ROOT / "index.html", ROOT / "work.html", *sorted(ROOT.glob("pathway-*.html"))]:
+        original = page.read_text(encoding="utf-8")
+        ids = REGION.findall(original)
+        if not ids or len(ids) != len(set(ids)):
+            raise ValueError(f"Missing or repeated project cards in {page.name}")
+        if page.name == "work.html" and set(ids) != set(catalog):
+            raise ValueError("Archive and evidence manifest differ")
+        rendered = REGION.sub(lambda match: card_copy(catalog[match[1]]), original)
+        if original != rendered:
+            stale.append(page.name)
+            if not check:
+                page.write_text(rendered, encoding="utf-8")
+    if check and stale:
+        raise SystemExit("Stale project cards in " + ", ".join(stale))
 
-# Add JS before closing body
-js = '''
-<script>
-  const tags = document.querySelectorAll(".tag[data-filter]");
-  const cards = document.querySelectorAll(".card[data-tags]");
-  let active = "all";
-  tags.forEach(tag => {
-    tag.addEventListener("click", () => {
-      active = tag.dataset.filter;
-      tags.forEach(t => { t.classList.remove("active"); if(t.dataset.filter==="all") t.classList.add("inactive"); });
-      tag.classList.add("active");
-      if(tag.dataset.filter==="all") tag.classList.remove("inactive");
-      let visible = 0;
-      cards.forEach(card => {
-        const ct = card.dataset.tags.split(" ");
-        if(active==="all" || ct.includes(active)) { card.classList.remove("hidden"); visible++; }
-        else card.classList.add("hidden");
-      });
-    });
-  });
-</script>'''
 
-html = html.replace('</body>', js + '\n</body>')
-
-open('index.html', 'w', encoding='utf-8').write(html)
-print('Done. Length:', len(html))
-print('All Projects found:', 'All Projects' in html)
-print('filter-label found:', 'filter-label' in html)
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true")
+    refresh(parser.parse_args().check)

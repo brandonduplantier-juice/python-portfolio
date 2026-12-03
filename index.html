@@ -1,722 +1,164 @@
-<!DOCTYPE html>
-
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Brandon Duplantier | Software Engineering, Computational Biology &amp; Data Science</title>
-<meta content="Software engineering, AI-assisted product development, computational biology and data science. Explore published case studies, research results and project limitations." name="description"/>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=DM+Mono:wght@300;400;500&amp;family=DM+Sans:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
-<style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  :root {
-    --ink: #0f0f0f;
-    --paper: #f5f2ec;
-    --accent: #1a3a5c;
-    --accent2: #c8401e;
-    --mid: #6b6560;
-    --rule: #d8d3cb;
-    --card-bg: #ffffff;
-  }
-  html { font-size: 16px; }
-  body {
-    background: var(--paper);
-    color: var(--ink);
-    font-family: 'DM Sans', sans-serif;
-    font-weight: 300;
-    line-height: 1.6;
-    min-height: 100vh;
-  }
-  body::before {
-    content: '';
-    position: fixed;
-    inset: 0;
-    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
-    pointer-events: none;
-    z-index: 0;
-  }
-  header {
-    position: relative;
-    z-index: 1;
-    padding: 5rem 6rem 3rem;
-    border-bottom: 1px solid var(--rule);
-    display: grid;
-    grid-template-columns: 1fr auto;
-    align-items: end;
-    gap: 2rem;
-  }
-  .header-label {
-    font-family: 'DM Mono', monospace;
-    font-size: 0.7rem;
-    font-weight: 500;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-    color: var(--accent2);
-    margin-bottom: 1rem;
-  }
-  h1 {
-    font-family: 'DM Serif Display', serif;
-    font-size: clamp(2.8rem, 5vw, 4.5rem);
-    line-height: 1.05;
-    color: var(--ink);
-    letter-spacing: -0.02em;
-  }
-  h1 em { font-style: italic; color: var(--accent); }
-  .header-meta { text-align: right; }
-  .header-meta p {
-    font-family: 'DM Mono', monospace;
-    font-size: 0.72rem;
-    color: var(--mid);
-    line-height: 1.8;
-  }
-  .header-meta a {
-    color: var(--accent);
-    text-decoration: none;
-    border-bottom: 1px solid var(--accent);
-    padding-bottom: 1px;
-    transition: color 0.2s, border-color 0.2s;
-  }
-  .header-meta a:hover { color: var(--accent2); border-color: var(--accent2); }
-  .intro {
-    position: relative;
-    z-index: 1;
-    padding: 2.5rem 6rem;
-    border-bottom: 1px solid var(--rule);
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 3rem;
-  }
-  .intro-text {
-    font-size: 1.05rem;
-    color: var(--mid);
-    max-width: 680px;
-    line-height: 1.75;
-  }
-  .intro-text strong { color: var(--ink); font-weight: 500; }
-  .tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-    margin-left: auto;
-    flex-shrink: 0;
-  }
-  .tag {
-    font-family: 'DM Mono', monospace;
-    font-size: 0.65rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    padding: 0.3rem 0.75rem;
-    border: 1px solid var(--rule);
-    border-radius: 2px;
-    color: var(--mid);
-    white-space: nowrap;
-  }
-  .tag.highlight { background: var(--accent); color: #fff; border-color: var(--accent); }
-  .section-header {
-    position: relative;
-    z-index: 1;
-    padding: 2.5rem 6rem 1rem;
-    display: flex;
-    align-items: baseline;
-    gap: 1.5rem;
-  }
-  .section-header h2 {
-    font-family: 'DM Mono', monospace;
-    font-size: 0.7rem;
-    font-weight: 500;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-    color: var(--mid);
-  }
-  .section-header::after {
-    content: '';
-    flex: 1;
-    height: 1px;
-    background: var(--rule);
-  }
-  .projects {
-    position: relative;
-    z-index: 1;
-    padding: 0 6rem 4rem;
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
-    gap: 1.5rem;
-  }
-  .card {
-    background: var(--card-bg);
-    border: 1px solid var(--rule);
-    border-radius: 3px;
-    padding: 2rem;
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
-    text-decoration: none;
-    color: inherit;
-    position: relative;
-    overflow: hidden;
-  }
-  .card::before {
-    content: '';
-    position: absolute;
-    top: 0; left: 0; right: 0;
-    height: 3px;
-    background: var(--accent);
-    transform: scaleX(0);
-    transform-origin: left;
-    transition: transform 0.3s ease;
-  }
-  .card:hover { transform: translateY(-3px); box-shadow: 0 12px 32px rgba(0,0,0,0.08); border-color: transparent; }
-  .card:hover::before { transform: scaleX(1); }
-  .card.featured::before { background: var(--accent2); transform: scaleX(1); }
-  .card-top { display: flex; justify-content: space-between; align-items: flex-start; }
-  .card-type {
-    font-family: 'DM Mono', monospace;
-    font-size: 0.62rem;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--mid);
-  }
-  .card-badge {
-    font-family: 'DM Mono', monospace;
-    font-size: 0.6rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    padding: 0.2rem 0.6rem;
-    background: var(--accent2);
-    color: #fff;
-    border-radius: 2px;
-  }
-  .card h3 {
-    font-family: 'DM Serif Display', serif;
-    font-size: 1.35rem;
-    line-height: 1.2;
-    color: var(--ink);
-    letter-spacing: -0.01em;
-  }
-  .card p { font-size: 0.88rem; color: var(--mid); line-height: 1.65; flex: 1; }
-  .card-footer {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.4rem;
-    padding-top: 0.5rem;
-    border-top: 1px solid var(--rule);
-  }
-  .pill {
-    font-family: 'DM Mono', monospace;
-    font-size: 0.6rem;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    padding: 0.2rem 0.55rem;
-    background: var(--paper);
-    border-radius: 2px;
-    color: var(--mid);
-  }
-  footer {
-    position: relative;
-    z-index: 1;
-    padding: 2rem 6rem;
-    border-top: 1px solid var(--rule);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-  }
-  footer p { font-family: 'DM Mono', monospace; font-size: 0.68rem; color: var(--mid); letter-spacing: 0.05em; }
-  footer a { color: var(--accent); text-decoration: none; border-bottom: 1px solid currentColor; }
-  @keyframes fadeUp {
-    from { opacity: 0; transform: translateY(16px); }
-    to   { opacity: 1; transform: translateY(0); }
-  }
-  header, .intro, .section-header, .projects, footer { animation: fadeUp 0.5s ease both; }
-  .intro { animation-delay: 0.08s; }
-  .section-header { animation-delay: 0.14s; }
-  .projects { animation-delay: 0.2s; }
-  footer { animation-delay: 0.26s; }
-  @media (max-width: 900px) {
-    header, .intro, .section-header, .projects, footer { padding-left: 2rem; padding-right: 2rem; }
-    header { grid-template-columns: 1fr; padding-top: 3rem; }
-    .header-meta { text-align: left; }
-    .intro { flex-direction: column; }
-    .tags { margin-left: 0; }
-    .projects { grid-template-columns: 1fr; }
-    footer { flex-direction: column; gap: 0.5rem; text-align: center; }
-  }
-  .tag-all { background: var(--accent); color: #fff; border-color: var(--accent); }
-  .tag-all.inactive { background: transparent; color: var(--mid); border-color: var(--rule); }
-  .tag { cursor: pointer; transition: all 0.15s ease; user-select: none; }
-  .tag:hover { border-color: var(--accent); color: var(--accent); }
-  .tag.active { background: var(--accent); color: #fff; border-color: var(--accent); }
-  .card.hidden { display: none; }
-  .filter-label { font-family: "DM Mono", monospace; font-size: 0.65rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--mid); margin-bottom: 0.75rem; margin-top: 1.5rem; }
-  .no-results { display: none; grid-column: 1 / -1; text-align: center; padding: 3rem; font-family: "DM Mono", monospace; font-size: 0.8rem; color: var(--mid); }
-  .zone-sub { max-width: 1200px; margin: 0 auto 0; padding: 0 3rem; font-size: 0.9rem; color: var(--mid); }
-  .zone.hidden { display: none; }
-  .tag { background: transparent; font-family: 'DM Mono', monospace; }
-  .tag:focus-visible, a:focus-visible { outline: 2px solid var(--accent2); outline-offset: 3px; }
-  .portfolio-nav { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; }
-  .portfolio-nav a { color: var(--accent); text-underline-offset: 3px; font-weight: 500; }
-  .filter-status { color: var(--mid); font-size: .8rem; }
-  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
-  @media (max-width: 700px) { .zone-sub { padding-left: 2rem; padding-right: 2rem; } }
-.recruiter-hub{position:relative;z-index:1;padding:2.5rem clamp(1.2rem,6vw,6rem);border-bottom:1px solid var(--rule)}.pathway-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;margin:1.5rem 0}.pathway-grid>div{background:white;padding:1.2rem;border:1px solid var(--rule)}.card{position:relative}.case-link{color:inherit;text-decoration:none}.case-link:after{content:"";position:absolute;inset:0}.card a:not(.case-link){position:relative;z-index:2}.skill-link{text-decoration:none;color:var(--accent)}a:focus-visible,button:focus-visible{outline:3px solid #c8401e;outline-offset:3px}.card:hover .case-link{text-decoration:underline}.recruiter-hub a{color:#1a3a5c}:root{--paper:#f6f8fb;--ink:#122038;--accent:#174d70;--accent2:#963e25;--mid:#47566a;--rule:#d7e0e9}body{font-weight:400}body::before{display:none}header{padding-top:2.5rem;padding-bottom:2rem}.intro{gap:1rem}.tags{margin-left:0}.card,.pathway-grid>div{border-radius:14px}.card{padding:1.4rem}.card p{font-size:.95rem}.card-badge{background:#174d70}.hire-hero,.selected-work{padding:3rem clamp(1.25rem,7vw,6rem)}.hire-hero{background:linear-gradient(125deg,#102039,#1c4158);color:#fff;display:grid;grid-template-columns:2fr 1fr;gap:3rem}.hire-hero h2{font-family:'DM Serif Display',serif;font-size:clamp(2rem,4vw,3.7rem);line-height:1.1;margin:.8rem 0 1rem}.hire-hero p{color:#e0e9f2;max-width:65ch}.hire-kicker{font:500 .75rem 'DM Mono',monospace;letter-spacing:.06em}.hire-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}.hire-actions a{padding:.75rem 1rem;border-radius:8px;background:white;color:#102039;text-decoration:none;font-weight:500}.hire-actions a:focus-visible{outline-color:white}.hire-proof{display:grid;align-content:center;gap:.2rem;border-left:1px solid #a9bdce;padding-left:2rem}.hire-proof strong{font-size:2rem}.hire-proof span{font-size:.9rem;margin-bottom:1rem}.selected-work h2{margin-bottom:1.5rem}.selected-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}.selected-grid a{display:flex;flex-direction:column;gap:.7rem;background:white;border:1px solid var(--rule);border-radius:14px;padding:1.4rem;color:inherit;text-decoration:none;transition:transform .2s,box-shadow .2s}.selected-grid a:hover{transform:translateY(-4px);box-shadow:0 10px 25px #12203815}.selected-grid small,.selected-grid span{color:var(--accent);font-weight:500}.selected-grid p{font-size:.95rem;color:var(--mid);flex:1}.skip-link{position:absolute;left:1rem;top:-5rem;z-index:99;background:white;padding:.75rem}.skip-link:focus{top:1rem}.pathway-grid{grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr))}.card .case-link:focus-visible:after{outline:3px solid var(--accent2);outline-offset:-4px;border-radius:14px}.card p{overflow-wrap:anywhere}@media(max-width:900px){.hire-hero{grid-template-columns:1fr;gap:1rem}.hire-proof{border-left:0;border-top:1px solid #a9bdce;padding:1rem 0 0}.selected-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:550px){.selected-grid{grid-template-columns:1fr}.projects{padding-left:1.25rem;padding-right:1.25rem}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}</style>
-</head>
-<body><a class="skip-link" href="#career-pathways">Skip to career pathways</a>
-<header>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Brandon Duplantier — Software engineering &amp; data analytics</title>
+<meta name="description" content="Explore client integrations, analytics, independent software and computational research by Brandon Duplantier.">
+<meta name="theme-color" content="#141719">
+<link rel="icon" href="studio/mark.svg">
+<script src="studio/theme.js"></script>
+<link rel="stylesheet" href="studio/site.css">
+<script defer src="studio/site.js"></script></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+<div class="frame mast-inner"><a class="brand" href="index.html" aria-label="Brandon Duplantier home"><img class="brand-symbol" src="studio/mark.svg" width="35" height="35" alt=""><span>Brandon Duplantier</span></a><button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" hidden>Menu</button>
+<nav id="main-nav" aria-label="Main navigation"><a href="work.html">Work</a><a href="index.html#capabilities">Capabilities</a><a href="lab.html">Interface Lab</a><a href="about.html">About</a></nav>
+<div class="mast-end"><button class="theme" type="button" aria-label="Switch to light theme" title="Switch theme" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg></button><a class="contact-nav" href="mailto:brandon.duplantier@gmail.com">Contact <span aria-hidden="true">↗</span></a></div></div></header>
+<main id="main" tabindex="-1">
+<div class="frame hero">
+<div class="intro">
+<p class="availability"><i></i> Open to remote roles <span> / </span> Dayton, Ohio</p>
+<h1>Brandon<br><em>Duplantier</em><span class="period">.</span></h1>
+<p id="hire-title" class="hero-line">Integration developer &amp; data analyst.</p>
+<p class="lede">I connect systems, make sense of data, and test the software people depend on.</p>
+<div class="actions"><a class="btn primary" href="#selected-heading">Explore my work <span>↓</span></a><a class="btn" href="resume.pdf">View résumé <span>↗</span></a></div></div>
+<section class="atlas" id="capabilities" aria-label="Interactive capability atlas">
+<div class="atlas-bar"><span><i class="cross"></i> Capability atlas</span><span>Explore a point</span></div>
+<div class="map-face" role="group" aria-label="Capabilities. Use the arrow keys to explore, then Tab for project links."><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M50 51 L23 34"/><path d="M50 51 L50 16"/><path d="M50 51 L78 31"/><path d="M50 51 L83 65"/><path d="M50 51 L63 82"/><path d="M50 51 L35 83"/><path d="M50 51 L15 66"/><path d="M50 51 L13 17"/></svg><span class="map-center" aria-label="Brandon Duplantier">BD</span><button type="button" class="pin" style="--x:23%;--y:34%" data-cap="0" aria-label="Software engineering" aria-controls="map-detail" aria-pressed="true"><i></i><span>Engineering</span></button><button type="button" class="pin" style="--x:50%;--y:16%" data-cap="1" aria-label="AI, Artificial intelligence" aria-controls="map-detail" aria-pressed="false"><i></i><span>AI</span></button><button type="button" class="pin" style="--x:78%;--y:31%" data-cap="2" aria-label="Automation" aria-controls="map-detail" aria-pressed="false"><i></i><span>Automation</span></button><button type="button" class="pin" style="--x:83%;--y:65%" data-cap="3" aria-label="Analytics, Data science" aria-controls="map-detail" aria-pressed="false"><i></i><span>Analytics</span></button><button type="button" class="pin" style="--x:63%;--y:82%" data-cap="4" aria-label="Research" aria-controls="map-detail" aria-pressed="false"><i></i><span>Research</span></button><button type="button" class="pin" style="--x:35%;--y:83%" data-cap="5" aria-label="Computational biology" aria-controls="map-detail" aria-pressed="false"><i></i><span>Biology</span></button><button type="button" class="pin" style="--x:15%;--y:66%" data-cap="6" aria-label="Testing, Software quality assurance" aria-controls="map-detail" aria-pressed="false"><i></i><span>Testing</span></button><button type="button" class="pin" style="--x:13%;--y:17%" data-cap="7" aria-label="Systems integration" aria-controls="map-detail" aria-pressed="false"><i></i><span>Systems</span></button></div>
+<div id="map-detail" class="map-detail" aria-live="polite">
+<div><strong>Software engineering</strong>
+<p>Build and connect dependable software.</p></div>
+<div class="map-links"><a href="case-study-qsar.html">Search and rescue systems</a><a href="case-study-controller-software.html">Left-handed controller</a><a href="pathway-software-engineering.html">Software engineering pathway →</a></div></div><a class="atlas-index" href="skills.html">Browse the full skills index <span>→</span></a></section></div>
+<section class="frame band" aria-labelledby="selected-heading">
+<div class="section-intro">
 <div>
-<p class="header-label">Portfolio - Engineering, Research &amp; Data Science</p>
-<h1>Brandon<br/><em>Duplantier</em></h1>
+<p class="eyeline">PROJECT PORTFOLIO</p>
+<h2 id="selected-heading">Selected <em>work.</em></h2></div><a class="textlink" href="work.html">All 30 projects <span>→</span></a></div>
+<div class="featured-grid">
+<article class="project feature">
+<figure class="project-art survey"><img src="studio/survey.svg" width="620" height="340" alt=""><svg viewBox="0 0 620 340" aria-hidden="true"><path d="M55 256 120 204 169 215 223 157 287 167 352 124 422 137 510 65" fill="none" stroke="#9c361a" stroke-width="4" stroke-dasharray="6 4"/><g fill="#a03920" stroke="#f8e0ad" stroke-width="3"><circle cx="55" cy="256" r="8"/><circle cx="223" cy="157" r="8"/><circle cx="510" cy="65" r="8"/></g></svg><figcaption>Conceptual route · illustrative terrain</figcaption></figure>
+<!-- project-copy: building-for-a-search-and-rescue-team-in-western-alaska -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Public safety</span>
+    <span>Integration work</span>
+  </div>
+  <h3><a class="stretch" href="case-study-qsar.html">Search and rescue systems <span aria-hidden="true">↗</span></a></h3>
+  <p>A missing iPhone feature left search teams with a gap in casualty reporting.</p>
+  <p class="result">I built a two-service bridge using map markers, with safeguards for blank forms and incomplete reports.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#python">Python</a>
+    <a class="skill" href="skills.html#sql">SQL</a>
+    <a class="skill" href="skills.html#data-privacy">Data Privacy</a>
+  </div>
 </div>
-<div class="header-meta">
-<p>AI-assisted Software Engineering</p>
-<p>Computational Biology &amp; Data Science</p>
-<p><a href="skills.html#sql">SQL</a> - <a href="skills.html#python">Python</a> - <a href="skills.html#power-bi">Power BI</a> - <a href="skills.html#tableau">Tableau</a> - <a href="skills.html#looker-studio">Looker Studio</a> - <a href="skills.html#r">R</a></p>
-<p>Dayton, OH - Remote</p>
-<p>Google Data Analytics Certified</p>
-<p style="margin-top:0.75rem">
-<a href="mailto:brandon.duplantier@gmail.com">Email</a> -
-      <a href="https://www.linkedin.com/in/charles-brandon-duplantier/" target="_blank">LinkedIn</a> -
-      <a href="https://github.com/brandonduplantier-juice" target="_blank">GitHub</a> -
-      <a href="resume.pdf" target="_blank">Resume (PDF)</a>
-</p>
+<!-- end project-copy --></article>
+<article class="project">
+<figure class="project-art chart-art">
+<div><span>2018</span><i style="--bar:30.7%"></i><b>927</b></div>
+<div><span>2025</span><i style="--bar:100%"></i><b>3,020</b></div><figcaption>Annual website visits · client records</figcaption></figure>
+<!-- project-copy: alterations-client-analytics -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Retail</span>
+    <span>Client reporting</span>
+  </div>
+  <h3><a class="stretch" href="case-study-alterations.html">Alterations by Josetta <span aria-hidden="true">↗</span></a></h3>
+  <p>A tailoring shop needed to know when to advertise and what brought people back.</p>
+  <p class="result">I built its website and measurement program. Annual visits rose from 927 in 2018 to 3,020 in 2025.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#google-analytics">Google Analytics</a>
+    <a class="skill" href="skills.html#seasonality">Seasonality</a>
+    <a class="skill" href="skills.html#funnel-analysis">Funnel Analysis</a>
+  </div>
 </div>
-</header><section aria-labelledby="hire-title" class="hire-hero"><div><p class="hire-kicker">AVAILABLE FOR REMOTE OPPORTUNITIES · DAYTON, OHIO</p><h2 id="hire-title">Turning complex problems into tested software and actionable data.</h2><p>Explore client analytics, operational engineering, AI-assisted software development and reproducible biological research. Find the evidence relevant to your hiring needs.</p><div class="hire-actions"><a href="resume.pdf">View resume</a><a href="#career-pathways">Explore career pathways</a><a href="mailto:brandon.duplantier@gmail.com">Get in touch</a></div></div><div class="hire-proof"><strong>Since 2018</strong><span>Documented client analytics</span><strong>28,510</strong><span>Adults in mortality analysis</span><strong>365</strong><span>Controller tests reported Nov 30, 2026</span></div></section><section aria-labelledby="selected-heading" class="selected-work"><p class="header-label">Selected evidence</p><h2 id="selected-heading">Start with the work that matters to you.</h2><div class="selected-grid"><a href="case-study-qsar.html"><small>01 / Operational engineering</small><h3>Search and rescue systems</h3><p>Integration, data quality and privacy-aware decisions.</p><span>Read case study →</span></a><a href="case-study-alterations.html"><small>02 / Client analytics</small><h3>Long-term business reporting</h3><p>Campaign analysis, tracking and reporting.</p><span>Read case study →</span></a><a href="case-study-controller-software.html"><small>03 / Software QA</small><h3>Accessible controller software</h3><p>Windows input pipeline and release validation.</p><span>Read case study →</span></a><a href="case-study-genomic-ai.html"><small>04 / Research and AI</small><h3>Genomic model evaluation</h3><p>Controlled comparisons and transparent findings.</p><span>Read case study →</span></a></div></section>
-<section aria-labelledby="pathways-heading" class="recruiter-hub" id="career-pathways"><p class="header-label">Find relevant evidence</p><h2 id="pathways-heading">Choose your hiring focus</h2><p>Paid integration work, independent AI-assisted projects, public-data research and coursework are identified separately in each case study.</p><div class="pathway-grid"><div><h3><a href="pathway-data-analytics.html">Data analytics</a></h3><p><a href="resumes/data-analytics.pdf">Download targeted resume (PDF)</a></p></div><div><h3><a href="pathway-software-engineering.html">Software engineering</a></h3><p><a href="resumes/software-engineering.pdf">Download targeted resume (PDF)</a></p></div><div><h3><a href="pathway-software-qa.html">Software quality assurance</a></h3><p><a href="resumes/software-qa.pdf">Download targeted resume (PDF)</a></p></div><div><h3><a href="pathway-ai-automation.html">AI and automation</a></h3><p><a href="resumes/ai-automation.pdf">Download targeted resume (PDF)</a></p></div><div><h3><a href="pathway-business-operations.html">Business and data operations</a></h3><p><a href="resumes/business-operations.pdf">Download targeted resume (PDF)</a></p></div><div><h3><a href="pathway-bioinformatics.html">Bioinformatics and computational biology</a></h3><p><a href="resumes/bioinformatics.pdf">Download targeted resume (PDF)</a></p></div></div><p><a href="skills.html">Explore all skills and supporting evidence</a> · <a href="qualifications.html">Education and training</a> · <a href="mailto:brandon.duplantier@gmail.com">Contact Brandon</a></p></section><div class="intro">
-<p class="intro-text">
-    I design software products, build reproducible research pipelines, and turn data into decisions. My work spans operational systems, web and mobile applications, computational biology, and applied analytics. I use AI-assisted development to translate requirements into implementation and reviewable evidence, while distinguishing shipped functionality, development candidates, and research findings. Each case study explains the problem, the engineering decisions, the validation performed, and the limitations that remain.
-  </p>
-<nav aria-label="Portfolio sections" class="portfolio-nav"><a href="#engineering">Software engineering</a><a href="#development">Product development</a><a href="#research">Computational biology</a><a href="#client-work">Client and healthcare analytics</a><a href="#foundations">Foundations</a></nav>
-<p class="filter-label" id="filter-label">Filter by skill</p>
-<div aria-labelledby="filter-label" class="tags" role="group">
-<button aria-pressed="true" class="tag tag-all" data-filter="all" type="button">All Projects</button>
-<button aria-pressed="false" class="tag" data-filter="longevity" title="Filter projects demonstrating Longevity. See Skills and evidence for scope." type="button">Longevity</button>
-<button aria-pressed="false" class="tag" data-filter="bioinformatics" title="Filter projects demonstrating Bioinformatics. See Skills and evidence for scope." type="button">Bioinformatics</button>
-<button aria-pressed="false" class="tag" data-filter="python" title="Filter projects demonstrating Python. See Skills and evidence for scope." type="button">Python</button>
-<button aria-pressed="false" class="tag" data-filter="sql" title="Filter projects demonstrating SQL. See Skills and evidence for scope." type="button">SQL</button>
-<button aria-pressed="false" class="tag" data-filter="r" title="Filter projects demonstrating R. See Skills and evidence for scope." type="button">R</button>
-<button aria-pressed="false" class="tag" data-filter="ml" title="Filter projects demonstrating Machine Learning. See Skills and evidence for scope." type="button">Machine Learning</button>
-<button aria-pressed="false" class="tag" data-filter="power-bi" title="Filter projects demonstrating Power BI. See Skills and evidence for scope." type="button">Power BI</button>
-<button aria-pressed="false" class="tag" data-filter="tableau" title="Filter projects demonstrating Tableau. See Skills and evidence for scope." type="button">Tableau</button>
-<button aria-pressed="false" class="tag" data-filter="flask" title="Filter projects demonstrating Flask. See Skills and evidence for scope." type="button">Flask</button>
-<button aria-pressed="false" class="tag" data-filter="pipelines" title="Filter projects demonstrating APIs &amp; Pipelines. See Skills and evidence for scope." type="button">APIs &amp; Pipelines</button>
-<button aria-pressed="false" class="tag" data-filter="digital" title="Filter projects demonstrating Digital Analytics. See Skills and evidence for scope." type="button">Digital Analytics</button>
-<button aria-pressed="false" class="tag" data-filter="operational" title="Filter projects demonstrating Operational Systems. See Skills and evidence for scope." type="button">Operational Systems</button>
-<button aria-pressed="false" class="tag" data-filter="healthcare" title="Filter projects demonstrating Healthcare. See Skills and evidence for scope." type="button">Healthcare</button>
+<!-- end project-copy --></article>
+<article class="project">
+<figure class="project-art night"><img src="studio/night-shift.webp" width="1200" height="675" loading="lazy" alt="In-game museum hall from the Night Shift prototype"><figcaption>In-game capture</figcaption></figure>
+<!-- project-copy: night-shift-working-title-co-op-physics-comedy-game -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Games</span>
+    <span>Playable prototype</span>
+  </div>
+  <h3><a class="stretch" href="case-study-night-shift.html">Night Shift <span aria-hidden="true">↗</span></a></h3>
+  <p>Two players grabbing the same exhibit need one consistent outcome.</p>
+  <p class="result">A playable co-op museum game tested host authority under simulated network delay.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#unity-6">Unity 6</a>
+    <a class="skill" href="skills.html#c">C#</a>
+    <a class="skill" href="skills.html#netcode">Netcode</a>
+  </div>
 </div>
-<p aria-live="polite" class="filter-status" id="filter-status" role="status">Showing all projects</p><p aria-live="polite" id="skill-description">Explore paid work, independent development, research and coursework. The skill index explains scope and links supporting evidence.</p><p><a href="skills.html">Read skill descriptions and all supporting evidence</a></p>
+<!-- end project-copy --></article>
+<article class="project">
+<figure class="project-art flow-art">
+<div><span>Input</span> → <span>Calibrate</span> → <span>Remap</span></div><figcaption>Windows input pipeline · schematic</figcaption></figure>
+<!-- project-copy: controller-software -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Accessibility</span>
+    <span>Software-only development</span>
+  </div>
+  <h3><a class="stretch" href="case-study-controller-software.html">Left-handed controller <span aria-hidden="true">↗</span></a></h3>
+  <p>Left-handed input needs a predictable path from calibration to remapping.</p>
+  <p class="result">The Windows software baseline recorded 365 passing tests. Physical hardware remains unverified.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#net-wpf">.NET / WPF</a>
+    <a class="skill" href="skills.html#requirements">Requirements</a>
+    <a class="skill" href="skills.html#software-testing">Software Testing</a>
+  </div>
 </div>
-<div class="zone" id="engineering">
-<div class="section-header">
-<h2>Software Engineering</h2>
+<!-- end project-copy --></article>
+<article class="project">
+<figure class="project-art record-art">
+<div><span>Food log</span><span>Training</span><span>Lab history</span></div><figcaption>Record types · conceptual diagram</figcaption></figure>
+<!-- project-copy: new-normal -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Personal health</span>
+    <span>Private Android beta</span>
+  </div>
+  <h3><a class="stretch" href="case-study-new-normal.html">New Normal <span aria-hidden="true">↗</span></a></h3>
+  <p>Keeping food, training, lab history and routine reminders together takes careful record handling.</p>
+  <p class="result">The private Android beta has recorded emulator checks for upgrades and recovery.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#android">Android</a>
+    <a class="skill" href="skills.html#data-validation">Data Validation</a>
+    <a class="skill" href="skills.html#software-testing">Software Testing</a>
+  </div>
 </div>
-<p class="zone-sub">Web applications I designed, deployed, and continue to maintain for real users.</p>
-<div class="projects">
-<article class="card" data-pathways="software-engineering ai-automation" data-project="loadout-oracle" data-tags="flask python">
-<div class="card-top">
-<span class="card-type">Flask - Python - OAuth 2.0 - REST API</span>
-<span class="card-badge">Shipped</span>
+<!-- end project-copy --></article>
+<article class="project">
+<figure class="project-art biology-art">
+<div><strong>6.36</strong><span>years MAE</span></div><figcaption>External evaluation · 689 people</figcaption></figure>
+<!-- project-copy: dna-methylation -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Life sciences</span>
+    <span>Published analysis</span>
+  </div>
+  <h3><a class="stretch" href="case-study-dna-methylation.html">DNA methylation aging clock <span aria-hidden="true">↗</span></a></h3>
+  <p>Can a model estimate age from methylation patterns in a separate cohort?</p>
+  <p class="result">The 176-marker model recorded 6.36 years mean absolute error in 689 independent samples.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#python">Python</a>
+    <a class="skill" href="skills.html#scikit-learn">scikit-learn</a>
+    <a class="skill" href="skills.html#elastic-net">Elastic Net</a>
+  </div>
 </div>
-<h3><a class="case-link" href="case-study-loadout-oracle.html">Loadout Oracle: Destiny 2 Loadout Sharing</a></h3>
-<p>Loadout Oracle is a web application that lets Destiny 2 players share complete character setups with one link. It connects securely to a player's game account, retrieves live inventory data, and scores thousands of possible equipment combinations based on what the player is trying to build. The project also gave me experience maintaining a live application after launch. When an outside bot protection service started blocking legitimate traffic, I had to identify the cause and change the application so users could access it again.</p>
-<div class="card-footer">
-<a class="pill skill-link" href="skills.html#flask">Flask</a>
-<a class="pill skill-link" href="skills.html#python">Python</a>
-<a class="pill skill-link" href="skills.html#oauth-2-0">OAuth 2.0</a>
-<a class="pill skill-link" href="skills.html#bungie-api">Bungie API</a>
-<a class="pill skill-link" href="skills.html#render">Render</a>
-</div>
-</article>
-<article class="card" data-pathways="software-engineering ai-automation" data-project="craftpath" data-tags="flask python">
-<div class="card-top">
-<span class="card-type">Flask - Python - REST API - Cloud Deploy</span>
-<span class="card-badge">Shipped</span>
-</div>
-<h3><a class="case-link" href="case-study-craftpath.html">CraftPath: Path of Exile 2 Optimizer</a></h3>
-<p>CraftPath helps players make better decisions in a game where crafting an item can involve a large number of possible outcomes. The application calculates the odds of those outcomes and helps users compare their options before spending valuable resources. It is available as a browser application and as a downloadable version that uses live market prices. Building the calculation engine was only part of the work. I also had to manage releases, maintain versioned downloads, publish the repository, and make sure both versions stayed usable as the project changed.</p>
-<div class="card-footer">
-<a class="pill skill-link" href="skills.html#flask">Flask</a>
-<a class="pill skill-link" href="skills.html#python">Python</a>
-<a class="pill skill-link" href="skills.html#rest-api">REST API</a>
-<a class="pill skill-link" href="skills.html#render">Render</a>
-<a class="pill skill-link" href="skills.html#github-cli">GitHub CLI</a>
-</div>
-</article>
-</div>
-</div>
-<div class="zone" id="development">
-<div class="section-header">
-<h2>In Development</h2>
-</div>
-<p class="zone-sub">Unlaunched projects in active development. The code is private while the work is in progress, so each card links to a write-up of what is built, what is tested, and what is still planned.</p>
-<div class="projects">
-<article class="card" data-pathways="data-analytics software-engineering ai-automation software-qa business-operations" data-project="beauty-storefront-and-merchant-platform" data-tags="flask python sql">
-<div class="card-top">
-<span class="card-type">Python - Flask - PostgreSQL - Private Preview</span>
-<span class="card-badge">Write-up</span>
-</div>
-<h3><a class="case-link" href="case-study-beauty-platform.html">Beauty Storefront and Merchant Platform</a></h3>
-<p>An online beauty store and the phone-friendly back office that runs it, built as two separate apps. Shoppers can browse, build routines, and try makeup shades on a photo in the browser, with photos staying on their own device. The owner manages products, stock, orders, and reports from a phone. I owned the product, the architecture decisions, the quality gates, and every release, and directed AI coding assistants to write the code. 1,408 automated tests passing locally as of Nov 23, 2026. Daily encrypted backups with a restore drill, and one full database recovery run and passed. Traced a database outage to a single background check and cut its data use from about 986 KB per call to about 12 bytes. Runs at $0 fixed monthly cost. Unlaunched. Code and preview are private.</p>
-<div class="card-footer">
-<a class="pill skill-link" href="skills.html#python">Python</a>
-<a class="pill skill-link" href="skills.html#flask">Flask</a>
-<a class="pill skill-link" href="skills.html#postgresql">PostgreSQL</a>
-<a class="pill skill-link" href="skills.html#javascript">JavaScript</a>
-<a class="pill skill-link" href="skills.html#pytest">pytest</a>
-<a class="pill skill-link" href="skills.html#playwright">Playwright</a>
-</div>
-</article>
-<article class="card" data-pathways="ai-automation software-qa software-engineering" data-project="unphucked-money-body-and-life-app" data-tags="python">
-<div class="card-top">
-<span class="card-type">React Native - Python - PostgreSQL - Private Beta</span>
-<span class="card-badge">Write-up</span>
-</div>
-<h3><a class="case-link" href="case-study-unphucked.html">UNPHUCKED: Money, Body, and Life App</a></h3>
-<p>A phone app that takes the mental load out of money, health, and daily routines: one place for bills and budgets, workouts and food, and recurring chores, with a short list of what to do next. Built for people who are not comfortable with technology. Phone app in React Native (Expo) and TypeScript, server in Python with PostgreSQL. The design rule is that private financial and health records are encrypted on the user's phone so that the operator cannot read them. Moving every feature to that model is the current work, and it has not yet had an independent security review. Private Android beta builds exist with a built-in updater. On-phone verification is in progress and there is no iPhone build yet. As of Nov 19, 2026: 484 server tests and 281 phone tests passing, plus 20 tests of the phone talking to a live test server. Every status report separates built, tested, and verified on a device. I directed product, privacy requirements, and release approval, with AI coding assistants writing the code. Unlaunched. Code is private.</p>
-<div class="card-footer">
-<a class="pill skill-link" href="skills.html#react-native">React Native</a>
-<a class="pill skill-link" href="skills.html#typescript">TypeScript</a>
-<a class="pill skill-link" href="skills.html#python">Python</a>
-<a class="pill skill-link" href="skills.html#postgresql">PostgreSQL</a>
-<a class="pill skill-link" href="skills.html#privacy-by-design">Privacy by Design</a>
-<a class="pill skill-link" href="skills.html#automated-testing">Automated Testing</a>
-</div>
-</article>
-<article class="card" data-pathways="software-engineering software-qa" data-project="night-shift-working-title-co-op-physics-comedy-game" data-tags="unity">
-<div class="card-top">
-<span class="card-type">Unity - C# - Multiplayer - Pre-Alpha</span>
-<span class="card-badge">Write-up</span>
-</div>
-<h3><a class="case-link" href="case-study-night-shift.html">Night Shift (working title): Co-op Physics Comedy Game</a></h3>
-<p>A cooperative 3 D comedy game where players are night staff at a haunted museum, rebuilding exhibits before the morning inspection while things go wrong around them. Designed for 1 to 6 players. Built in Unity 6 with C#, with Python and PowerShell tooling and a scripted Blender pipeline for 3 D assets. One full round is playable from start to finish. In multiplayer, the host decides outcomes, so when two players grab the same object at once exactly one wins. That was tested with two copies of the game running against each other under added network delay. Disruptive events come from a seeded system, so the same seed replays the same sequence and bugs can be reproduced. As of Nov 19, 2026: 145 automated tests passing locally (72 logic, 73 in-game), about 45,000 lines of C#. Newer work is still in testing. I directed design, quality gates, and releases, with an AI coding assistant writing most of the code. Windows only so far. Unlaunched. Code is private.</p>
-<div class="card-footer">
-<a class="pill skill-link" href="skills.html#unity-6">Unity 6</a>
-<a class="pill skill-link" href="skills.html#c">C#</a>
-<a class="pill skill-link" href="skills.html#netcode">Netcode</a>
-<a class="pill skill-link" href="skills.html#python">Python</a>
-<a class="pill skill-link" href="skills.html#blender">Blender</a>
-<a class="pill skill-link" href="skills.html#automated-testing">Automated Testing</a>
-</div>
-</article>
-<article class="card" data-pathways="ai-automation bioinformatics software-qa software-engineering" data-project="does-genomic-ai-beat-the-cheap-baselines" data-tags="bioinformatics python ml">
-<div class="card-top">
-<span class="card-type">Python - PyTorch - Bioinformatics - Early Research</span>
-<span class="card-badge">Write-up</span>
-</div>
-<h3><a class="case-link" href="case-study-genomic-ai.html">Does Genomic AI Beat the Cheap Baselines?</a></h3>
-<p>A self-funded research project testing whether a large AI model trained on DNA can predict the measured effect of DNA changes better than older, cheaper scoring methods. The first experiment used a public lab dataset of 3,893 single-letter changes in the BRCA 1 gene (Findlay et al., Nature 2018). I ran a 7-billion-parameter DNA model (Evo 2) on one home graphics card, kept the big model frozen, and trained a small prediction layer on top. Scoring held out one whole region of the gene at a time across 12 regions, and every method was compared on the same 3,593 variants. Result: the established scores performed better. I reported that and stopped, with no tuning until something won. Data checks matched the published figures, with zero reference mismatches when placing variants on the genome. Computer analysis on lab data only, not clinical, not peer reviewed. AI assistants were used for engineering and review under my direction. Code is private.</p>
-<div class="card-footer">
-<a class="pill skill-link" href="skills.html#python">Python</a>
-<a class="pill skill-link" href="skills.html#pytorch">PyTorch</a>
-<a class="pill skill-link" href="skills.html#evo-2">Evo 2</a>
-<a class="pill skill-link" href="skills.html#bioinformatics">Bioinformatics</a>
-<a class="pill skill-link" href="skills.html#research-methods">Research Methods</a>
-</div>
-</article>
-<article class="card" data-pathways="ai-automation software-engineering business-operations" data-project="omega" data-tags="python"><div class="card-top"><span class="card-type">Independent work · sanitized case study</span></div><h3><a class="case-link" href="case-study-omega.html">Omega: Engineering Workflow Framework</a></h3><p>A local Python framework separating planning, task state, routing and resource policy.</p><div class="card-footer"><a class="pill skill-link" href="skills.html#python">Python</a><a class="pill skill-link" href="skills.html#sqlite">SQLite</a><a class="pill skill-link" href="skills.html#workflow-design">Workflow Design</a><a class="pill skill-link" href="skills.html#ai-assisted-development">AI-Assisted Development</a></div></article><article class="card" data-pathways="software-engineering software-qa bioinformatics" data-project="new-normal" data-tags="operational"><div class="card-top"><span class="card-type">Independent work · sanitized case study</span></div><h3><a class="case-link" href="case-study-new-normal.html">New Normal: Private Android Health App</a></h3><p>Private Android health recording: food and training logs, supplement/protocol records, laboratory history and optional user-configured routine reminders.</p><div class="card-footer"><a class="pill skill-link" href="skills.html#android">Android</a><a class="pill skill-link" href="skills.html#data-validation">Data Validation</a><a class="pill skill-link" href="skills.html#software-testing">Software Testing</a><a class="pill skill-link" href="skills.html#documentation">Documentation</a></div></article><article class="card" data-pathways="software-engineering software-qa ai-automation data-analytics" data-project="warframe-research" data-tags="python"><div class="card-top"><span class="card-type">Independent work · sanitized case study</span></div><h3><a class="case-link" href="case-study-warframe-research.html">Warframe Simulation and Build Research</a></h3><p>Reproducible simulation checks with provenance and explicit real-game limits.</p><div class="card-footer"><a class="pill skill-link" href="skills.html#python">Python</a><a class="pill skill-link" href="skills.html#simulation">Simulation</a><a class="pill skill-link" href="skills.html#automated-testing">Automated Testing</a><a class="pill skill-link" href="skills.html#data-provenance">Data Provenance</a></div></article><article class="card" data-pathways="software-engineering software-qa" data-project="controller-software" data-tags="operational"><div class="card-top"><span class="card-type">Independent work · sanitized case study</span></div><h3><a class="case-link" href="case-study-controller-software.html">Left-Handed Controller Software</a></h3><p>Input parsing, calibration, remapping and safety validation in a private Windows application.</p><div class="card-footer"><a class="pill skill-link" href="skills.html#net-wpf">.NET / WPF</a><a class="pill skill-link" href="skills.html#requirements">Requirements</a><a class="pill skill-link" href="skills.html#software-testing">Software Testing</a><a class="pill skill-link" href="skills.html#documentation">Documentation</a></div></article><article class="card" data-pathways="business-operations data-analytics ai-automation" data-project="amazon-sourcing" data-tags="python"><div class="card-top"><span class="card-type">Independent work · sanitized case study</span></div><h3><a class="case-link" href="case-study-amazon-sourcing.html">Amazon Sourcing Intelligence MVP</a></h3><p>Schema validation and human-reviewed sourcing decisions without automatic purchases.</p><div class="card-footer"><a class="pill skill-link" href="skills.html#python">Python</a><a class="pill skill-link" href="skills.html#data-validation">Data Validation</a><a class="pill skill-link" href="skills.html#workflow-design">Workflow Design</a><a class="pill skill-link" href="skills.html#documentation">Documentation</a></div></article><article class="card" data-pathways="business-operations ai-automation" data-project="funding-workflows" data-tags="operational"><div class="card-top"><span class="card-type">Independent work · sanitized case study</span></div><h3><a class="case-link" href="case-study-funding-workflows.html">Funding and Business Workflow Operations</a></h3><p>Evidence, eligibility and follow-up tracking with private business details withheld.</p><div class="card-footer"><a class="pill skill-link" href="skills.html#research">Research</a><a class="pill skill-link" href="skills.html#documentation">Documentation</a><a class="pill skill-link" href="skills.html#workflow-design">Workflow Design</a><a class="pill skill-link" href="skills.html#data-quality">Data Quality</a></div></article><article class="card" data-pathways="business-operations data-analytics" data-project="financial-tracking" data-tags="operational"><div class="card-top"><span class="card-type">Independent work · sanitized case study</span></div><h3><a class="case-link" href="case-study-financial-tracking.html">Independent Financial Tracking</a></h3><p>Django/PostgreSQL record import, duplicate detection and guarded financial workflow design.</p><div class="card-footer"><a class="pill skill-link" href="skills.html#data-quality">Data Quality</a><a class="pill skill-link" href="skills.html#documentation">Documentation</a></div></article><article class="card" data-pathways="software-engineering ai-automation" data-project="fame" data-tags="python"><div class="card-top"><span class="card-type">Independent work · sanitized case study</span></div><h3><a class="case-link" href="case-study-fame.html">Community Workflow Automation</a></h3><p>Consent-aware modular automation, documented without private community records.</p><div class="card-footer"><a class="pill skill-link" href="skills.html#python">Python</a><a class="pill skill-link" href="skills.html#workflow-design">Workflow Design</a><a class="pill skill-link" href="skills.html#ai-assisted-development">AI-Assisted Development</a></div></article></div>
-</div>
-<div class="zone" id="research">
-<div class="section-header">
-<h2>Longevity and Aging Analytics</h2>
-</div>
-<p class="zone-sub">Independent research using public health and biological data to study how aging can be measured, what it predicts, and where the evidence is still limited.</p>
-<div class="projects">
-<article class="card featured" data-pathways="ai-automation bioinformatics" data-project="biological-age-mortality" data-tags="longevity python ml bioinformatics healthcare">
-<div class="card-top">
-<span class="card-type">Streamlit - Survival analysis - Bioinformatics</span>
-<span class="card-badge">Live</span>
-</div>
-<h3><a class="case-link" href="case-study-biological-age-mortality.html">Biological Age and Mortality Dashboard</a></h3>
-<p>This project asks whether a body that appears older than its actual age is also at greater risk of dying. I tested that question using data from 28,510 adults in the United States who were followed by the government for as long as 19 years. The biological age estimate uses nine routine blood measurements available through a standard laboratory panel. Each additional year of biological age was associated with about a 4.4 percent higher mortality hazard (hazard ratio 1.044). Biological age also predicted survival better than chronological age alone. The dashboard lets users filter the population by age and sex and compare the survival curves directly.</p>
-<div class="card-footer">
-<a class="pill skill-link" href="skills.html#streamlit">Streamlit</a>
-<a class="pill skill-link" href="skills.html#lifelines">lifelines</a>
-<a class="pill skill-link" href="skills.html#cox-ph">Cox PH</a>
-<a class="pill skill-link" href="skills.html#kaplan-meier">Kaplan-Meier</a>
-<a class="pill skill-link" href="skills.html#bioinformatics">Bioinformatics</a>
-</div>
-</article>
-<article class="card featured" data-pathways="ai-automation bioinformatics" data-project="rna-sequencing" data-tags="longevity python bioinformatics">
-<div class="card-top">
-<span class="card-type">Streamlit - DESeq 2 - Bioinformatics</span>
-<span class="card-badge">Live</span>
-</div>
-<h3><a class="case-link" href="case-study-rna-sequencing.html">RNA Sequencing Aging Explorer</a></h3>
-<p>This project looks at which genes behave differently in older brain tissue compared with younger brain tissue. I found 119 genes whose activity changed reliably with age. Many of the strongest changes involved the material that insulates nerve fibers and helps signals move through the brain. The interactive explorer lets users search for any gene and see how its activity changed between the two groups. It also provides a plain language explanation of the gene's function using information pulled from the national genetics database.</p>
-<div class="card-footer">
-<a class="pill skill-link" href="skills.html#streamlit">Streamlit</a>
-<a class="pill skill-link" href="skills.html#deseq2">DESeq 2</a>
-<a class="pill skill-link" href="skills.html#pydeseq2">pydeseq 2</a>
-<a class="pill skill-link" href="skills.html#plotly">Plotly</a>
-<a class="pill skill-link" href="skills.html#bioinformatics">Bioinformatics</a>
-</div>
-</article>
-<article class="card featured" data-pathways="ai-automation bioinformatics" data-project="longevity-evidence" data-tags="longevity python bioinformatics">
-<div class="card-top">
-<span class="card-type">Streamlit - Evidence grading - PubMed</span>
-<span class="card-badge">Live</span>
-</div>
-<h3><a class="case-link" href="case-study-longevity-evidence.html">Longevity Intervention Evidence Explorer</a></h3>
-<p>Claims about supplements, diets, and fasting are everywhere, but the amount of attention an idea receives is not the same as the amount of evidence behind it. This tool grades longevity interventions using the same six criteria for every claim. It shows what has been tested in cells, animals, and humans, then compares the strength of that research with the intervention's popularity. Nothing receives the highest possible grade because that grade requires strong human research that follows people across an entire lifetime. No such study exists yet. Every score links back to the published research so users can review the evidence for themselves.</p>
-<div class="card-footer">
-<a class="pill skill-link" href="skills.html#streamlit">Streamlit</a>
-<a class="pill skill-link" href="skills.html#plotly">Plotly</a>
-<a class="pill skill-link" href="skills.html#evidence-grading">Evidence grading</a>
-<a class="pill skill-link" href="skills.html#pubmed-api">PubMed API</a>
-</div>
-</article>
-<article class="card featured" data-pathways="ai-automation bioinformatics" data-project="dna-methylation" data-tags="longevity python ml bioinformatics">
-<div class="card-top">
-<span class="card-type">Python - scikit-learn - Bioinformatics</span>
-<span class="card-badge">Repo</span>
-</div>
-<h3><a class="case-link" href="case-study-dna-methylation.html">DNA Methylation Aging Clock</a></h3>
-<p>This is the modeling work behind the interactive aging clock. The project starts with roughly 450,000 chemical markers measured along the DNA of 656 people. The model narrows those markers down to 176 that are most useful for predicting age. On a completely separate group of 689 people, the average error was 6.4 years; on the held out portion of the training data it was 5.7 years. The separate group is the result that matters, because that data played no role in building the model. As an additional check, many of the markers selected by the model overlap with markers used by an established published aging clock. That overlap suggests the model identified a meaningful biological signal instead of only fitting patterns that were unique to its training data.</p>
-<div class="card-footer">
-<a class="pill skill-link" href="skills.html#python">Python</a>
-<a class="pill skill-link" href="skills.html#scikit-learn">scikit-learn</a>
-<a class="pill skill-link" href="skills.html#elastic-net">Elastic Net</a>
-<a class="pill skill-link" href="skills.html#pandas">pandas</a>
-<a class="pill skill-link" href="skills.html#bioinformatics">Bioinformatics</a>
-</div>
-</article>
-<article class="card featured" data-pathways="ai-automation bioinformatics" data-project="single-cell" data-tags="longevity python bioinformatics">
-<div class="card-top">
-<span class="card-type">Python - pydeseq 2 - Bioinformatics</span>
-<span class="card-badge">Live</span>
-</div>
-<h3><a class="case-link" href="case-study-single-cell.html">Single Cell Aging Pathway Analysis</a></h3>
-<p>Aging does not affect every part of the body in the same way. It can even affect different cell types inside the same organ differently. This project examines mouse lung tissue one cell type at a time and compares age related changes across 11 cell types. The main methodological decision is just as important as the biological result. Individual cells from the same animal are not independent observations. Treating them as if they came from separate animals can make weak patterns appear statistically significant. This analysis groups the cells by animal and treats each animal as the unit of comparison, which avoids that mistake.</p>
-<div class="card-footer">
-<a class="pill skill-link" href="skills.html#python">Python</a>
-<a class="pill skill-link" href="skills.html#pydeseq2">pydeseq 2</a>
-<a class="pill skill-link" href="skills.html#anndata">AnnData</a>
-<a class="pill skill-link" href="skills.html#pseudobulk">Pseudobulk</a>
-<a class="pill skill-link" href="skills.html#bioinformatics">Bioinformatics</a>
-</div>
-</article>
-</div>
-</div>
-<div class="zone" id="client-work">
-<div class="section-header">
-<h2>Client Analytics, Business Intelligence and Healthcare</h2>
-</div>
-<p class="zone-sub">Client analytics, Medicare policy analysis, hospital risk modeling, and tools built to support real business decisions.</p>
-<div class="projects">
-<article class="card featured" data-pathways="data-analytics ai-automation software-qa software-engineering business-operations" data-project="building-for-a-search-and-rescue-team-in-western-alaska" data-tags="operational python sql healthcare">
-<div class="card-top">
-<span class="card-type">Current Role - Python - Operational Systems - Case Study</span>
-</div>
-<h3><a class="case-link" href="case-study-qsar.html">Building for a Search and Rescue Team in Western Alaska</a></h3>
-<p>My current work, for a search and rescue organization covering a remote part of western Alaska with no roads in. Six tools, each answering one question a search leader actually asks. The one I am most pleased with closed a gap that left iPhone users unable to either see or file a casualty request, because their version of the mapping app does not have that feature and cannot be modified. Rather than wait for a vendor, two small services use plain map markers as the transport, and the parser can tell the difference between a blank template and someone typing in a hurry, so it neither files an empty casualty nor throws away a real one. The rest covers a coverage model that reports a probability and refuses to declare an area searched, a callout report that will not claim a pattern until enough data supports it and hides counts small enough to identify a person in a small village, a vitals framework that raises attention but never calls an emergency on its own, and a crew board whose login fails closed because the alternative to a broken feature is a location leak. Published with the organization’s approval.</p>
-<div class="card-footer">
-<a class="pill skill-link" href="skills.html#python">Python</a>
-<a class="pill skill-link" href="skills.html#sql">SQL</a>
-<a class="pill skill-link" href="skills.html#data-privacy">Data Privacy</a>
-<a class="pill skill-link" href="skills.html#small-samples">Small Samples</a>
-<a class="pill skill-link" href="skills.html#systems-integration">Systems Integration</a>
-<a class="pill skill-link" href="skills.html#testing">Testing</a>
-<a class="pill skill-link" href="skills.html#search-and-rescue">Search and Rescue</a>
-</div>
-</article>
-<article class="card featured" data-pathways="data-analytics ai-automation business-operations" data-project="alterations-client-analytics" data-tags="digital sql python healthcare">
-<div class="card-top">
-<span class="card-type">Client Work - Google Analytics - Case Study</span>
-</div>
-<h3><a class="case-link" href="case-study-alterations.html">Client Analytics for Alterations by Josetta</a></h3>
-<p>This is the client project I have worked on the longest. Since 2018, I have managed the analytics for a local alterations and tailoring shop. I built the website, set up the tracking, and create the reports the owner uses to decide when and where to advertise. Annual visits grew from 927 in 2018 to 3,020 in 2025, even with the shop receiving zero website visits for two straight months during the 2020 shutdown. Over time, the website also collected 399 contacts from people who had reached out to the business. We started using that list based on the business calendar, sending emails before prom and wedding season and during slower months when the shop had open capacity. Direct traffic later passed Google for the first time, which is consistent with more returning customers visiting the site. The full case study explains why that pattern matters, what it suggests, and why it cannot prove the emails caused the increase.</p>
-<div class="card-footer">
-<a class="pill skill-link" href="skills.html#google-analytics">Google Analytics</a>
-<a class="pill skill-link" href="skills.html#seasonality">Seasonality</a>
-<a class="pill skill-link" href="skills.html#funnel-analysis">Funnel Analysis</a>
-<a class="pill skill-link" href="skills.html#campaign-attribution">Campaign Attribution</a>
-<a class="pill skill-link" href="skills.html#data-quality">Data Quality</a>
-<a class="pill skill-link" href="skills.html#client-reporting">Client Reporting</a>
-</div>
-</article>
-<article class="card featured" data-pathways="data-analytics ai-automation" data-project="what-the-readmissions-program-cannot-see" data-tags="sql python healthcare">
-<div class="card-top">
-<span class="card-type">SQL - DuckDB - pandas - Public Policy Data</span>
-</div>
-<h3><a class="case-link" href="case-study-hrrp.html">What the Readmissions Program Cannot See</a></h3>
-<p>Medicare penalizes hospitals when too many patients return within 30 days of being discharged. I analyzed the government's results file for 3,055 hospitals to see what the scoring system measures and what it leaves out. More than one third of the records have no score because a hospital needs at least 25 qualifying patients before Medicare will grade it. That rule removes many small and rural hospitals from the program's view. The system also compares hospitals with one another instead of using a fixed standard, which means roughly half of graded hospitals will remain on the wrong side of the line even if care improves across the country. Finally, a hospital that performs badly for one condition is only slightly more likely to perform badly for another. That raises questions about treating six loosely related conditions as one measure of overall hospital quality. The analysis was built with SQL and Python, and the full code is published with the project.</p>
-<div class="card-footer">
-<a class="pill skill-link" href="skills.html#sql">SQL</a>
-<a class="pill skill-link" href="skills.html#duckdb">DuckDB</a>
-<a class="pill skill-link" href="skills.html#python">Python</a>
-<a class="pill skill-link" href="skills.html#pandas">pandas</a>
-<a class="pill skill-link" href="skills.html#missing-data">Missing Data</a>
-<a class="pill skill-link" href="skills.html#health-policy">Health Policy</a>
-<a class="pill skill-link" href="skills.html#cms-hrrp">CMS HRRP</a>
-</div>
-</article>
-<article class="card featured" data-pathways="data-analytics ai-automation business-operations" data-project="hospital-readmission-analysis-in-six-tools" data-tags="r python sql power-bi tableau ml healthcare excel looker sheets dax">
-<div class="card-top">
-<span class="card-type">R - Python - SQL - Power BI - Looker Studio - Excel</span>
-</div>
-<h3><a class="case-link" href="case-study-hospital-readmission-analysis-in-six-tools.html">Hospital Readmission Analysis in Six Tools</a></h3>
-<p>A readmission happens when a patient returns to the hospital within 30 days of being discharged. Hospitals can be penalized when their readmission rates are too high. This project looks at which patients appear most at risk and answers the same question in six different tools. The dataset is a synthetic practice dataset containing 300 patients and was designed to resemble the structure of the Medicare program. The logistic regression compared readmission odds across diagnoses. Results come from a synthetic practice dataset and do not establish effects in real patients. Patients with a follow up appointment also appeared less likely to return, but the difference was not large enough to support a confident conclusion. I reported that uncertainty instead of presenting the pattern as a proven result.</p>
-<p style="margin-top:0.75rem">
-<a href="https://github.com/brandonduplantier-juice/python-portfolio/tree/main/R-Readmission-Logistic-Regression" rel="noopener noreferrer" target="_blank">R logistic regression</a> -
-      <a href="https://github.com/brandonduplantier-juice/python-portfolio/tree/main/Hospital-Readmission-PowerBI" rel="noopener noreferrer" target="_blank">Power BI dashboard</a> -
-      <a href="https://github.com/brandonduplantier-juice/python-portfolio/tree/main/Readmission-Prediction-Model" rel="noopener noreferrer" target="_blank">Python prediction model</a> -
-      <a href="https://datastudio.google.com/reporting/7d8410ea-6d2c-4c91-9f24-ab16f2809e22" rel="noopener noreferrer" target="_blank">Looker Studio</a> -
-      <a href="https://docs.google.com/spreadsheets/d/15A3XCNeAAntAN3o3DH4Z97v85CsdN2afLzj7Zy2zYhY/edit?usp=sharing" rel="noopener noreferrer" target="_blank">Google Sheets</a> -
-      <a href="https://github.com/brandonduplantier-juice/python-portfolio/tree/main/Excel-Readmission-Analysis" rel="noopener noreferrer" target="_blank">Excel workbook</a>
-</p>
-<div class="card-footer">
-<a class="pill skill-link" href="skills.html#r">R</a>
-<a class="pill skill-link" href="skills.html#logistic-regression">Logistic Regression</a>
-<a class="pill skill-link" href="skills.html#odds-ratios">Odds Ratios</a>
-<a class="pill skill-link" href="skills.html#scikit-learn">scikit-learn</a>
-<a class="pill skill-link" href="skills.html#sql">SQL</a>
-<a class="pill skill-link" href="skills.html#power-bi">Power BI</a>
-<a class="pill skill-link" href="skills.html#dax">DAX</a>
-<a class="pill skill-link" href="skills.html#looker-studio">Looker Studio</a>
-<a class="pill skill-link" href="skills.html#excel">Excel</a>
-<a class="pill skill-link" href="skills.html#roc-auc">ROC / AUC</a>
-</div>
-</article>
-<article class="card" data-pathways="data-analytics ai-automation business-operations" data-project="employee-attrition-risk-dashboard" data-tags="power-bi python dax">
-<div class="card-top">
-<span class="card-type">Python - Power BI - HR Analytics</span>
-</div>
-<h3><a class="case-link" href="case-study-employee-attrition-risk-dashboard.html">Employee Attrition Risk Dashboard</a></h3>
-<p>This dashboard looks at which employees are most likely to leave and where turnover is creating the greatest risk. I scored each employee using eight factors commonly connected with attrition, including overtime, pay, job satisfaction, and time with the company. I then built an interactive dashboard so managers could filter the results by department and explore the factors behind each score. Sales and Marketing showed 28 percent turnover, which was 13 percentage points above the company's 15 percent target.</p>
-<div class="card-footer">
-<a class="pill skill-link" href="skills.html#python">Python</a>
-<a class="pill skill-link" href="skills.html#power-bi">Power BI</a>
-<a class="pill skill-link" href="skills.html#dax">DAX</a>
-<a class="pill skill-link" href="skills.html#rankx">RANKX</a>
-<a class="pill skill-link" href="skills.html#hr-analytics">HR Analytics</a>
-</div>
-</article>
-<article class="card" data-pathways="data-analytics ai-automation business-operations" data-project="google-places-lead-sourcing-pipeline" data-tags="python sql pipelines">
-<div class="card-top">
-<span class="card-type">Python - Google Places API - Documented project</span>
-</div>
-<h3><a class="case-link" href="case-study-google-places-lead-sourcing-pipeline.html">Google Places Lead Sourcing Pipeline</a></h3>
-<p>I built this tool to find potential clients for my own consulting practice. It runs daily, searches business listings across 1,037 cities in 38 states, and records the results in a spreadsheet that tracks outreach and follow up. The hardest part is not collecting the businesses. It is keeping the results clean. Nearby cities often return the same listings, so the pipeline has to recognize duplicate businesses and avoid counting them more than once. This is a production tool I use for my own work, not a practice exercise.</p>
-<div class="card-footer">
-<a class="pill skill-link" href="skills.html#python">Python</a>
-<a class="pill skill-link" href="skills.html#rest-apis">REST APIs</a>
-<a class="pill skill-link" href="skills.html#google-places-api">Google Places API</a>
-<a class="pill skill-link" href="skills.html#deduplication">Deduplication</a>
-<a class="pill skill-link" href="skills.html#data-validation">Data Validation</a>
-<a class="pill skill-link" href="skills.html#apps-script">Apps Script</a>
-<a class="pill skill-link" href="skills.html#scheduled-jobs">Scheduled Jobs</a>
-</div>
-</article>
-</div>
-</div>
-<div class="zone" id="foundations">
-<div class="section-header">
-<h2>Data, Business Intelligence and Foundations</h2>
-</div>
-<p class="zone-sub">Database analysis, dashboards, and earlier coursework that shows how my technical skills developed over time.</p>
-<div class="projects">
-<article class="card" data-pathways="data-analytics" data-project="sql-analytics" data-tags="sql">
-<div class="card-top">
-<span class="card-type">SQL - Multi-Domain Analysis</span>
-</div>
-<h3><a class="case-link" href="case-study-sql-analytics.html">SQL Analytics Portfolio</a></h3>
-<p>This project answers six business questions across four databases and uses the SQL techniques an analyst works with regularly. The most useful finding came from a mobile game dataset. A group of 210 players generated 52 percent of all revenue while representing only 9 percent of the players who spent money. That level of concentration changes how a company should think about its customers, retention strategy, and the risks of relying on a small group for most of its revenue.</p>
-<div class="card-footer">
-<a class="pill skill-link" href="skills.html#postgresql">PostgreSQL</a>
-<a class="pill skill-link" href="skills.html#ctes">CTEs</a>
-<a class="pill skill-link" href="skills.html#window-functions">Window Functions</a>
-<a class="pill skill-link" href="skills.html#case">CASE</a>
-<a class="pill skill-link" href="skills.html#date-trunc">DATE_TRUNC</a>
-</div>
-</article>
-<article class="card" data-pathways="data-analytics ai-automation" data-project="global-happiness-dashboard" data-tags="tableau python">
-<div class="card-top">
-<span class="card-type">Tableau - Global Analytics</span>
-</div>
-<h3><a class="case-link" href="case-study-global-happiness-dashboard.html">Global Happiness Dashboard</a></h3>
-<p>This Tableau dashboard explores reported happiness across 156 countries and compares it with national wealth. Users can select a country, examine its individual results, and use the trend line to see how much of the difference in happiness can be explained by income. The project was built to be explored interactively rather than read as a fixed report.</p>
-<div class="card-footer">
-<a class="pill skill-link" href="skills.html#tableau">Tableau</a>
-<a class="pill skill-link" href="skills.html#choropleth-map">Choropleth Map</a>
-<a class="pill skill-link" href="skills.html#trend-line">Trend Line</a>
-<a class="pill skill-link" href="skills.html#python-prep">Python Prep</a>
-</div>
-</article>
-<article class="card" data-pathways="ai-automation" data-project="grammy-website-analytics" data-tags="python">
-<div class="card-top">
-<span class="card-type">Python - Analytics</span>
-</div>
-<h3><a class="case-link" href="case-study-grammy-website-analytics.html">Grammy Website Analytics</a></h3>
-<p>This was one of my earlier analytics projects. It explores Grammy Awards data to look for patterns in who receives nominations and who wins. The analysis is straightforward, but the dataset gave me useful experience cleaning inconsistent information and turning it into charts that could answer a clear question. I keep it in the portfolio because it shows where I started and how my work has developed since then.</p>
-<div class="card-footer">
-<a class="pill skill-link" href="skills.html#python">Python</a>
-<a class="pill skill-link" href="skills.html#pandas">Pandas</a>
-<a class="pill skill-link" href="skills.html#matplotlib">Matplotlib</a>
-<a class="pill skill-link" href="skills.html#jupyter">Jupyter</a>
-</div>
-</article>
-<article class="card" data-pathways="ai-automation" data-project="python-livelab-exercises" data-tags="python">
-<div class="card-top">
-<span class="card-type">Python - Practice</span>
-</div>
-<h3><a class="case-link" href="case-study-python-livelab-exercises.html">Python LiveLab Exercises</a></h3>
-<p>These are practice exercises from my coursework covering the fundamentals of working with data in Python. They include basic cleaning, transformation, analysis, and problem solving. I include them for completeness and to show the foundation behind the larger projects, not as one of the main portfolio highlights.</p>
-<div class="card-footer">
-<a class="pill skill-link" href="skills.html#python">Python</a>
-<a class="pill skill-link" href="skills.html#data-wrangling">Data Wrangling</a>
-<a class="pill skill-link" href="skills.html#jupyter">Jupyter</a>
-</div>
-</article>
-<article class="card" data-pathways="ai-automation" data-project="skillbuilder-series" data-tags="python">
-<div class="card-top">
-<span class="card-type">Python - Series</span>
-</div>
-<h3><a class="case-link" href="case-study-skillbuilder-series.html">SkillBuilder Series</a></h3>
-<p>This nine part coursework series moves from basic data cleaning into statistical analysis and visualization. The exercises use sales, retail, and bike sharing data to build each skill in sequence. I keep the series in the portfolio to show the progression from early practice work to the larger independent and client projects above.</p>
-<div class="card-footer">
-<a class="pill skill-link" href="skills.html#python">Python</a>
-<a class="pill skill-link" href="skills.html#pandas">Pandas</a>
-<a class="pill skill-link" href="skills.html#numpy">NumPy</a>
-<a class="pill skill-link" href="skills.html#seaborn">Seaborn</a>
-<span class="pill">9 Projects</span>
-</div>
-</article>
-</div>
-</div>
-<footer>
-<p>Brandon Duplantier - Software Engineering, Computational Biology &amp; Data Science - Dayton, OH - Open to remote roles</p>
-<p>
-<a href="mailto:brandon.duplantier@gmail.com">brandon.duplantier@gmail.com</a> -
-    <a href="https://www.linkedin.com/in/charles-brandon-duplantier/" target="_blank">LinkedIn</a> -
-    <a href="https://github.com/brandonduplantier-juice" target="_blank">GitHub</a> -
-    <a href="resume.pdf" target="_blank">Download resume (PDF)</a>
-</p>
-</footer>
-<script>
-  const tags = document.querySelectorAll(".tag[data-filter]");
-  const cards = document.querySelectorAll(".card[data-tags]");
-  const skillDescriptions = {"all": "Explore paid work, independent development, research and coursework. The skill index explains scope and links supporting evidence.", "longevity": "Research on aging measurements and interventions, with population and evidence limitations.", "bioinformatics": "Computational analysis of biological data with documented methods and nonclinical boundaries.", "python": "Python data processing and current integration work. Professional Python integration work began in May 2026.", "sql": "Relational queries using joins, aggregation, CTEs and window functions.", "r": "Statistical programming represented in portfolio analysis.", "ml": "Model fitting and held-out evaluation in independent analytical research.", "power-bi": "Dashboard/reporting artifacts, without claiming production administration.", "tableau": "Interactive analytical dashboards and visual exploration.", "flask": "Python web applications and integration projects.", "pipelines": "Connecting systems while validating identifiers, inputs and failures.", "digital": "Website and campaign measurement with attribution limits.", "operational": "Record accuracy, workflow design, privacy and operational reporting.", "healthcare": "Public-data healthcare analysis and documented integration work, not clinical decision-making."};
-  function applyFilter(active) {
-    document.getElementById("skill-description").textContent = skillDescriptions[active] || "See the skill index for scope and supporting evidence.";
-    tags.forEach(tag => {
-      const selected = tag.dataset.filter === active;
-      tag.classList.toggle("active", selected);
-      tag.classList.toggle("inactive", tag.dataset.filter === "all" && !selected);
-      tag.setAttribute("aria-pressed", String(selected));
-    });
-    let visible = 0;
-    cards.forEach(card => {
-      const show = active === "all" || card.dataset.tags.split(" ").includes(active);
-      card.classList.toggle("hidden", !show);
-      if (show) visible++;
-    });
-    document.querySelectorAll(".zone").forEach(zone => {
-      zone.classList.toggle("hidden", !zone.querySelector(".card[data-tags]:not(.hidden)"));
-    });
-    document.getElementById("filter-status").textContent = "Showing " + visible + " of " + cards.length + " projects";
-  }
-  tags.forEach(tag => tag.addEventListener("click", () => applyFilter(tag.dataset.filter)));
-  document.querySelectorAll(".portfolio-nav a").forEach(link => link.addEventListener("click", () => applyFilter("all")));
-  applyFilter("all");
-</script>
-</body>
-</html>
+<!-- end project-copy --></article></div></section>
+<section class="lab-call frame">
+<div>
+<p class="eyeline">INTERFACE LAB</p>
+<h2>Try the <em>controls.</em></h2>
+<p>Explore a system, compare measurements and test a simulated workflow.</p></div><a class="btn" href="lab.html">Open the lab →</a></section>
+<section class="frame band" id="career-pathways">
+<p class="eyeline">CAREER PATHWAYS</p>
+<h2 id="pathways-heading">Explore by <em>role.</em></h2>
+<div class="role-index"><a href="pathway-data-analytics.html">Data analytics<span>↗</span></a><a href="pathway-software-engineering.html">Software engineering<span>↗</span></a><a href="pathway-software-qa.html">Software quality assurance<span>↗</span></a><a href="pathway-ai-automation.html">AI and automation<span>↗</span></a><a href="pathway-business-operations.html">Business and data operations<span>↗</span></a><a href="pathway-bioinformatics.html">Bioinformatics and computational biology<span>↗</span></a></div></section></main>
+<footer class="foot">
+<div class="frame">
+<div><span class="eyeline">CONTACT</span>
+<h2>Let’s talk <em>work.</em></h2><a class="textlink" href="mailto:brandon.duplantier@gmail.com">brandon.duplantier@gmail.com ↗</a></div>
+<nav aria-label="Professional links"><a href="resume.pdf">Résumé (PDF)</a><a href="https://www.linkedin.com/in/charles-brandon-duplantier/">LinkedIn ↗</a><a href="https://github.com/brandonduplantier-juice">GitHub ↗</a><a href="qualifications.html">Education and training</a></nav></div></footer></body></html>

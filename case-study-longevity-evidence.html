@@ -1,265 +1,205 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width,initial-scale=1" name="viewport"/>
-  <title>
-   Longevity Intervention Evidence Explorer | Brandon Duplantier
-  </title>
-  <link href="evidence.css" rel="stylesheet"/>
- </head>
- <body>
-  <main>
-   <nav aria-label="Portfolio navigation">
-    <a href="index.html">
-     Portfolio
-    </a>
-    <a href="skills.html">
-     Skills and evidence
-    </a>
-    <a href="qualifications.html">
-     Education and training
-    </a>
-    <a href="mailto:brandon.duplantier@gmail.com">
-     Contact
-    </a>
-   </nav>
-   <p class="eyebrow">
-    Evidence case study
-   </p>
-   <h1>
-    Longevity Intervention Evidence Explorer
-   </h1>
-   <p class="note">
-    Evidence-review demonstration; no medical advice or comprehensive literature coverage claimed.
-   </p>
-   <nav aria-label="Case study contents">
-    <a href="#section-0">
-     Executive summary
-    </a>
-    <a href="#section-1">
-     Problem being solved
-    </a>
-    <a href="#section-2">
-     Project objectives
-    </a>
-    <a href="#section-3">
-     My responsibilities and contributions
-    </a>
-    <a href="#section-4">
-     Technologies used
-    </a>
-    <a href="#section-5">
-     System architecture
-    </a>
-    <a href="#section-6">
-     Implementation approach
-    </a>
-    <a href="#section-7">
-     Challenges and solutions
-    </a>
-    <a href="#section-8">
-     Verified testing and validation
-    </a>
-    <a href="#section-9">
-     Performance metrics and evidence limits
-    </a>
-    <a href="#section-10">
-     Demonstration and diagrams
-    </a>
-    <a href="#section-11">
-     Relevant professional skills
-    </a>
-    <a href="#section-12">
-     Source and demonstration links
-    </a>
-    <a href="#section-13">
-     Current project status
-    </a>
-    <a href="#section-14">
-     Proposed future development
-    </a>
-    <a href="#section-15">
-     AI-assisted development disclosure
-    </a>
-   </nav>
-   <section id="section-0">
-    <h2>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Longevity Intervention Evidence Explorer | Brandon Duplantier</title>
+<meta name="description" content="Popular longevity claims vary enormously in the evidence behind them. A six-axis rubric and linked publications let readers inspect each grade.">
+<meta name="theme-color" content="#141719">
+<link rel="icon" href="studio/mark.svg">
+<script src="studio/theme.js"></script>
+<link rel="stylesheet" href="studio/site.css">
+<script defer src="studio/site.js"></script></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+<div class="frame mast-inner"><a class="brand" href="index.html" aria-label="Brandon Duplantier home"><img class="brand-symbol" src="studio/mark.svg" width="35" height="35" alt=""><span>Brandon Duplantier</span></a><button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" hidden>Menu</button>
+<nav id="main-nav" aria-label="Main navigation"><a href="work.html" aria-current="page">Work</a><a href="index.html#capabilities">Capabilities</a><a href="lab.html">Interface Lab</a><a href="about.html">About</a></nav>
+<div class="mast-end"><button class="theme" type="button" aria-label="Switch to light theme" title="Switch theme" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg></button><a class="contact-nav" href="mailto:brandon.duplantier@gmail.com">Contact <span aria-hidden="true">↗</span></a></div></div></header>
+<main id="main" tabindex="-1">
+<header class="frame page-head"><a class="crumb" href="work.html">← Project archive</a>
+<p class="eyeline">Life sciences <span>/</span> Research</p>
+<h1>Longevity Intervention Evidence Explorer</h1>
+<p>Popular longevity claims vary enormously in the evidence behind them.</p>
+<div class="skills"><a class="skill" href="skills.html#streamlit">Streamlit</a><a class="skill" href="skills.html#plotly">Plotly</a><a class="skill" href="skills.html#evidence-grading">Evidence grading</a><a class="skill" href="skills.html#pubmed-api">PubMed API</a></div></header>
+<div class="frame case-lead">
+<div class="outcome">
+<p class="eyeline">PROJECT OUTCOME</p>
+<h2>A six-axis rubric and linked publications let readers inspect each grade.</h2>
+<p>Public source</p></div></div>
+<div class="frame case-layout">
+<aside>
+<nav class="chapter-links" aria-label="Case study contents"><a href="#section-0">Overview</a><a href="#section-3">My contribution</a><a href="#section-8">Validation</a><a href="#technical">Engineering details</a></nav></aside>
+<div class="reading">
+<section id="section-0">
+<h2>
      Executive summary
     </h2>
-    <p>
+<p>
      Claims about supplements, diets, and fasting are everywhere, but the amount of attention an idea receives is not the same as the amount of evidence behind it. This tool grades longevity interventions using the same six criteria for every claim. It shows what has been tested in cells, animals, and humans, then compares the strength of that research with the intervention's popularity. Nothing receives the highest possible grade because that grade requires strong human research that follows people across an entire lifetime. No such study exists yet. Every score links back to the published research so users can review the evidence for themselves.
     </p>
-   </section>
-   <section id="section-1">
-    <h2>
-     Problem being solved
-    </h2>
-    <p>
-     Popular intervention claims need transparent evidence grading and traceable citations.
-    </p>
-   </section>
-   <section id="section-2">
-    <h2>
-     Project objectives
-    </h2>
-    <p>
-     Produce reviewable outputs, preserve source traceability and document the limits of the implementation.
-    </p>
-   </section>
-   <section id="section-3">
-    <h2>
+</section>
+<section id="section-3">
+<h2>
      My responsibilities and contributions
     </h2>
-    <p>
+<p>
      Independent owner-directed work: requirements, decisions, review and validation are described in the project record. AI coding assistance is disclosed where documented; repository artifacts alone do not establish unaided proficiency in every implementation language.
     </p>
-   </section>
-   <section id="section-4">
-    <h2>
-     Technologies used
-    </h2>
-    <div class="skills">
-     <a href="skills.html#streamlit">
-      Streamlit
-     </a>
-     <a href="skills.html#plotly">
-      Plotly
-     </a>
-     <a href="skills.html#evidence-grading">
-      Evidence grading
-     </a>
-     <a href="skills.html#pubmed-api">
-      PubMed API
-     </a>
-    </div>
-   </section>
-   <section id="section-5">
-    <h2>
-     System architecture
-    </h2>
-    <svg aria-label="Curated evidence rows → Rubric and citation lookup → Explainable evidence dashboard" role="img" viewbox="0 0 960 170">
-     <title>
-      Curated evidence rows → Rubric and citation lookup → Explainable evidence dashboard
-     </title>
-     <rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="10" y="35">
-     </rect>
-     <text fill="#141c24" font-size="15" text-anchor="middle" x="157" y="70">
-      Curated evidence rows
-     </text>
-     <text font-size="23" x="310" y="90">
-      →
-     </text>
-     <rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="330" y="35">
-     </rect>
-     <text fill="#141c24" font-size="15" text-anchor="middle" x="477" y="70">
-      Rubric and citation lookup
-     </text>
-     <text font-size="23" x="630" y="90">
-      →
-     </text>
-     <rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="650" y="35">
-     </rect>
-     <text fill="#141c24" font-size="15" text-anchor="middle" x="797" y="70">
-      Explainable evidence dashboard
-     </text>
-    </svg>
-   </section>
-   <section id="section-6">
-    <h2>
-     Implementation approach
-    </h2>
-    <p>
-     A documented six-axis rubric grades curated interventions, while PubMed metadata queries support citation review.
-    </p>
-   </section>
-   <section id="section-7">
-    <h2>
-     Challenges and solutions
-    </h2>
-    <p>
-     The record emphasizes traceable inputs, reproducible decisions and honest separation of modeled or tested behavior from real-world outcomes. Project-specific examples remain in the full write-up or linked artifacts.
-    </p>
-   </section>
-   <section id="section-8">
-    <h2>
+</section>
+<section id="section-8">
+<h2>
      Verified testing and validation
     </h2>
-    <p>
+<p>
      Repository records 11 seed interventions and a rule preventing grade A without qualifying human outcome evidence. Grades reflect this project's rubric and require source review.
     </p>
-   </section>
-   <section id="section-9">
-    <h2>
-     Performance metrics and evidence limits
+</section>
+<details class="appendix" id="technical"><summary>Engineering details and sources</summary>
+<section id="section-1">
+<h2>
+     Problem being solved
     </h2>
-    <p>
-     Only metrics explicitly identified in the validation section or preserved dated write-up are reported. No additional performance improvement, user adoption or business outcome is claimed.
+<p>Popular longevity claims vary enormously in the evidence behind them.</p>
+</section>
+<section id="section-2">
+<h2>
+     Project objectives
+    </h2>
+<p>
+     Produce reviewable outputs, preserve source traceability and document the limits of the implementation.
     </p>
-   </section>
-   <section id="section-10">
-    <h2>
+</section>
+<section id="section-4">
+<h2>
+     Technologies used
+    </h2>
+<div class="skills">
+<a href="skills.html#streamlit">
+      Streamlit
+     </a>
+<a href="skills.html#plotly">
+      Plotly
+     </a>
+<a href="skills.html#evidence-grading">
+      Evidence grading
+     </a>
+<a href="skills.html#pubmed-api">
+      PubMed API
+     </a>
+</div>
+</section>
+<section id="section-5">
+<h2>
+     System architecture
+    </h2>
+<svg aria-label="Curated evidence rows → Rubric and citation lookup → Explainable evidence dashboard" role="img" viewbox="0 0 960 170">
+<title>
+      Curated evidence rows → Rubric and citation lookup → Explainable evidence dashboard
+     </title>
+<rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="10" y="35">
+</rect>
+<text fill="#141c24" font-size="15" text-anchor="middle" x="157" y="70">
+      Curated evidence rows
+     </text>
+<text font-size="23" x="310" y="90">
+      →
+     </text>
+<rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="330" y="35">
+</rect>
+<text fill="#141c24" font-size="15" text-anchor="middle" x="477" y="70">
+      Rubric and citation lookup
+     </text>
+<text font-size="23" x="630" y="90">
+      →
+     </text>
+<rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="650" y="35">
+</rect>
+<text fill="#141c24" font-size="15" text-anchor="middle" x="797" y="70">
+      Explainable evidence dashboard
+     </text>
+</svg>
+</section>
+<section id="section-6">
+<h2>
+     Implementation approach
+    </h2>
+<p>A documented six-axis rubric grades curated interventions, while PubMed metadata queries support citation review.</p>
+</section>
+<section id="section-7">
+<h2>
+     Challenges and solutions
+    </h2>
+<p>
+     The record emphasizes traceable inputs, reproducible decisions and honest separation of modeled or tested behavior from real-world outcomes. Project-specific examples remain in the full write-up or linked artifacts.
+    </p>
+</section>
+<section id="section-10">
+<h2>
      Demonstration and diagrams
     </h2>
-    <p>
+<p>
      The architecture diagram above is an explanatory schematic, not proof of a deployed system. Existing demonstrations and screenshots remain in the preserved write-up or linked public artifacts.
     </p>
-   </section>
-   <section id="section-11">
-    <h2>
+</section>
+<section id="section-11">
+<h2>
      Relevant professional skills
     </h2>
-    <p>
+<p>
      AI and automation · Bioinformatics and computational biology
     </p>
-   </section>
-   <section id="section-12">
-    <h2>
+</section>
+<section id="section-12">
+<h2>
      Source and demonstration links
     </h2>
-    <a href="https://longevity-evidence-explorer-puhhzncbka5z6vyox8mhzx.streamlit.app/" rel="noopener noreferrer">
+<a href="https://longevity-evidence-explorer-puhhzncbka5z6vyox8mhzx.streamlit.app/" rel="noopener noreferrer">
      Previously published project source or demonstration
     </a>
-    <p>
-     <a href="https://github.com/brandonduplantier-juice/longevity-evidence-explorer">
+<p>
+<a href="https://github.com/brandonduplantier-juice/longevity-evidence-explorer">
       Public source and recorded methods
      </a>
-    </p>
-    <p>
+</p>
+<p>
      Hosted demonstrations may sleep or be unavailable. Current external runtime availability was not confirmed in this review; source and recorded results remain available separately.
     </p>
-   </section>
-   <section id="section-13">
-    <h2>
+</section></details>
+<details class="appendix" id="scope"><summary>Scope, limitations and AI assistance</summary>
+<section id="section-9">
+<h2>
+     Performance metrics and evidence limits
+    </h2>
+<p>
+     Only metrics explicitly identified in the validation section or preserved dated write-up are reported. No additional performance improvement, user adoption or business outcome is claimed.
+    </p>
+</section>
+<section id="section-13">
+<h2>
      Current project status
     </h2>
-    <p>
-     Evidence-review demonstration; no medical advice or comprehensive literature coverage claimed.
-    </p>
-   </section>
-   <section id="section-14">
-    <h2>
+<p>Evidence-review demonstration; no medical advice or comprehensive literature coverage claimed.</p>
+</section>
+<section id="section-14">
+<h2>
      Proposed future development
     </h2>
-    <p>
+<p>
      Proposed next steps: keep validation evidence current, resolve the specific limitations in the project record and document user or runtime checks before claiming broader completion. These are proposed directions, not completed features.
     </p>
-   </section>
-   <section id="section-15">
-    <h2>
+</section>
+<section id="section-15">
+<h2>
      AI-assisted development disclosure
     </h2>
-    <p>
+<p>
      AI assistance is part of the documented development workflow. Requirements, review and validation work are distinguished from unaided coding proficiency. No automated test count is a substitute for independent clinical, security, hardware or real-world validation.
     </p>
-   </section>
-   <footer>
-    Brandon Duplantier ·
-    <a href="index.html#career-pathways">
-     Targeted resumes
-    </a>
-    · Evidence reviewed December 2, 2026. Private source and personal data are excluded.
-   </footer>
-  </main>
- </body>
-</html>
+</section></details>
+<section>
+<p class="eyeline">RELATED WORK</p>
+<div class="related"><a href="case-study-rna-sequencing.html">RNA sequencing aging explorer</a><a href="case-study-biological-age-mortality.html">Biological age and mortality</a></div></section></div></div></main>
+<footer class="foot">
+<div class="frame">
+<div><span class="eyeline">CONTACT</span>
+<h2>Let’s talk <em>work.</em></h2><a class="textlink" href="mailto:brandon.duplantier@gmail.com">brandon.duplantier@gmail.com ↗</a></div>
+<nav aria-label="Professional links"><a href="resume.pdf">Résumé (PDF)</a><a href="https://www.linkedin.com/in/charles-brandon-duplantier/">LinkedIn ↗</a><a href="https://github.com/brandonduplantier-juice">GitHub ↗</a><a href="qualifications.html">Education and training</a></nav></div></footer></body></html>

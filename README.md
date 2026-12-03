@@ -72,4 +72,4 @@ The landing page routes to six hiring pathways and six public, one-page PDF resu
 
 Local validation: `node --test tests/portfolio.test.mjs`. Browser navigation, filters and responsive checks run in the existing GitHub Actions workflow. This is a static site: the deployable build is the repository's root HTML/CSS/assets, with no package compilation step. Serve locally with `python -m http.server 8765`.
 
-The recruiter visual redesign is now integrated on main (c41545d). Subsequent evidence and accessibility changes preserve its landing page, five project sections and original filter behavior.
+The Field Atlas homepage features six projects and an interactive capability map. The full archive lives at `work.html`, the interactive experiments at `lab.html`, and the professional background at `about.html`. The archive retains all five project sections and 14 original technology filters. Run `python write_index.py --check` to verify the static card copy against the evidence manifest. [Design research, before-and-after images and qualification results](docs/portfolio-studio/design-and-qualification.md).

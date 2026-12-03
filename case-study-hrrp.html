@@ -1,1344 +1,1282 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width,initial-scale=1" name="viewport"/>
-  <title>
-   What the Readmissions Program Cannot See | Brandon Duplantier
-  </title>
-  <link href="evidence.css" rel="stylesheet"/>
- </head>
- <body>
-  <main>
-   <nav aria-label="Portfolio navigation">
-    <a href="index.html">
-     Portfolio
-    </a>
-    <a href="skills.html">
-     Skills and evidence
-    </a>
-    <a href="qualifications.html">
-     Education and training
-    </a>
-    <a href="mailto:brandon.duplantier@gmail.com">
-     Contact
-    </a>
-   </nav>
-   <p class="eyebrow">
-    Evidence case study
-   </p>
-   <h1>
-    What the Readmissions Program Cannot See
-   </h1>
-   <p class="note">
-    See the preserved project write-up and linked source for recorded status. External deployment and current runtime behavior are not independently guaranteed by this page.
-   </p>
-   <nav aria-label="Case study contents">
-    <a href="#section-0">
-     Executive summary
-    </a>
-    <a href="#section-1">
-     Problem being solved
-    </a>
-    <a href="#section-2">
-     Project objectives
-    </a>
-    <a href="#section-3">
-     My responsibilities and contributions
-    </a>
-    <a href="#section-4">
-     Technologies used
-    </a>
-    <a href="#section-5">
-     System architecture
-    </a>
-    <a href="#section-6">
-     Implementation approach
-    </a>
-    <a href="#section-7">
-     Challenges and solutions
-    </a>
-    <a href="#section-8">
-     Verified testing and validation
-    </a>
-    <a href="#section-9">
-     Performance metrics and evidence limits
-    </a>
-    <a href="#section-10">
-     Demonstration and diagrams
-    </a>
-    <a href="#section-11">
-     Relevant professional skills
-    </a>
-    <a href="#section-12">
-     Source and demonstration links
-    </a>
-    <a href="#section-13">
-     Current project status
-    </a>
-    <a href="#section-14">
-     Proposed future development
-    </a>
-    <a href="#section-15">
-     AI-assisted development disclosure
-    </a>
-   </nav>
-   <section id="section-0">
-    <h2>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>What the Readmissions Program Cannot See | Brandon Duplantier</title>
+<meta name="description" content="Which hospitals disappear from public readmission scores? I analyzed 3,055 hospitals and traced how minimum sample rules affect coverage.">
+<meta name="theme-color" content="#141719">
+<link rel="icon" href="studio/mark.svg">
+<script src="studio/theme.js"></script>
+<link rel="stylesheet" href="studio/site.css">
+<script defer src="studio/site.js"></script></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+<div class="frame mast-inner"><a class="brand" href="index.html" aria-label="Brandon Duplantier home"><img class="brand-symbol" src="studio/mark.svg" width="35" height="35" alt=""><span>Brandon Duplantier</span></a><button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" hidden>Menu</button>
+<nav id="main-nav" aria-label="Main navigation"><a href="work.html" aria-current="page">Work</a><a href="index.html#capabilities">Capabilities</a><a href="lab.html">Interface Lab</a><a href="about.html">About</a></nav>
+<div class="mast-end"><button class="theme" type="button" aria-label="Switch to light theme" title="Switch theme" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg></button><a class="contact-nav" href="mailto:brandon.duplantier@gmail.com">Contact <span aria-hidden="true">↗</span></a></div></div></header>
+<main id="main" tabindex="-1">
+<header class="frame page-head"><a class="crumb" href="work.html">← Project archive</a>
+<p class="eyeline">Healthcare <span>/</span> Research</p>
+<h1>What the Readmissions Program Cannot See</h1>
+<p>Which hospitals disappear from public readmission scores?</p>
+<div class="skills"><a class="skill" href="skills.html#sql">SQL</a><a class="skill" href="skills.html#duckdb">DuckDB</a><a class="skill" href="skills.html#python">Python</a><a class="skill" href="skills.html#pandas">pandas</a><a class="skill" href="skills.html#missing-data">Missing Data</a><a class="skill" href="skills.html#health-policy">Health Policy</a><a class="skill" href="skills.html#cms-hrrp">CMS HRRP</a></div></header>
+<div class="frame case-lead">
+<div class="outcome">
+<p class="eyeline">PROJECT OUTCOME</p>
+<h2>I analyzed 3,055 hospitals and traced how minimum sample rules affect coverage.</h2>
+<p>Published analysis</p></div></div>
+<div class="frame case-layout">
+<aside>
+<nav class="chapter-links" aria-label="Case study contents"><a href="#section-0">Overview</a><a href="#section-3">My contribution</a><a href="#section-8">Validation</a><a href="#field-notes">Field notes</a><a href="#technical">Engineering details</a></nav></aside>
+<div class="reading">
+<section id="section-0">
+<h2>
      Executive summary
     </h2>
-    <p>
+<p>
      Medicare penalizes hospitals when too many patients return within 30 days of being discharged. I analyzed the government's results file for 3,055 hospitals to see what the scoring system measures and what it leaves out. More than one third of the records have no score because a hospital needs at least 25 qualifying patients before Medicare will grade it. That rule removes many small and rural hospitals from the program's view. The system also compares hospitals with one another instead of using a fixed standard, which means roughly half of graded hospitals will remain on the wrong side of the line even if care improves across the country. Finally, a hospital that performs badly for one condition is only slightly more likely to perform badly for another. That raises questions about treating six loosely related conditions as one measure of overall hospital quality. The analysis was built with SQL and Python, and the full code is published with the project.
     </p>
-   </section>
-   <section id="section-1">
-    <h2>
-     Problem being solved
-    </h2>
-    <p>
-     The project addresses the question described in the existing project summary and source artifacts below.
-    </p>
-   </section>
-   <section id="section-2">
-    <h2>
-     Project objectives
-    </h2>
-    <p>
-     Produce reviewable outputs, preserve source traceability and document the limits of the implementation.
-    </p>
-   </section>
-   <section id="section-3">
-    <h2>
+</section>
+<section id="section-3">
+<h2>
      My responsibilities and contributions
     </h2>
-    <p>
+<p>
      Independent owner-directed work: requirements, decisions, review and validation are described in the project record. AI coding assistance is disclosed where documented; repository artifacts alone do not establish unaided proficiency in every implementation language.
     </p>
-   </section>
-   <section id="section-4">
-    <h2>
-     Technologies used
-    </h2>
-    <div class="skills">
-     <a href="skills.html#sql">
-      SQL
-     </a>
-     <a href="skills.html#duckdb">
-      DuckDB
-     </a>
-     <a href="skills.html#python">
-      Python
-     </a>
-     <a href="skills.html#pandas">
-      pandas
-     </a>
-     <a href="skills.html#missing-data">
-      Missing Data
-     </a>
-     <a href="skills.html#health-policy">
-      Health Policy
-     </a>
-     <a href="skills.html#cms-hrrp">
-      CMS HRRP
-     </a>
-    </div>
-   </section>
-   <section id="section-5">
-    <h2>
-     System architecture
-    </h2>
-    <svg aria-label="Documented input → Analysis or application workflow → Reviewable output" role="img" viewbox="0 0 960 170">
-     <title>
-      Documented input → Analysis or application workflow → Reviewable output
-     </title>
-     <rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="10" y="35">
-     </rect>
-     <text fill="#141c24" font-size="15" text-anchor="middle" x="157" y="70">
-      Documented input
-     </text>
-     <text font-size="23" x="310" y="90">
-      →
-     </text>
-     <rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="330" y="35">
-     </rect>
-     <text fill="#141c24" font-size="15" text-anchor="middle" x="477" y="70">
-      Analysis or application workflow
-     </text>
-     <text font-size="23" x="630" y="90">
-      →
-     </text>
-     <rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="650" y="35">
-     </rect>
-     <text fill="#141c24" font-size="15" text-anchor="middle" x="797" y="70">
-      Reviewable output
-     </text>
-    </svg>
-   </section>
-   <section id="section-6">
-    <h2>
-     Implementation approach
-    </h2>
-    <p>
-     Medicare penalizes hospitals when too many patients return within 30 days of being discharged. I analyzed the government's results file for 3,055 hospitals to see what the scoring system measures and what it leaves out. More than one third of the records have no score because a hospital needs at least 25 qualifying patients before Medicare will grade it. That rule removes many small and rural hospitals from the program's view. The system also compares hospitals with one another instead of using a fixed standard, which means roughly half of graded hospitals will remain on the wrong side of the line even if care improves across the country. Finally, a hospital that performs badly for one condition is only slightly more likely to perform badly for another. That raises questions about treating six loosely related conditions as one measure of overall hospital quality. The analysis was built with SQL and Python, and the full code is published with the project. The linked artifacts show the implementation scope; missing details are not inferred.
-    </p>
-   </section>
-   <section id="section-7">
-    <h2>
-     Challenges and solutions
-    </h2>
-    <p>
-     The record emphasizes traceable inputs, reproducible decisions and honest separation of modeled or tested behavior from real-world outcomes. Project-specific examples remain in the full write-up or linked artifacts.
-    </p>
-   </section>
-   <section id="section-8">
-    <h2>
+</section>
+<section id="section-8">
+<h2>
      Verified testing and validation
     </h2>
-    <p>
-     Validation evidence is limited to the existing project artifacts and full write-up below. No fresh project test suite was run during this portfolio content audit.
-    </p>
-   </section>
-   <section id="section-9">
-    <h2>
-     Performance metrics and evidence limits
+<p>I analyzed 3,055 hospitals and traced how minimum sample rules affect coverage. Supporting evidence is in the detailed project record.</p>
+</section>
+<details class="appendix" id="technical"><summary>Engineering details and sources</summary>
+<section id="section-1">
+<h2>
+     Problem being solved
     </h2>
-    <p>
-     Only metrics explicitly identified in the validation section or preserved dated write-up are reported. No additional performance improvement, user adoption or business outcome is claimed.
+<p>Which hospitals disappear from public readmission scores?</p>
+</section>
+<section id="section-2">
+<h2>
+     Project objectives
+    </h2>
+<p>
+     Produce reviewable outputs, preserve source traceability and document the limits of the implementation.
     </p>
-   </section>
-   <section id="section-10">
-    <h2>
+</section>
+<section id="section-4">
+<h2>
+     Technologies used
+    </h2>
+<div class="skills">
+<a href="skills.html#sql">
+      SQL
+     </a>
+<a href="skills.html#duckdb">
+      DuckDB
+     </a>
+<a href="skills.html#python">
+      Python
+     </a>
+<a href="skills.html#pandas">
+      pandas
+     </a>
+<a href="skills.html#missing-data">
+      Missing Data
+     </a>
+<a href="skills.html#health-policy">
+      Health Policy
+     </a>
+<a href="skills.html#cms-hrrp">
+      CMS HRRP
+     </a>
+</div>
+</section>
+<section id="section-5">
+<h2>
+     System architecture
+    </h2>
+<svg aria-label="Documented input → Analysis or application workflow → Reviewable output" role="img" viewbox="0 0 960 170">
+<title>
+      Documented input → Analysis or application workflow → Reviewable output
+     </title>
+<rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="10" y="35">
+</rect>
+<text fill="#141c24" font-size="15" text-anchor="middle" x="157" y="70">
+      Documented input
+     </text>
+<text font-size="23" x="310" y="90">
+      →
+     </text>
+<rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="330" y="35">
+</rect>
+<text fill="#141c24" font-size="15" text-anchor="middle" x="477" y="70">
+      Analysis or application workflow
+     </text>
+<text font-size="23" x="630" y="90">
+      →
+     </text>
+<rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="650" y="35">
+</rect>
+<text fill="#141c24" font-size="15" text-anchor="middle" x="797" y="70">
+      Reviewable output
+     </text>
+</svg>
+</section>
+<section id="section-6">
+<h2>
+     Implementation approach
+    </h2>
+<p>
+     Medicare penalizes hospitals when too many patients return within 30 days of being discharged. I analyzed the government's results file for 3,055 hospitals to see what the scoring system measures and what it leaves out. More than one third of the records have no score because a hospital needs at least 25 qualifying patients before Medicare will grade it. That rule removes many small and rural hospitals from the program's view. The system also compares hospitals with one another instead of using a fixed standard, which means roughly half of graded hospitals will remain on the wrong side of the line even if care improves across the country. Finally, a hospital that performs badly for one condition is only slightly more likely to perform badly for another. That raises questions about treating six loosely related conditions as one measure of overall hospital quality. The analysis was built with SQL and Python, and the full code is published with the project. The linked artifacts show the implementation scope; missing details are not inferred.
+    </p>
+</section>
+<section id="section-7">
+<h2>
+     Challenges and solutions
+    </h2>
+<p>
+     The record emphasizes traceable inputs, reproducible decisions and honest separation of modeled or tested behavior from real-world outcomes. Project-specific examples remain in the full write-up or linked artifacts.
+    </p>
+</section>
+<section id="section-10">
+<h2>
      Demonstration and diagrams
     </h2>
-    <p>
+<p>
      The architecture diagram above is an explanatory schematic, not proof of a deployed system. Existing demonstrations and screenshots remain in the preserved write-up or linked public artifacts.
     </p>
-   </section>
-   <section id="section-11">
-    <h2>
+</section>
+<section id="section-11">
+<h2>
      Relevant professional skills
     </h2>
-    <p>
+<p>
      Data analytics · AI and automation
     </p>
-   </section>
-   <section id="section-12">
-    <h2>
+</section>
+<section id="section-12">
+<h2>
      Source and demonstration links
     </h2>
-    <p>
+<p>
      Private source is withheld. The sanitized summary and preserved project write-up provide the public evidence.
     </p>
-   </section>
-   <section id="section-13">
-    <h2>
+</section></details>
+<details class="appendix" id="scope"><summary>Scope, limitations and AI assistance</summary>
+<section id="section-9">
+<h2>
+     Performance metrics and evidence limits
+    </h2>
+<p>
+     Only metrics explicitly identified in the validation section or preserved dated write-up are reported. No additional performance improvement, user adoption or business outcome is claimed.
+    </p>
+</section>
+<section id="section-13">
+<h2>
      Current project status
     </h2>
-    <p>
-     See the preserved project write-up and linked source for recorded status. External deployment and current runtime behavior are not independently guaranteed by this page.
-    </p>
-   </section>
-   <section id="section-14">
-    <h2>
+<p>Published analysis.</p>
+</section>
+<section id="section-14">
+<h2>
      Proposed future development
     </h2>
-    <p>
+<p>
      Proposed next steps: keep validation evidence current, resolve the specific limitations in the project record and document user or runtime checks before claiming broader completion. These are proposed directions, not completed features.
     </p>
-   </section>
-   <section id="section-15">
-    <h2>
+</section>
+<section id="section-15">
+<h2>
      AI-assisted development disclosure
     </h2>
-    <p>
+<p>
      AI assistance is part of the documented development workflow. Requirements, review and validation work are distinguished from unaided coding proficiency. No automated test count is a substitute for independent clinical, security, hardware or real-world validation.
     </p>
-   </section>
-   <section class="preserved-writeup">
-    <h2>
-     Preserved detailed project write-up
-    </h2>
-    <a class="back" href="index.html">
-     ← Back to portfolio
-    </a>
-    <p class="label">
+</section></details>
+<section class="preserved-writeup" id="field-notes">
+
+
+<p class="label">
      Case Study - Public Health Policy Data
     </p>
-    <h2>
+<h2>
      What the Readmissions Program
      <em>
       Cannot See
      </em>
-    </h2>
-    <hr/>
-    <p class="sub">
+</h2>
+<hr/>
+<p class="sub">
      CMS Hospital Readmissions Reduction Program, FY 2026 release. 18,330 hospital-measure records across 3,055 hospitals.
     </p>
-    <h2>
+<h2>
      The dataset
     </h2>
-    <hr/>
-    <p>
+<hr/>
+<p>
      Medicare's Hospital Readmissions Reduction Program penalizes hospitals whose 30 day readmission rates exceed what CMS predicts for their patient mix. It covers six conditions and it moves real money: penalties reach up to three percent of a hospital's Medicare inpatient payments.
     </p>
-    <p>
+<p>
      CMS publishes the hospital level results. This analysis uses the FY 2026 file, covering discharges from 07/01/2021 through 06/30/2024. That is the last three year performance window before CMS shortens the period to two years.
     </p>
-    <p>
+<p>
      The obvious question, which hospitals score worst, is already answered by the file and is not worth asking. The interesting questions are about the measurement itself.
     </p>
-    <div class="kpis">
-     <div class="kpi">
-      <div class="n">
+<div class="kpis">
+<div class="kpi">
+<div class="n">
        36.1%
       </div>
-      <div class="l">
+<div class="l">
        Of records have no score
       </div>
-     </div>
-     <div class="kpi">
-      <div class="n">
+</div>
+<div class="kpi">
+<div class="n">
        21.2%
       </div>
-      <div class="l">
+<div class="l">
        Scored on all six conditions
       </div>
-     </div>
-     <div class="kpi">
-      <div class="n">
+</div>
+<div class="kpi">
+<div class="n">
        222
       </div>
-      <div class="l">
+<div class="l">
        Hospitals scored on none
       </div>
-     </div>
-     <div class="kpi">
-      <div class="n">
+</div>
+<div class="kpi">
+<div class="n">
        ~48%
       </div>
-      <div class="l">
+<div class="l">
        Above expected, by construction
       </div>
-     </div>
-    </div>
-    <h2>
+</div>
+</div>
+<h2>
      One: a third of the program is invisible
     </h2>
-    <hr/>
-    <p>
+<hr/>
+<p>
      A hospital needs at least 25 eligible discharges in a condition before CMS will score it. Below that, the measure is suppressed. That rule is defensible, since a rate computed on eight patients is noise. But the scale of what it removes is not obvious until you count it.
     </p>
-    <p>
-     <strong>
+<p>
+<strong>
       6,610 of 18,330 hospital-measure records, 36.1 percent, carry no excess readmission ratio at all.
      </strong>
-    </p>
-    <figure>
-     <svg aria-label="Share of records suppressed by condition" role="img" viewbox="0 0 780 250" xmlns="http://www.w3.org/2000/svg">
-      <rect fill="#c8401e" height="24" opacity="0.45" width="68.8" x="150" y="20">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="end" x="142" y="37">
+</p>
+<figure>
+<svg aria-label="Share of records suppressed by condition" role="img" viewbox="0 0 780 250" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#c8401e" height="24" opacity="0.45" width="68.8" x="150" y="20">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="end" x="142" y="37">
        Pneumonia
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="11" x="223.8" y="37">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="11" x="223.8" y="37">
        11.1% (340 of 3,055)
       </text>
-      <rect fill="#c8401e" height="24" opacity="0.54" width="88.0" x="150" y="58">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="end" x="142" y="75">
+<rect fill="#c8401e" height="24" opacity="0.54" width="88.0" x="150" y="58">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="end" x="142" y="75">
        Heart failure
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="11" x="243.0" y="75">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="11" x="243.0" y="75">
        14.2% (434 of 3,055)
       </text>
-      <rect fill="#c8401e" height="24" opacity="0.63" width="148.8" x="150" y="96">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="end" x="142" y="113">
+<rect fill="#c8401e" height="24" opacity="0.63" width="148.8" x="150" y="96">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="end" x="142" y="113">
        COPD
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="11" x="303.8" y="113">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="11" x="303.8" y="113">
        24.0% (732 of 3,055)
       </text>
-      <rect fill="#c8401e" height="24" opacity="0.72" width="267.8" x="150" y="134">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="end" x="142" y="151">
+<rect fill="#c8401e" height="24" opacity="0.72" width="267.8" x="150" y="134">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="end" x="142" y="151">
        Heart attack
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="11" x="422.8" y="151">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="11" x="422.8" y="151">
        43.2% (1,319 of 3,055)
       </text>
-      <rect fill="#c8401e" height="24" opacity="0.81" width="326.1" x="150" y="172">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="end" x="142" y="189">
+<rect fill="#c8401e" height="24" opacity="0.81" width="326.1" x="150" y="172">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="end" x="142" y="189">
        Hip &amp; knee
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="11" x="481.1" y="189">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="11" x="481.1" y="189">
        52.6% (1,608 of 3,055)
       </text>
-      <rect fill="#c8401e" height="24" opacity="0.90" width="442.1" x="150" y="210">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="end" x="142" y="227">
+<rect fill="#c8401e" height="24" opacity="0.90" width="442.1" x="150" y="210">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="end" x="142" y="227">
        Bypass surgery
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="11" x="597.1" y="227">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="11" x="597.1" y="227">
        71.3% (2,177 of 3,055)
       </text>
-     </svg>
-     <figcaption>
+</svg>
+<figcaption>
       Share of hospital-measure records with no published ratio, by condition. Bypass surgery is suppressed for nearly three quarters of hospitals.
      </figcaption>
-    </figure>
-    <table>
-     <thead>
-      <tr>
-       <th>
+</figure>
+<table>
+<thead>
+<tr>
+<th>
         Condition
        </th>
-       <th>
+<th>
         Records
        </th>
-       <th>
+<th>
         Scored
        </th>
-       <th>
+<th>
         Suppressed
        </th>
-       <th>
+<th>
         Suppressed
        </th>
-      </tr>
-     </thead>
-     <tbody>
-      <tr>
-       <td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
         Pneumonia
        </td>
-       <td>
+<td>
         3,055
        </td>
-       <td>
+<td>
         2,715
        </td>
-       <td>
+<td>
         340
        </td>
-       <td>
+<td>
         11.1%
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         Heart failure
        </td>
-       <td>
+<td>
         3,055
        </td>
-       <td>
+<td>
         2,621
        </td>
-       <td>
+<td>
         434
        </td>
-       <td>
+<td>
         14.2%
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         COPD
        </td>
-       <td>
+<td>
         3,055
        </td>
-       <td>
+<td>
         2,323
        </td>
-       <td>
+<td>
         732
        </td>
-       <td>
+<td>
         24.0%
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         Heart attack
        </td>
-       <td>
+<td>
         3,055
        </td>
-       <td>
+<td>
         1,736
        </td>
-       <td>
+<td>
         1,319
        </td>
-       <td>
+<td>
         43.2%
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         Hip &amp; knee
        </td>
-       <td>
+<td>
         3,055
        </td>
-       <td>
+<td>
         1,447
        </td>
-       <td>
+<td>
         1,608
        </td>
-       <td>
+<td>
         52.6%
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         Bypass surgery
        </td>
-       <td>
+<td>
         3,055
        </td>
-       <td>
+<td>
         878
        </td>
-       <td>
+<td>
         2,177
        </td>
-       <td>
+<td>
         71.3%
        </td>
-      </tr>
-     </tbody>
-    </table>
-    <p>
+</tr>
+</tbody>
+</table>
+<p>
      Pneumonia and heart failure are common enough that most hospitals clear the threshold. Bypass surgery is not: only 21.2 percent of hospitals are scored on all six conditions, and
      <strong>
       222 hospitals, 7.3 percent of the file, receive no score on any condition at all.
      </strong>
-    </p>
-    <table>
-     <thead>
-      <tr>
-       <th>
+</p>
+<table>
+<thead>
+<tr>
+<th>
         Conditions scored
        </th>
-       <th>
+<th>
         Hospitals
        </th>
-       <th>
+<th>
         Share
        </th>
-      </tr>
-     </thead>
-     <tbody>
-      <tr>
-       <td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
         0
        </td>
-       <td>
+<td>
         222
        </td>
-       <td>
+<td>
         7.3%
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         1
        </td>
-       <td>
+<td>
         202
        </td>
-       <td>
+<td>
         6.6%
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         2
        </td>
-       <td>
+<td>
         239
        </td>
-       <td>
+<td>
         7.8%
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         3
        </td>
-       <td>
+<td>
         484
        </td>
-       <td>
+<td>
         15.8%
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         4
        </td>
-       <td>
+<td>
         599
        </td>
-       <td>
+<td>
         19.6%
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         5
        </td>
-       <td>
+<td>
         662
        </td>
-       <td>
+<td>
         21.7%
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         6
        </td>
-       <td>
+<td>
         647
        </td>
-       <td>
+<td>
         21.2%
        </td>
-      </tr>
-     </tbody>
-    </table>
-    <h2>
+</tr>
+</tbody>
+</table>
+<h2>
      Two: the blindness is systematic
     </h2>
-    <hr/>
-    <p>
+<hr/>
+<p>
      Missing data matters differently depending on whether it is random. Here it is not. Group hospitals by total reported discharges and the pattern is monotone.
     </p>
-    <figure>
-     <svg aria-label="Average conditions scored by hospital volume" role="img" viewbox="0 0 780 270" xmlns="http://www.w3.org/2000/svg">
-      <line stroke="#d8d3cb" x1="100" x2="740" y1="220" y2="220">
-      </line>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="end" x="92" y="224">
+<figure>
+<svg aria-label="Average conditions scored by hospital volume" role="img" viewbox="0 0 780 270" xmlns="http://www.w3.org/2000/svg">
+<line stroke="#d8d3cb" x1="100" x2="740" y1="220" y2="220">
+</line>
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="end" x="92" y="224">
        0
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="end" x="92" y="130">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="end" x="92" y="130">
        3
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="end" x="92" y="43">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="end" x="92" y="43">
        6
       </text>
-      <line stroke="#eee7dd" x1="100" x2="740" y1="130" y2="130">
-      </line>
-      <line stroke="#eee7dd" x1="100" x2="740" y1="40" y2="40">
-      </line>
-      <rect fill="#1a3a5c" height="75" opacity="0.85" width="90" x="120" y="145">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="12" text-anchor="middle" x="165" y="139">
+<line stroke="#eee7dd" x1="100" x2="740" y1="130" y2="130">
+</line>
+<line stroke="#eee7dd" x1="100" x2="740" y1="40" y2="40">
+</line>
+<rect fill="#1a3a5c" height="75" opacity="0.85" width="90" x="120" y="145">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="12" text-anchor="middle" x="165" y="139">
        2.51
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="middle" x="165" y="240">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="middle" x="165" y="240">
        under 200
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="9" text-anchor="middle" x="165" y="254">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="9" text-anchor="middle" x="165" y="254">
        n=444
       </text>
-      <rect fill="#1a3a5c" height="115" opacity="0.85" width="90" x="270" y="105">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="12" text-anchor="middle" x="315" y="99">
+<rect fill="#1a3a5c" height="115" opacity="0.85" width="90" x="270" y="105">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="12" text-anchor="middle" x="315" y="99">
        3.83
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="middle" x="315" y="240">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="middle" x="315" y="240">
        200 to 499
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="9" text-anchor="middle" x="315" y="254">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="9" text-anchor="middle" x="315" y="254">
        n=636
       </text>
-      <rect fill="#1a3a5c" height="146" opacity="0.85" width="90" x="420" y="74">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="12" text-anchor="middle" x="465" y="68">
+<rect fill="#1a3a5c" height="146" opacity="0.85" width="90" x="420" y="74">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="12" text-anchor="middle" x="465" y="68">
        4.86
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="middle" x="465" y="240">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="middle" x="465" y="240">
        500 to 1499
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="9" text-anchor="middle" x="465" y="254">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="9" text-anchor="middle" x="465" y="254">
        n=1,014
       </text>
-      <rect fill="#1a3a5c" height="171" opacity="0.85" width="90" x="570" y="49">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="12" text-anchor="middle" x="615" y="43">
+<rect fill="#1a3a5c" height="171" opacity="0.85" width="90" x="570" y="49">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="12" text-anchor="middle" x="615" y="43">
        5.7
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="middle" x="615" y="240">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="middle" x="615" y="240">
        1500 and up
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="9" text-anchor="middle" x="615" y="254">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="9" text-anchor="middle" x="615" y="254">
        n=475
       </text>
-     </svg>
-     <figcaption>
+</svg>
+<figcaption>
       Average number of the six conditions a hospital is scored on, by total reported discharges. Computed only over hospitals with at least one reported discharge count, which means the very smallest hospitals are underrepresented even here.
      </figcaption>
-    </figure>
-    <p>
+</figure>
+<p>
      The smallest hospitals are scored on 2.51 of six conditions on average. The largest are scored on 5.70. A program built to improve care quality has, by the mechanics of its own minimum, close to no visibility into small and rural hospitals.
     </p>
-    <h2>
+<h2>
      Three: roughly half must lose, and that is arithmetic
     </h2>
-    <hr/>
-    <p>
+<hr/>
+<p>
      The excess readmission ratio is predicted performance divided by expected performance, where expected comes from a model fitted across hospitals. It is relative. Its center is 1.0 by construction.
     </p>
-    <figure>
-     <svg aria-label="Distribution of heart failure excess readmission ratios" role="img" viewbox="0 0 780 260" xmlns="http://www.w3.org/2000/svg">
-      <line stroke="#d8d3cb" x1="70" x2="730" y1="220" y2="220">
-      </line>
-      <rect fill="#1a3a5c" height="0.4" opacity="0.8" width="25.2" x="70.0" y="219.6">
-      </rect>
-      <rect fill="#1a3a5c" height="0.4" opacity="0.8" width="25.2" x="96.7" y="219.6">
-      </rect>
-      <rect fill="#1a3a5c" height="1.1" opacity="0.8" width="25.2" x="123.3" y="218.9">
-      </rect>
-      <rect fill="#1a3a5c" height="1.1" opacity="0.8" width="25.2" x="150.0" y="218.9">
-      </rect>
-      <rect fill="#1a3a5c" height="6.2" opacity="0.8" width="25.2" x="176.7" y="213.8">
-      </rect>
-      <rect fill="#1a3a5c" height="17.2" opacity="0.8" width="25.2" x="203.3" y="202.8">
-      </rect>
-      <rect fill="#1a3a5c" height="31.0" opacity="0.8" width="25.2" x="230.0" y="189.0">
-      </rect>
-      <rect fill="#1a3a5c" height="50.8" opacity="0.8" width="25.2" x="256.7" y="169.2">
-      </rect>
-      <rect fill="#1a3a5c" height="109.9" opacity="0.8" width="25.2" x="283.3" y="110.1">
-      </rect>
-      <rect fill="#1a3a5c" height="154.4" opacity="0.8" width="25.2" x="310.0" y="65.6">
-      </rect>
-      <rect fill="#1a3a5c" height="180.0" opacity="0.8" width="25.2" x="336.7" y="40.0">
-      </rect>
-      <rect fill="#c8401e" height="146.0" opacity="0.8" width="25.2" x="363.3" y="74.0">
-      </rect>
-      <rect fill="#c8401e" height="105.5" opacity="0.8" width="25.2" x="390.0" y="114.5">
-      </rect>
-      <rect fill="#c8401e" height="70.8" opacity="0.8" width="25.2" x="416.7" y="149.2">
-      </rect>
-      <rect fill="#c8401e" height="48.9" opacity="0.8" width="25.2" x="443.3" y="171.1">
-      </rect>
-      <rect fill="#c8401e" height="16.8" opacity="0.8" width="25.2" x="470.0" y="203.2">
-      </rect>
-      <rect fill="#c8401e" height="8.4" opacity="0.8" width="25.2" x="496.7" y="211.6">
-      </rect>
-      <rect fill="#c8401e" height="2.9" opacity="0.8" width="25.2" x="523.3" y="217.1">
-      </rect>
-      <rect fill="#c8401e" height="2.2" opacity="0.8" width="25.2" x="550.0" y="217.8">
-      </rect>
-      <rect fill="#c8401e" height="2.2" opacity="0.8" width="25.2" x="576.7" y="217.8">
-      </rect>
-      <rect fill="#c8401e" height="0.4" opacity="0.8" width="25.2" x="603.3" y="219.6">
-      </rect>
-      <rect fill="#c8401e" height="0.0" opacity="0.8" width="25.2" x="630.0" y="220.0">
-      </rect>
-      <rect fill="#c8401e" height="0.0" opacity="0.8" width="25.2" x="656.7" y="220.0">
-      </rect>
-      <rect fill="#c8401e" height="0.4" opacity="0.8" width="25.2" x="683.3" y="219.6">
-      </rect>
-      <line stroke="#0f0f0f" stroke-dasharray="4 3" stroke-width="1.5" x1="353.6" x2="353.6" y1="20" y2="220">
-      </line>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" x="359.6" y="32">
+<figure>
+<svg aria-label="Distribution of heart failure excess readmission ratios" role="img" viewbox="0 0 780 260" xmlns="http://www.w3.org/2000/svg">
+<line stroke="#d8d3cb" x1="70" x2="730" y1="220" y2="220">
+</line>
+<rect fill="#1a3a5c" height="0.4" opacity="0.8" width="25.2" x="70.0" y="219.6">
+</rect>
+<rect fill="#1a3a5c" height="0.4" opacity="0.8" width="25.2" x="96.7" y="219.6">
+</rect>
+<rect fill="#1a3a5c" height="1.1" opacity="0.8" width="25.2" x="123.3" y="218.9">
+</rect>
+<rect fill="#1a3a5c" height="1.1" opacity="0.8" width="25.2" x="150.0" y="218.9">
+</rect>
+<rect fill="#1a3a5c" height="6.2" opacity="0.8" width="25.2" x="176.7" y="213.8">
+</rect>
+<rect fill="#1a3a5c" height="17.2" opacity="0.8" width="25.2" x="203.3" y="202.8">
+</rect>
+<rect fill="#1a3a5c" height="31.0" opacity="0.8" width="25.2" x="230.0" y="189.0">
+</rect>
+<rect fill="#1a3a5c" height="50.8" opacity="0.8" width="25.2" x="256.7" y="169.2">
+</rect>
+<rect fill="#1a3a5c" height="109.9" opacity="0.8" width="25.2" x="283.3" y="110.1">
+</rect>
+<rect fill="#1a3a5c" height="154.4" opacity="0.8" width="25.2" x="310.0" y="65.6">
+</rect>
+<rect fill="#1a3a5c" height="180.0" opacity="0.8" width="25.2" x="336.7" y="40.0">
+</rect>
+<rect fill="#c8401e" height="146.0" opacity="0.8" width="25.2" x="363.3" y="74.0">
+</rect>
+<rect fill="#c8401e" height="105.5" opacity="0.8" width="25.2" x="390.0" y="114.5">
+</rect>
+<rect fill="#c8401e" height="70.8" opacity="0.8" width="25.2" x="416.7" y="149.2">
+</rect>
+<rect fill="#c8401e" height="48.9" opacity="0.8" width="25.2" x="443.3" y="171.1">
+</rect>
+<rect fill="#c8401e" height="16.8" opacity="0.8" width="25.2" x="470.0" y="203.2">
+</rect>
+<rect fill="#c8401e" height="8.4" opacity="0.8" width="25.2" x="496.7" y="211.6">
+</rect>
+<rect fill="#c8401e" height="2.9" opacity="0.8" width="25.2" x="523.3" y="217.1">
+</rect>
+<rect fill="#c8401e" height="2.2" opacity="0.8" width="25.2" x="550.0" y="217.8">
+</rect>
+<rect fill="#c8401e" height="2.2" opacity="0.8" width="25.2" x="576.7" y="217.8">
+</rect>
+<rect fill="#c8401e" height="0.4" opacity="0.8" width="25.2" x="603.3" y="219.6">
+</rect>
+<rect fill="#c8401e" height="0.0" opacity="0.8" width="25.2" x="630.0" y="220.0">
+</rect>
+<rect fill="#c8401e" height="0.0" opacity="0.8" width="25.2" x="656.7" y="220.0">
+</rect>
+<rect fill="#c8401e" height="0.4" opacity="0.8" width="25.2" x="683.3" y="219.6">
+</rect>
+<line stroke="#0f0f0f" stroke-dasharray="4 3" stroke-width="1.5" x1="353.6" x2="353.6" y1="20" y2="220">
+</line>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" x="359.6" y="32">
        1.0 = as expected
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="middle" x="70.0" y="240">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="middle" x="70.0" y="240">
        0.71
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="middle" x="353.6" y="240">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="middle" x="353.6" y="240">
        1.00
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="middle" x="710.0" y="240">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="middle" x="710.0" y="240">
        1.36
       </text>
-     </svg>
-     <figcaption>
+</svg>
+<figcaption>
       Distribution of the heart failure excess readmission ratio across all scored hospitals. Blue is at or below expected, red is above. The distribution is centered on 1.0 because the measure is defined relative to other hospitals.
      </figcaption>
-    </figure>
-    <table>
-     <thead>
-      <tr>
-       <th>
+</figure>
+<table>
+<thead>
+<tr>
+<th>
         Condition
        </th>
-       <th>
+<th>
         Scored
        </th>
-       <th>
+<th>
         Mean
        </th>
-       <th>
+<th>
         SD
        </th>
-       <th>
+<th>
         Min
        </th>
-       <th>
+<th>
         Max
        </th>
-       <th>
+<th>
         Above 1.0
        </th>
-      </tr>
-     </thead>
-     <tbody>
-      <tr>
-       <td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
         Heart attack
        </td>
-       <td>
+<td>
         1,736
        </td>
-       <td>
+<td>
         1.0018
        </td>
-       <td>
+<td>
         0.0668
        </td>
-       <td>
+<td>
         0.6839
        </td>
-       <td>
+<td>
         1.2639
        </td>
-       <td>
+<td>
         49.7%
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         Bypass surgery
        </td>
-       <td>
+<td>
         878
        </td>
-       <td>
+<td>
         1.0018
        </td>
-       <td>
+<td>
         0.0966
        </td>
-       <td>
+<td>
         0.7434
        </td>
-       <td>
+<td>
         1.4237
        </td>
-       <td>
+<td>
         49.9%
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         COPD
        </td>
-       <td>
+<td>
         2,323
        </td>
-       <td>
+<td>
         1.0011
        </td>
-       <td>
+<td>
         0.046
        </td>
-       <td>
+<td>
         0.8681
        </td>
-       <td>
+<td>
         1.2545
        </td>
-       <td>
+<td>
         47.2%
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         Heart failure
        </td>
-       <td>
+<td>
         2,621
        </td>
-       <td>
+<td>
         1.0014
        </td>
-       <td>
+<td>
         0.065
        </td>
-       <td>
+<td>
         0.7137
        </td>
-       <td>
+<td>
         1.3606
        </td>
-       <td>
+<td>
         48.9%
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         Hip &amp; knee
        </td>
-       <td>
+<td>
         1,447
        </td>
-       <td>
+<td>
         1.004
        </td>
-       <td>
+<td>
         0.1557
        </td>
-       <td>
+<td>
         0.4698
        </td>
-       <td>
+<td>
         1.6297
        </td>
-       <td>
+<td>
         47.9%
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         Pneumonia
        </td>
-       <td>
+<td>
         2,715
        </td>
-       <td>
+<td>
         1.0015
        </td>
-       <td>
+<td>
         0.0663
        </td>
-       <td>
+<td>
         0.7967
        </td>
-       <td>
+<td>
         1.4255
        </td>
-       <td>
+<td>
         46.8%
        </td>
-      </tr>
-     </tbody>
-    </table>
-    <p>
+</tr>
+</tbody>
+</table>
+<p>
      Every one of the six conditions puts between 46.8 and 49.9 percent of scored hospitals above 1.0.
      <strong>
       That is not a finding about hospital quality. It is a property of the definition.
      </strong>
      If every hospital in the country cut readmissions by a third tomorrow, roughly half would still sit above expected, and the penalty pool would not empty.
     </p>
-    <p>
+<p>
      Worth being careful here: this is a criticism of what the ratio can express, not a claim that the program fails. A relative measure is a reasonable way to allocate a fixed penalty pool. But it cannot answer "did readmissions improve nationally," and it is regularly read as though it can.
     </p>
-    <h2>
+<h2>
      Four: the six conditions are not one signal
     </h2>
-    <hr/>
-    <p>
+<hr/>
+<p>
      The program treats a hospital's performance as a single thing to be penalized. If that were right, a hospital good at heart failure should be good at pneumonia. Among the 647 hospitals scored on all six conditions, it mostly is not.
     </p>
-    <figure>
-     <svg aria-label="Correlation between conditions within hospitals" role="img" viewbox="0 0 780 270" xmlns="http://www.w3.org/2000/svg">
-      <rect fill="#e8e2d8" height="32" width="84" x="170" y="40">
-      </rect>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="212" y="61">
+<figure>
+<svg aria-label="Correlation between conditions within hospitals" role="img" viewbox="0 0 780 270" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#e8e2d8" height="32" width="84" x="170" y="40">
+</rect>
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="212" y="61">
        1.00
       </text>
-      <rect fill="rgba(26,58,92,0.61)" height="32" width="84" x="258" y="40">
-      </rect>
-      <text fill="#ffffff" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="300" y="61">
+<rect fill="rgba(26,58,92,0.61)" height="32" width="84" x="258" y="40">
+</rect>
+<text fill="#ffffff" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="300" y="61">
        0.32
       </text>
-      <rect fill="rgba(26,58,92,0.46)" height="32" width="84" x="346" y="40">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="388" y="61">
+<rect fill="rgba(26,58,92,0.46)" height="32" width="84" x="346" y="40">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="388" y="61">
        0.23
       </text>
-      <rect fill="rgba(26,58,92,0.65)" height="32" width="84" x="434" y="40">
-      </rect>
-      <text fill="#ffffff" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="476" y="61">
+<rect fill="rgba(26,58,92,0.65)" height="32" width="84" x="434" y="40">
+</rect>
+<text fill="#ffffff" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="476" y="61">
        0.34
       </text>
-      <rect fill="rgba(26,58,92,0.32)" height="32" width="84" x="522" y="40">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="564" y="61">
+<rect fill="rgba(26,58,92,0.32)" height="32" width="84" x="522" y="40">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="564" y="61">
        0.14
       </text>
-      <rect fill="rgba(26,58,92,0.59)" height="32" width="84" x="610" y="40">
-      </rect>
-      <text fill="#ffffff" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="652" y="61">
+<rect fill="rgba(26,58,92,0.59)" height="32" width="84" x="610" y="40">
+</rect>
+<text fill="#ffffff" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="652" y="61">
        0.31
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="end" x="162" y="61">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="end" x="162" y="61">
        Heart attack
       </text>
-      <rect fill="rgba(26,58,92,0.61)" height="32" width="84" x="170" y="76">
-      </rect>
-      <text fill="#ffffff" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="212" y="97">
+<rect fill="rgba(26,58,92,0.61)" height="32" width="84" x="170" y="76">
+</rect>
+<text fill="#ffffff" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="212" y="97">
        0.32
       </text>
-      <rect fill="#e8e2d8" height="32" width="84" x="258" y="76">
-      </rect>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="300" y="97">
+<rect fill="#e8e2d8" height="32" width="84" x="258" y="76">
+</rect>
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="300" y="97">
        1.00
       </text>
-      <rect fill="rgba(26,58,92,0.24)" height="32" width="84" x="346" y="76">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="388" y="97">
+<rect fill="rgba(26,58,92,0.24)" height="32" width="84" x="346" y="76">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="388" y="97">
        0.09
       </text>
-      <rect fill="rgba(26,58,92,0.40)" height="32" width="84" x="434" y="76">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="476" y="97">
+<rect fill="rgba(26,58,92,0.40)" height="32" width="84" x="434" y="76">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="476" y="97">
        0.19
       </text>
-      <rect fill="rgba(26,58,92,0.37)" height="32" width="84" x="522" y="76">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="564" y="97">
+<rect fill="rgba(26,58,92,0.37)" height="32" width="84" x="522" y="76">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="564" y="97">
        0.17
       </text>
-      <rect fill="rgba(26,58,92,0.37)" height="32" width="84" x="610" y="76">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="652" y="97">
+<rect fill="rgba(26,58,92,0.37)" height="32" width="84" x="610" y="76">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="652" y="97">
        0.17
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="end" x="162" y="97">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="end" x="162" y="97">
        Bypass surgery
       </text>
-      <rect fill="rgba(26,58,92,0.46)" height="32" width="84" x="170" y="112">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="212" y="133">
+<rect fill="rgba(26,58,92,0.46)" height="32" width="84" x="170" y="112">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="212" y="133">
        0.23
       </text>
-      <rect fill="rgba(26,58,92,0.24)" height="32" width="84" x="258" y="112">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="300" y="133">
+<rect fill="rgba(26,58,92,0.24)" height="32" width="84" x="258" y="112">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="300" y="133">
        0.09
       </text>
-      <rect fill="#e8e2d8" height="32" width="84" x="346" y="112">
-      </rect>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="388" y="133">
+<rect fill="#e8e2d8" height="32" width="84" x="346" y="112">
+</rect>
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="388" y="133">
        1.00
       </text>
-      <rect fill="rgba(26,58,92,0.59)" height="32" width="84" x="434" y="112">
-      </rect>
-      <text fill="#ffffff" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="476" y="133">
+<rect fill="rgba(26,58,92,0.59)" height="32" width="84" x="434" y="112">
+</rect>
+<text fill="#ffffff" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="476" y="133">
        0.30
       </text>
-      <rect fill="rgba(26,58,92,0.32)" height="32" width="84" x="522" y="112">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="564" y="133">
+<rect fill="rgba(26,58,92,0.32)" height="32" width="84" x="522" y="112">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="564" y="133">
        0.14
       </text>
-      <rect fill="rgba(26,58,92,0.49)" height="32" width="84" x="610" y="112">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="652" y="133">
+<rect fill="rgba(26,58,92,0.49)" height="32" width="84" x="610" y="112">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="652" y="133">
        0.25
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="end" x="162" y="133">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="end" x="162" y="133">
        COPD
       </text>
-      <rect fill="rgba(26,58,92,0.65)" height="32" width="84" x="170" y="148">
-      </rect>
-      <text fill="#ffffff" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="212" y="169">
+<rect fill="rgba(26,58,92,0.65)" height="32" width="84" x="170" y="148">
+</rect>
+<text fill="#ffffff" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="212" y="169">
        0.34
       </text>
-      <rect fill="rgba(26,58,92,0.40)" height="32" width="84" x="258" y="148">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="300" y="169">
+<rect fill="rgba(26,58,92,0.40)" height="32" width="84" x="258" y="148">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="300" y="169">
        0.19
       </text>
-      <rect fill="rgba(26,58,92,0.59)" height="32" width="84" x="346" y="148">
-      </rect>
-      <text fill="#ffffff" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="388" y="169">
+<rect fill="rgba(26,58,92,0.59)" height="32" width="84" x="346" y="148">
+</rect>
+<text fill="#ffffff" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="388" y="169">
        0.30
       </text>
-      <rect fill="#e8e2d8" height="32" width="84" x="434" y="148">
-      </rect>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="476" y="169">
+<rect fill="#e8e2d8" height="32" width="84" x="434" y="148">
+</rect>
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="476" y="169">
        1.00
       </text>
-      <rect fill="rgba(26,58,92,0.33)" height="32" width="84" x="522" y="148">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="564" y="169">
+<rect fill="rgba(26,58,92,0.33)" height="32" width="84" x="522" y="148">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="564" y="169">
        0.14
       </text>
-      <rect fill="rgba(26,58,92,0.75)" height="32" width="84" x="610" y="148">
-      </rect>
-      <text fill="#ffffff" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="652" y="169">
+<rect fill="rgba(26,58,92,0.75)" height="32" width="84" x="610" y="148">
+</rect>
+<text fill="#ffffff" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="652" y="169">
        0.41
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="end" x="162" y="169">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="end" x="162" y="169">
        Heart failure
       </text>
-      <rect fill="rgba(26,58,92,0.32)" height="32" width="84" x="170" y="184">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="212" y="205">
+<rect fill="rgba(26,58,92,0.32)" height="32" width="84" x="170" y="184">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="212" y="205">
        0.14
       </text>
-      <rect fill="rgba(26,58,92,0.37)" height="32" width="84" x="258" y="184">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="300" y="205">
+<rect fill="rgba(26,58,92,0.37)" height="32" width="84" x="258" y="184">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="300" y="205">
        0.17
       </text>
-      <rect fill="rgba(26,58,92,0.32)" height="32" width="84" x="346" y="184">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="388" y="205">
+<rect fill="rgba(26,58,92,0.32)" height="32" width="84" x="346" y="184">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="388" y="205">
        0.14
       </text>
-      <rect fill="rgba(26,58,92,0.33)" height="32" width="84" x="434" y="184">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="476" y="205">
+<rect fill="rgba(26,58,92,0.33)" height="32" width="84" x="434" y="184">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="476" y="205">
        0.14
       </text>
-      <rect fill="#e8e2d8" height="32" width="84" x="522" y="184">
-      </rect>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="564" y="205">
+<rect fill="#e8e2d8" height="32" width="84" x="522" y="184">
+</rect>
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="564" y="205">
        1.00
       </text>
-      <rect fill="rgba(26,58,92,0.21)" height="32" width="84" x="610" y="184">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="652" y="205">
+<rect fill="rgba(26,58,92,0.21)" height="32" width="84" x="610" y="184">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="652" y="205">
        0.07
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="end" x="162" y="205">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="end" x="162" y="205">
        Hip and knee
       </text>
-      <rect fill="rgba(26,58,92,0.59)" height="32" width="84" x="170" y="220">
-      </rect>
-      <text fill="#ffffff" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="212" y="241">
+<rect fill="rgba(26,58,92,0.59)" height="32" width="84" x="170" y="220">
+</rect>
+<text fill="#ffffff" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="212" y="241">
        0.31
       </text>
-      <rect fill="rgba(26,58,92,0.37)" height="32" width="84" x="258" y="220">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="300" y="241">
+<rect fill="rgba(26,58,92,0.37)" height="32" width="84" x="258" y="220">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="300" y="241">
        0.17
       </text>
-      <rect fill="rgba(26,58,92,0.49)" height="32" width="84" x="346" y="220">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="388" y="241">
+<rect fill="rgba(26,58,92,0.49)" height="32" width="84" x="346" y="220">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="388" y="241">
        0.25
       </text>
-      <rect fill="rgba(26,58,92,0.75)" height="32" width="84" x="434" y="220">
-      </rect>
-      <text fill="#ffffff" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="476" y="241">
+<rect fill="rgba(26,58,92,0.75)" height="32" width="84" x="434" y="220">
+</rect>
+<text fill="#ffffff" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="476" y="241">
        0.41
       </text>
-      <rect fill="rgba(26,58,92,0.21)" height="32" width="84" x="522" y="220">
-      </rect>
-      <text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="564" y="241">
+<rect fill="rgba(26,58,92,0.21)" height="32" width="84" x="522" y="220">
+</rect>
+<text fill="#0f0f0f" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="564" y="241">
        0.07
       </text>
-      <rect fill="#e8e2d8" height="32" width="84" x="610" y="220">
-      </rect>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="652" y="241">
+<rect fill="#e8e2d8" height="32" width="84" x="610" y="220">
+</rect>
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="11" text-anchor="middle" x="652" y="241">
        1.00
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="end" x="162" y="241">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="end" x="162" y="241">
        Pneumonia
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="middle" x="212" y="32">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="middle" x="212" y="32">
        Heart
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="middle" x="300" y="32">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="middle" x="300" y="32">
        Bypass
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="middle" x="388" y="32">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="middle" x="388" y="32">
        COPD
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="middle" x="476" y="32">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="middle" x="476" y="32">
        Heart
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="middle" x="564" y="32">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="middle" x="564" y="32">
        Hip
       </text>
-      <text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="middle" x="652" y="32">
+<text fill="#6b6560" font-family="DM Mono, monospace" font-size="10" text-anchor="middle" x="652" y="32">
        Pneumonia
       </text>
-     </svg>
-     <figcaption>
+</svg>
+<figcaption>
       Pearson correlation between excess readmission ratios across conditions, computed only over the 647 hospitals scored on all six, so every cell is measured on the same population.
      </figcaption>
-    </figure>
-    <p>
+</figure>
+<p>
      Heart failure and pneumonia track each other at 0.41, the strongest pair in the matrix, and that is still weak. Hip and knee replacement against pneumonia is 0.07, effectively nothing. The average hospital's spread across its own six conditions is
      <strong>
       0.2138
      </strong>
      , roughly three times the standard deviation of most individual measures.
     </p>
-    <p>
+<p>
      A hospital penalized on one condition is only slightly more likely to be penalized on another. Whatever the ratio captures, it is closer to condition-specific performance than to an institution-wide property.
     </p>
-    <h2>
+<h2>
      Five: state variation, with a caveat
     </h2>
-    <hr/>
-    <p>
+<hr/>
+<p>
      Averaging across scored measures, states separate by about eight points between the extremes. States with fewer than 60 scored records are excluded, because ranking a state on a handful of hospitals is exactly the error this analysis is about.
     </p>
-    <table>
-     <thead>
-      <tr>
-       <th>
+<table>
+<thead>
+<tr>
+<th>
         Best
        </th>
-       <th>
+<th>
         Mean ratio
        </th>
-       <th>
+<th>
         Records
        </th>
-       <th>
+<th>
         Worst
        </th>
-       <th>
+<th>
         Mean ratio
        </th>
-       <th>
+<th>
         Records
        </th>
-      </tr>
-     </thead>
-     <tbody>
-      <tr>
-       <td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
         UT
        </td>
-       <td>
+<td>
         0.9559
        </td>
-       <td>
+<td>
         99
        </td>
-       <td>
+<td>
         MA
        </td>
-       <td>
+<td>
         1.0344
        </td>
-       <td>
+<td>
         240
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         OR
        </td>
-       <td>
+<td>
         0.9599
        </td>
-       <td>
+<td>
         131
        </td>
-       <td>
+<td>
         NJ
        </td>
-       <td>
+<td>
         1.0277
        </td>
-       <td>
+<td>
         272
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         WA
        </td>
-       <td>
+<td>
         0.9636
        </td>
-       <td>
+<td>
         207
        </td>
-       <td>
+<td>
         FL
        </td>
-       <td>
+<td>
         1.0229
        </td>
-       <td>
+<td>
         771
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         KS
        </td>
-       <td>
+<td>
         0.9662
        </td>
-       <td>
+<td>
         157
        </td>
-       <td>
+<td>
         IL
        </td>
-       <td>
+<td>
         1.0194
        </td>
-       <td>
+<td>
         491
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         CO
        </td>
-       <td>
+<td>
         0.9674
        </td>
-       <td>
+<td>
         183
        </td>
-       <td>
+<td>
         MS
        </td>
-       <td>
+<td>
         1.0141
        </td>
-       <td>
+<td>
         185
        </td>
-      </tr>
-     </tbody>
-    </table>
-    <p>
+</tr>
+</tbody>
+</table>
+<p>
      This is the weakest finding here and it should be treated that way. State means are unweighted across hospitals of very different size, and the coverage bias above means small-hospital states are represented by their larger hospitals. It is a place to start looking, not a conclusion.
     </p>
-    <div class="note">
-     <div class="h">
+<div class="note">
+<div class="h">
       What this analysis does not establish
      </div>
-     <p style="margin-top:0">
+<p style="margin-top:0">
       Nothing here is causal. This is a cross-sectional file covering one performance window, so it can describe how the measurement behaves and cannot say what drives a hospital's readmissions.
      </p>
-     <p>
+<p>
       The suppression rule also cuts both ways in the analysis itself. Discharge counts are suppressed for the same low-volume records, so the volume analysis is computed on hospitals that reported at least one count. The hospitals most affected by the coverage gap are partly missing from the evidence for the coverage gap.
      </p>
-     <p>
+<p>
       CMS also suppressed the pneumonia measure for FY 2023 and excluded discharges from December 2019 through June 2020 from several performance periods because of COVID. This file is not affected, since its window starts in July 2021, but any comparison across program years must account for it.
      </p>
-    </div>
-    <h2>
+</div>
+<h2>
      Method
     </h2>
-    <hr/>
-    <p>
+<hr/>
+<p>
      Aggregation in SQL through DuckDB, correlation and reshaping in pandas. The two numeric columns arrive as text, because CMS writes
      <code>
       N/A
@@ -1353,50 +1291,48 @@
      </code>
      : a suppressed value becomes null rather than throwing, which is correct, since suppressed means unknown and not zero.
     </p>
-    <p>
+<p>
      The load is followed by a reconciliation assert. Every record must be either scored or suppressed, never both and never neither.
     </p>
-    <pre>SELECT
+<pre>SELECT
     count(*)              AS rows_total,
     count(err)            AS scored,
     count(*) - count(err) AS suppressed
 FROM hrrp
 -- 11,720 scored + 6,610 suppressed = 18,330 rows</pre>
-    <p>
+<p>
      That check exists because a silent cast failure would have made every rate on this page wrong in the same direction, and nothing downstream would have looked odd. The full analysis script is in the repository.
     </p>
-    <h2>
+<h2>
      What I would want next
     </h2>
-    <hr/>
-    <ul>
-     <li>
-      <strong>
+<hr/>
+<ul>
+<li>
+<strong>
        Multiple program years.
       </strong>
       One window shows how the measure behaves. Several would show whether hospitals move, and whether the penalty tracks the same institutions year after year.
      </li>
-     <li>
-      <strong>
+<li>
+<strong>
        A link to hospital characteristics.
       </strong>
       CMS publishes ownership, teaching status, and safety-net indicators separately. Joining them would test whether the coverage gap falls hardest on the hospitals with the least capacity to respond.
      </li>
-     <li>
-      <strong>
+<li>
+<strong>
        The two-year transition.
       </strong>
       CMS shortens the performance window starting with October 2026 discharges. A shorter window means smaller denominators, which means more suppression. The size of that effect is estimable from this file and is worth estimating before it happens.
      </li>
-    </ul>
-   </section>
-   <footer>
-    Brandon Duplantier ·
-    <a href="index.html#career-pathways">
-     Targeted resumes
-    </a>
-    · Evidence reviewed December 2, 2026. Private source and personal data are excluded.
-   </footer>
-  </main>
- </body>
-</html>
+</ul>
+</section>
+<section>
+<p class="eyeline">RELATED WORK</p>
+<div class="related"><a href="case-study-qsar.html">Search and rescue systems</a><a href="case-study-beauty-platform.html">Beauty merchant platform</a></div></section></div></div></main>
+<footer class="foot">
+<div class="frame">
+<div><span class="eyeline">CONTACT</span>
+<h2>Let’s talk <em>work.</em></h2><a class="textlink" href="mailto:brandon.duplantier@gmail.com">brandon.duplantier@gmail.com ↗</a></div>
+<nav aria-label="Professional links"><a href="resume.pdf">Résumé (PDF)</a><a href="https://www.linkedin.com/in/charles-brandon-duplantier/">LinkedIn ↗</a><a href="https://github.com/brandonduplantier-juice">GitHub ↗</a><a href="qualifications.html">Education and training</a></nav></div></footer></body></html>

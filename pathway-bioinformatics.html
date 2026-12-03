@@ -1,143 +1,151 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width,initial-scale=1" name="viewport"/>
-  <title>
-   Bioinformatics and computational biology | Brandon Duplantier
-  </title>
-  <link href="evidence.css" rel="stylesheet"/>
- </head>
- <body>
-  <main>
-   <nav aria-label="Portfolio navigation">
-    <a href="index.html">
-     Portfolio
-    </a>
-    <a href="skills.html">
-     Skills and evidence
-    </a>
-    <a href="qualifications.html">
-     Education and training
-    </a>
-    <a href="mailto:brandon.duplantier@gmail.com">
-     Contact
-    </a>
-   </nav>
-   <p class="eyebrow">
-    Hiring pathway
-   </p>
-   <h1>
-    Bioinformatics and computational biology
-   </h1>
-   <p>
-    <a href="resumes/bioinformatics.pdf">
-     Download the targeted resume (PDF)
-    </a>
-   </p>
-   <p>
-    Evidence comes from paid employment, independent projects and coursework. Project tools are not presented as professional tenure or unaided language mastery.
-   </p>
-   <div class="grid">
-    <article class="box">
-     <h2>
-      <a href="case-study-genomic-ai.html">
-       Does Genomic AI Beat the Cheap Baselines?
-      </a>
-     </h2>
-     <p>
-      A self-funded research project testing whether a large AI model trained on DNA can predict the measured effect of DNA changes better than older, cheaper scoring methods. The first experiment used a public lab dataset of 3,893 single-letter changes in the BRCA 1 gene (Findlay et al., Nature 2018). I ran a 7-billion-parameter DNA model (Evo 2) on one home graphics card, kept the big model frozen, and trained a small prediction layer on top. Scoring held out one whole region of the gene at a time across 12 regions, and every method was compared on the same 3,593 variants. Result: the established scores performed better. I reported that and stopped, with no tuning until something won. Data checks matched the published figures, with zero reference mismatches when placing variants on the genome. Computer analysis on lab data only, not clinical, not peer reviewed. AI assistants were used for engineering and review under my direction. Code is private.
-     </p>
-     <p>
-      Documented portfolio project
-     </p>
-    </article>
-    <article class="box">
-     <h2>
-      <a href="case-study-biological-age-mortality.html">
-       Biological Age and Mortality Dashboard
-      </a>
-     </h2>
-     <p>
-      This project asks whether a body that appears older than its actual age is also at greater risk of dying. I tested that question using data from 28,510 adults in the United States who were followed by the government for as long as 19 years. The biological age estimate uses nine routine blood measurements available through a standard laboratory panel. Each additional year of biological age was associated with about a 4.4 percent higher mortality hazard (hazard ratio 1.044). Biological age also predicted survival better than chronological age alone. The dashboard lets users filter the population by age and sex and compare the survival curves directly.
-     </p>
-     <p>
-      Independent population-level research; no individual clinical prediction offered.
-     </p>
-    </article>
-    <article class="box">
-     <h2>
-      <a href="case-study-rna-sequencing.html">
-       RNA Sequencing Aging Explorer
-      </a>
-     </h2>
-     <p>
-      This project looks at which genes behave differently in older brain tissue compared with younger brain tissue. I found 119 genes whose activity changed reliably with age. Many of the strongest changes involved the material that insulates nerve fibers and helps signals move through the brain. The interactive explorer lets users search for any gene and see how its activity changed between the two groups. It also provides a plain language explanation of the gene's function using information pulled from the national genetics database.
-     </p>
-     <p>
-      Public-data computational research; no wet-lab or clinical validation claimed.
-     </p>
-    </article>
-    <article class="box">
-     <h2>
-      <a href="case-study-longevity-evidence.html">
-       Longevity Intervention Evidence Explorer
-      </a>
-     </h2>
-     <p>
-      Claims about supplements, diets, and fasting are everywhere, but the amount of attention an idea receives is not the same as the amount of evidence behind it. This tool grades longevity interventions using the same six criteria for every claim. It shows what has been tested in cells, animals, and humans, then compares the strength of that research with the intervention's popularity. Nothing receives the highest possible grade because that grade requires strong human research that follows people across an entire lifetime. No such study exists yet. Every score links back to the published research so users can review the evidence for themselves.
-     </p>
-     <p>
-      Evidence-review demonstration; no medical advice or comprehensive literature coverage claimed.
-     </p>
-    </article>
-    <article class="box">
-     <h2>
-      <a href="case-study-dna-methylation.html">
-       DNA Methylation Aging Clock
-      </a>
-     </h2>
-     <p>
-      This is the modeling work behind the interactive aging clock. The project starts with roughly 450,000 chemical markers measured along the DNA of 656 people. The model narrows those markers down to 176 that are most useful for predicting age. On a completely separate group of 689 people, the average error was 6.4 years; on the held out portion of the training data it was 5.7 years. The separate group is the result that matters, because that data played no role in building the model. As an additional check, many of the markers selected by the model overlap with markers used by an established published aging clock. That overlap suggests the model identified a meaningful biological signal instead of only fitting patterns that were unique to its training data.
-     </p>
-     <p>
-      Independent public-data research and demonstration; not a clinical diagnostic.
-     </p>
-    </article>
-    <article class="box">
-     <h2>
-      <a href="case-study-single-cell.html">
-       Single Cell Aging Pathway Analysis
-      </a>
-     </h2>
-     <p>
-      Aging does not affect every part of the body in the same way. It can even affect different cell types inside the same organ differently. This project examines mouse lung tissue one cell type at a time and compares age related changes across 11 cell types. The main methodological decision is just as important as the biological result. Individual cells from the same animal are not independent observations. Treating them as if they came from separate animals can make weak patterns appear statistically significant. This analysis groups the cells by animal and treats each animal as the unit of comparison, which avoids that mistake.
-     </p>
-     <p>
-      Research pipeline and dashboard; mouse results do not establish human outcomes.
-     </p>
-    </article>
-    <article class="box">
-     <h2>
-      <a href="case-study-new-normal.html">
-       New Normal: Private Android Health App
-      </a>
-     </h2>
-     <p>
-      Private Android health recording: food and training logs, supplement/protocol records, laboratory history and optional user-configured routine reminders.
-     </p>
-     <p>
-      Implemented private-beta recording and reminder workflows. No laboratory interpretation, dose recommendation, organ-rejection prediction, medical decision-making or clinical validation is claimed.
-     </p>
-    </article>
-   </div>
-   <footer>
-    Brandon Duplantier ·
-    <a href="index.html#career-pathways">
-     Targeted resumes
-    </a>
-    · Evidence reviewed December 2, 2026. Private source and personal data are excluded.
-   </footer>
-  </main>
- </body>
-</html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Bioinformatics and computational biology | Brandon Duplantier</title>
+<meta name="description" content="Projects, qualifications and a targeted résumé for Bioinformatics and computational biology.">
+<meta name="theme-color" content="#141719">
+<link rel="icon" href="studio/mark.svg">
+<script src="studio/theme.js"></script>
+<link rel="stylesheet" href="studio/site.css">
+<script defer src="studio/site.js"></script></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+<div class="frame mast-inner"><a class="brand" href="index.html" aria-label="Brandon Duplantier home"><img class="brand-symbol" src="studio/mark.svg" width="35" height="35" alt=""><span>Brandon Duplantier</span></a><button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" hidden>Menu</button>
+<nav id="main-nav" aria-label="Main navigation"><a href="work.html">Work</a><a href="index.html#capabilities" aria-current="page">Capabilities</a><a href="lab.html">Interface Lab</a><a href="about.html">About</a></nav>
+<div class="mast-end"><button class="theme" type="button" aria-label="Switch to light theme" title="Switch theme" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg></button><a class="contact-nav" href="mailto:brandon.duplantier@gmail.com">Contact <span aria-hidden="true">↗</span></a></div></div></header>
+<main id="main" tabindex="-1">
+<header class="frame page-head"><a class="crumb" href="index.html#career-pathways">← Career pathways</a>
+<p class="eyeline">HIRING PATHWAY</p>
+<h1>Bioinformatics and computational biology</h1>
+<p>Measure what generalizes beyond a training sample.</p>
+<div class="actions"><a class="btn primary" href="resumes/bioinformatics.pdf">Targeted résumé (PDF) ↗</a><a class="btn" href="qualifications.html">Education and training →</a></div></header>
+<section class="frame band">
+<p class="eyeline">RELEVANT SKILLS</p>
+<div class="skills"><a class="skill" href="skills.html#android">Android</a><a class="skill" href="skills.html#anndata">AnnData</a><a class="skill" href="skills.html#bioinformatics">Bioinformatics</a><a class="skill" href="skills.html#cox-ph">Cox PH</a><a class="skill" href="skills.html#deseq2">DESeq 2</a><a class="skill" href="skills.html#data-validation">Data Validation</a><a class="skill" href="skills.html#documentation">Documentation</a><a class="skill" href="skills.html#elastic-net">Elastic Net</a><a class="skill" href="skills.html#evidence-grading">Evidence grading</a><a class="skill" href="skills.html#evo-2">Evo 2</a><a class="skill" href="skills.html#kaplan-meier">Kaplan-Meier</a><a class="skill" href="skills.html#plotly">Plotly</a></div>
+<h2>Project <em>evidence.</em></h2>
+<div class="archive-grid">
+<article class="project">
+<!-- project-copy: does-genomic-ai-beat-the-cheap-baselines -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Life sciences</span>
+    <span>Published analysis</span>
+  </div>
+  <h3><a class="stretch" href="case-study-genomic-ai.html">Genomic AI vs. baselines <span aria-hidden="true">↗</span></a></h3>
+  <p>Can a large frozen model outperform established scores on the same variants?</p>
+  <p class="result">Established scores won the held-out comparison. I documented the negative result.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#python">Python</a>
+    <a class="skill" href="skills.html#pytorch">PyTorch</a>
+    <a class="skill" href="skills.html#evo-2">Evo 2</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="project">
+<!-- project-copy: biological-age-mortality -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Life sciences</span>
+    <span>Published analysis</span>
+  </div>
+  <h3><a class="stretch" href="case-study-biological-age-mortality.html">Biological age and mortality <span aria-hidden="true">↗</span></a></h3>
+  <p>How does biological age relate to mortality at the population level?</p>
+  <p class="result">I analyzed linked records for 28,510 adults and reported adjusted associations.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#streamlit">Streamlit</a>
+    <a class="skill" href="skills.html#lifelines">lifelines</a>
+    <a class="skill" href="skills.html#cox-ph">Cox PH</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="project">
+<!-- project-copy: rna-sequencing -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Life sciences</span>
+    <span>Published analysis</span>
+  </div>
+  <h3><a class="stretch" href="case-study-rna-sequencing.html">RNA sequencing aging explorer <span aria-hidden="true">↗</span></a></h3>
+  <p>Which gene-expression differences persist after correcting for multiple comparisons?</p>
+  <p class="result">The analysis reported 119 genes at a 5% false discovery rate.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#streamlit">Streamlit</a>
+    <a class="skill" href="skills.html#deseq2">DESeq 2</a>
+    <a class="skill" href="skills.html#pydeseq2">pydeseq 2</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="project">
+<!-- project-copy: longevity-evidence -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Life sciences</span>
+    <span>Public source</span>
+  </div>
+  <h3><a class="stretch" href="case-study-longevity-evidence.html">Longevity evidence explorer <span aria-hidden="true">↗</span></a></h3>
+  <p>Popular longevity claims vary enormously in the evidence behind them.</p>
+  <p class="result">A six-axis rubric and linked publications let readers inspect each grade.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#streamlit">Streamlit</a>
+    <a class="skill" href="skills.html#plotly">Plotly</a>
+    <a class="skill" href="skills.html#evidence-grading">Evidence grading</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="project">
+<!-- project-copy: dna-methylation -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Life sciences</span>
+    <span>Published analysis</span>
+  </div>
+  <h3><a class="stretch" href="case-study-dna-methylation.html">DNA methylation aging clock <span aria-hidden="true">↗</span></a></h3>
+  <p>Can a model estimate age from methylation patterns in a separate cohort?</p>
+  <p class="result">The 176-marker model recorded 6.36 years mean absolute error in 689 independent samples.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#python">Python</a>
+    <a class="skill" href="skills.html#scikit-learn">scikit-learn</a>
+    <a class="skill" href="skills.html#elastic-net">Elastic Net</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="project">
+<!-- project-copy: single-cell -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Life sciences</span>
+    <span>Published analysis</span>
+  </div>
+  <h3><a class="stretch" href="case-study-single-cell.html">Single-cell aging pathways <span aria-hidden="true">↗</span></a></h3>
+  <p>Treating individual cells as independent observations can distort comparisons.</p>
+  <p class="result">The pipeline groups counts by animal before estimating expression differences.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#python">Python</a>
+    <a class="skill" href="skills.html#pydeseq2">pydeseq 2</a>
+    <a class="skill" href="skills.html#anndata">AnnData</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="project">
+<!-- project-copy: new-normal -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Personal health</span>
+    <span>Private Android beta</span>
+  </div>
+  <h3><a class="stretch" href="case-study-new-normal.html">New Normal <span aria-hidden="true">↗</span></a></h3>
+  <p>Keeping food, training, lab history and routine reminders together takes careful record handling.</p>
+  <p class="result">The private Android beta has recorded emulator checks for upgrades and recovery.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#android">Android</a>
+    <a class="skill" href="skills.html#data-validation">Data Validation</a>
+    <a class="skill" href="skills.html#software-testing">Software Testing</a>
+  </div>
+</div>
+<!-- end project-copy --></article></div></section></main>
+<footer class="foot">
+<div class="frame">
+<div><span class="eyeline">CONTACT</span>
+<h2>Let’s talk <em>work.</em></h2><a class="textlink" href="mailto:brandon.duplantier@gmail.com">brandon.duplantier@gmail.com ↗</a></div>
+<nav aria-label="Professional links"><a href="resume.pdf">Résumé (PDF)</a><a href="https://www.linkedin.com/in/charles-brandon-duplantier/">LinkedIn ↗</a><a href="https://github.com/brandonduplantier-juice">GitHub ↗</a><a href="qualifications.html">Education and training</a></nav></div></footer></body></html>
