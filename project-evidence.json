@@ -28,7 +28,37 @@
       "Ranked builds and share links"
     ],
     "validation": "Public README documents 878 catalog-item matches, including 853 by hash and 25 by name. This is recorded matching evidence, not a fresh authentication or live-inventory test.",
-    "status": "Public source and previously published hosted application; external service availability is checked separately."
+    "status": "Public source and previously published hosted application; external service availability is checked separately.",
+    "presentation": {
+      "name": "Loadout Oracle",
+      "industry": "Games",
+      "kind": "Web application",
+      "status": "Public source",
+      "question": "Players need a way to compare equipment and share a build.",
+      "result": "A Flask service scores compatible gear and generates shareable loadout links.",
+      "skill_links": [
+        {
+          "name": "Flask",
+          "href": "skills.html#flask"
+        },
+        {
+          "name": "Python",
+          "href": "skills.html#python"
+        },
+        {
+          "name": "OAuth 2.0",
+          "href": "skills.html#oauth-2-0"
+        },
+        {
+          "name": "Bungie API",
+          "href": "skills.html#bungie-api"
+        },
+        {
+          "name": "Render",
+          "href": "skills.html#render"
+        }
+      ]
+    }
   },
   {
     "id": "craftpath",
@@ -59,7 +89,37 @@
       "Expected-cost decision support"
     ],
     "validation": "Repository describes a Monte Carlo comparison of expected costs. No new benchmark was run during this portfolio audit; market prices are not guaranteed.",
-    "status": "Public source; optimizer implementation documented. Live market features require the owner's local authorization and are not enabled by this portfolio."
+    "status": "Public source; optimizer implementation documented. Live market features require the owner's local authorization and are not enabled by this portfolio.",
+    "presentation": {
+      "name": "CraftPath",
+      "industry": "Games",
+      "kind": "Web application",
+      "status": "Public source",
+      "question": "Crafting decisions combine uncertain outcomes and costs.",
+      "result": "A probability model compares expected-cost paths for a chosen target.",
+      "skill_links": [
+        {
+          "name": "Flask",
+          "href": "skills.html#flask"
+        },
+        {
+          "name": "Python",
+          "href": "skills.html#python"
+        },
+        {
+          "name": "REST API",
+          "href": "skills.html#rest-api"
+        },
+        {
+          "name": "Render",
+          "href": "skills.html#render"
+        },
+        {
+          "name": "GitHub CLI",
+          "href": "skills.html#github-cli"
+        }
+      ]
+    }
   },
   {
     "id": "beauty-storefront-and-merchant-platform",
@@ -86,7 +146,41 @@
       "business-operations"
     ],
     "file": "case-study-beauty-platform.html",
-    "source": ""
+    "source": "",
+    "presentation": {
+      "name": "Beauty merchant platform",
+      "industry": "Retail",
+      "kind": "Software product",
+      "status": "Private development",
+      "question": "A merchant needs to manage stock and orders from a phone.",
+      "result": "I directed development of separate shopper and merchant applications and a documented recovery drill.",
+      "skill_links": [
+        {
+          "name": "Python",
+          "href": "skills.html#python"
+        },
+        {
+          "name": "Flask",
+          "href": "skills.html#flask"
+        },
+        {
+          "name": "PostgreSQL",
+          "href": "skills.html#postgresql"
+        },
+        {
+          "name": "JavaScript",
+          "href": "skills.html#javascript"
+        },
+        {
+          "name": "pytest",
+          "href": "skills.html#pytest"
+        },
+        {
+          "name": "Playwright",
+          "href": "skills.html#playwright"
+        }
+      ]
+    }
   },
   {
     "id": "unphucked-money-body-and-life-app",
@@ -109,7 +203,41 @@
       "software-engineering"
     ],
     "file": "case-study-unphucked.html",
-    "source": ""
+    "source": "",
+    "presentation": {
+      "name": "UNPHUCKED",
+      "industry": "Personal productivity",
+      "kind": "Mobile application",
+      "status": "Private Android beta",
+      "question": "Bills, workouts and chores compete for attention across separate tools.",
+      "result": "I directed product and privacy requirements for a mobile planner with private Android builds.",
+      "skill_links": [
+        {
+          "name": "React Native",
+          "href": "skills.html#react-native"
+        },
+        {
+          "name": "TypeScript",
+          "href": "skills.html#typescript"
+        },
+        {
+          "name": "Python",
+          "href": "skills.html#python"
+        },
+        {
+          "name": "PostgreSQL",
+          "href": "skills.html#postgresql"
+        },
+        {
+          "name": "Privacy by Design",
+          "href": "skills.html#privacy-by-design"
+        },
+        {
+          "name": "Automated Testing",
+          "href": "skills.html#automated-testing"
+        }
+      ]
+    }
   },
   {
     "id": "night-shift-working-title-co-op-physics-comedy-game",
@@ -131,7 +259,41 @@
       "software-qa"
     ],
     "file": "case-study-night-shift.html",
-    "source": ""
+    "source": "",
+    "presentation": {
+      "name": "Night Shift",
+      "industry": "Games",
+      "kind": "Software product",
+      "status": "Playable prototype",
+      "question": "Two players grabbing the same exhibit need one consistent outcome.",
+      "result": "A playable co-op museum game tested host authority under simulated network delay.",
+      "skill_links": [
+        {
+          "name": "Unity 6",
+          "href": "skills.html#unity-6"
+        },
+        {
+          "name": "C#",
+          "href": "skills.html#c"
+        },
+        {
+          "name": "Netcode",
+          "href": "skills.html#netcode"
+        },
+        {
+          "name": "Python",
+          "href": "skills.html#python"
+        },
+        {
+          "name": "Blender",
+          "href": "skills.html#blender"
+        },
+        {
+          "name": "Automated Testing",
+          "href": "skills.html#automated-testing"
+        }
+      ]
+    }
   },
   {
     "id": "does-genomic-ai-beat-the-cheap-baselines",
@@ -156,7 +318,37 @@
       "software-engineering"
     ],
     "file": "case-study-genomic-ai.html",
-    "source": ""
+    "source": "",
+    "presentation": {
+      "name": "Genomic AI vs. baselines",
+      "industry": "Life sciences",
+      "kind": "Research",
+      "status": "Published analysis",
+      "question": "Can a large frozen model outperform established scores on the same variants?",
+      "result": "Established scores won the held-out comparison. I documented the negative result.",
+      "skill_links": [
+        {
+          "name": "Python",
+          "href": "skills.html#python"
+        },
+        {
+          "name": "PyTorch",
+          "href": "skills.html#pytorch"
+        },
+        {
+          "name": "Evo 2",
+          "href": "skills.html#evo-2"
+        },
+        {
+          "name": "Bioinformatics",
+          "href": "skills.html#bioinformatics"
+        },
+        {
+          "name": "Research Methods",
+          "href": "skills.html#research-methods"
+        }
+      ]
+    }
   },
   {
     "id": "biological-age-mortality",
@@ -190,7 +382,37 @@
       "Population-level survival reports"
     ],
     "validation": "Repository records 28,510 adults, 6,265 deaths and HR1.044 with 95% CI1.043-1.047; recorded C-index0.865 versus0.848 for age. This audit did not rerun the cohort analysis.",
-    "status": "Independent population-level research; no individual clinical prediction offered."
+    "status": "Independent population-level research; no individual clinical prediction offered.",
+    "presentation": {
+      "name": "Biological age and mortality",
+      "industry": "Life sciences",
+      "kind": "Research",
+      "status": "Published analysis",
+      "question": "How does biological age relate to mortality at the population level?",
+      "result": "I analyzed linked records for 28,510 adults and reported adjusted associations.",
+      "skill_links": [
+        {
+          "name": "Streamlit",
+          "href": "skills.html#streamlit"
+        },
+        {
+          "name": "lifelines",
+          "href": "skills.html#lifelines"
+        },
+        {
+          "name": "Cox PH",
+          "href": "skills.html#cox-ph"
+        },
+        {
+          "name": "Kaplan-Meier",
+          "href": "skills.html#kaplan-meier"
+        },
+        {
+          "name": "Bioinformatics",
+          "href": "skills.html#bioinformatics"
+        }
+      ]
+    }
   },
   {
     "id": "rna-sequencing",
@@ -222,7 +444,37 @@
       "Tables and exploration dashboard"
     ],
     "validation": "Public repository records 119 genes at 5% FDR across 8 young and 10 aged donors. This small-cohort association does not establish causation.",
-    "status": "Public-data computational research; no wet-lab or clinical validation claimed."
+    "status": "Public-data computational research; no wet-lab or clinical validation claimed.",
+    "presentation": {
+      "name": "RNA sequencing aging explorer",
+      "industry": "Life sciences",
+      "kind": "Research",
+      "status": "Published analysis",
+      "question": "Which gene-expression differences persist after correcting for multiple comparisons?",
+      "result": "The analysis reported 119 genes at a 5% false discovery rate.",
+      "skill_links": [
+        {
+          "name": "Streamlit",
+          "href": "skills.html#streamlit"
+        },
+        {
+          "name": "DESeq 2",
+          "href": "skills.html#deseq2"
+        },
+        {
+          "name": "pydeseq 2",
+          "href": "skills.html#pydeseq2"
+        },
+        {
+          "name": "Plotly",
+          "href": "skills.html#plotly"
+        },
+        {
+          "name": "Bioinformatics",
+          "href": "skills.html#bioinformatics"
+        }
+      ]
+    }
   },
   {
     "id": "longevity-evidence",
@@ -253,7 +505,33 @@
       "Explainable evidence dashboard"
     ],
     "validation": "Repository records 11 seed interventions and a rule preventing grade A without qualifying human outcome evidence. Grades reflect this project's rubric and require source review.",
-    "status": "Evidence-review demonstration; no medical advice or comprehensive literature coverage claimed."
+    "status": "Evidence-review demonstration; no medical advice or comprehensive literature coverage claimed.",
+    "presentation": {
+      "name": "Longevity evidence explorer",
+      "industry": "Life sciences",
+      "kind": "Research",
+      "status": "Public source",
+      "question": "Popular longevity claims vary enormously in the evidence behind them.",
+      "result": "A six-axis rubric and linked publications let readers inspect each grade.",
+      "skill_links": [
+        {
+          "name": "Streamlit",
+          "href": "skills.html#streamlit"
+        },
+        {
+          "name": "Plotly",
+          "href": "skills.html#plotly"
+        },
+        {
+          "name": "Evidence grading",
+          "href": "skills.html#evidence-grading"
+        },
+        {
+          "name": "PubMed API",
+          "href": "skills.html#pubmed-api"
+        }
+      ]
+    }
   },
   {
     "id": "dna-methylation",
@@ -286,7 +564,37 @@
       "Held-out and external evaluation"
     ],
     "validation": "Repository-recorded MAE: 5.65 years held out and 6.36 years in an independent 689-person cohort. These are reported research artifacts, not results from retraining in this audit.",
-    "status": "Independent public-data research and demonstration; not a clinical diagnostic."
+    "status": "Independent public-data research and demonstration; not a clinical diagnostic.",
+    "presentation": {
+      "name": "DNA methylation aging clock",
+      "industry": "Life sciences",
+      "kind": "Research",
+      "status": "Published analysis",
+      "question": "Can a model estimate age from methylation patterns in a separate cohort?",
+      "result": "The 176-marker model recorded 6.36 years mean absolute error in 689 independent samples.",
+      "skill_links": [
+        {
+          "name": "Python",
+          "href": "skills.html#python"
+        },
+        {
+          "name": "scikit-learn",
+          "href": "skills.html#scikit-learn"
+        },
+        {
+          "name": "Elastic Net",
+          "href": "skills.html#elastic-net"
+        },
+        {
+          "name": "pandas",
+          "href": "skills.html#pandas"
+        },
+        {
+          "name": "Bioinformatics",
+          "href": "skills.html#bioinformatics"
+        }
+      ]
+    }
   },
   {
     "id": "single-cell",
@@ -318,7 +626,37 @@
       "Differential expression and summaries"
     ],
     "validation": "The repository documents pseudobulk methods and required input files. Numeric findings depend on an actual tissue run; no new dataset download or analysis was performed here.",
-    "status": "Research pipeline and dashboard; mouse results do not establish human outcomes."
+    "status": "Research pipeline and dashboard; mouse results do not establish human outcomes.",
+    "presentation": {
+      "name": "Single-cell aging pathways",
+      "industry": "Life sciences",
+      "kind": "Research",
+      "status": "Published analysis",
+      "question": "Treating individual cells as independent observations can distort comparisons.",
+      "result": "The pipeline groups counts by animal before estimating expression differences.",
+      "skill_links": [
+        {
+          "name": "Python",
+          "href": "skills.html#python"
+        },
+        {
+          "name": "pydeseq 2",
+          "href": "skills.html#pydeseq2"
+        },
+        {
+          "name": "AnnData",
+          "href": "skills.html#anndata"
+        },
+        {
+          "name": "Pseudobulk",
+          "href": "skills.html#pseudobulk"
+        },
+        {
+          "name": "Bioinformatics",
+          "href": "skills.html#bioinformatics"
+        }
+      ]
+    }
   },
   {
     "id": "building-for-a-search-and-rescue-team-in-western-alaska",
@@ -347,7 +685,45 @@
       "business-operations"
     ],
     "file": "case-study-qsar.html",
-    "source": ""
+    "source": "",
+    "presentation": {
+      "name": "Search and rescue systems",
+      "industry": "Public safety",
+      "kind": "Client work",
+      "status": "Integration work",
+      "question": "A missing iPhone feature left search teams with a gap in casualty reporting.",
+      "result": "I built a two-service bridge using map markers, with safeguards for blank forms and incomplete reports.",
+      "skill_links": [
+        {
+          "name": "Python",
+          "href": "skills.html#python"
+        },
+        {
+          "name": "SQL",
+          "href": "skills.html#sql"
+        },
+        {
+          "name": "Data Privacy",
+          "href": "skills.html#data-privacy"
+        },
+        {
+          "name": "Small Samples",
+          "href": "skills.html#small-samples"
+        },
+        {
+          "name": "Systems Integration",
+          "href": "skills.html#systems-integration"
+        },
+        {
+          "name": "Testing",
+          "href": "skills.html#testing"
+        },
+        {
+          "name": "Search and Rescue",
+          "href": "skills.html#search-and-rescue"
+        }
+      ]
+    }
   },
   {
     "id": "alterations-client-analytics",
@@ -373,7 +749,41 @@
       "business-operations"
     ],
     "file": "case-study-alterations.html",
-    "source": ""
+    "source": "",
+    "presentation": {
+      "name": "Alterations by Josetta",
+      "industry": "Retail",
+      "kind": "Client work",
+      "status": "Client reporting",
+      "question": "A tailoring shop needed to know when to advertise and what brought people back.",
+      "result": "I built its website and measurement program. Annual visits rose from 927 in 2018 to 3,020 in 2025.",
+      "skill_links": [
+        {
+          "name": "Google Analytics",
+          "href": "skills.html#google-analytics"
+        },
+        {
+          "name": "Seasonality",
+          "href": "skills.html#seasonality"
+        },
+        {
+          "name": "Funnel Analysis",
+          "href": "skills.html#funnel-analysis"
+        },
+        {
+          "name": "Campaign Attribution",
+          "href": "skills.html#campaign-attribution"
+        },
+        {
+          "name": "Data Quality",
+          "href": "skills.html#data-quality"
+        },
+        {
+          "name": "Client Reporting",
+          "href": "skills.html#client-reporting"
+        }
+      ]
+    }
   },
   {
     "id": "what-the-readmissions-program-cannot-see",
@@ -398,7 +808,45 @@
       "ai-automation"
     ],
     "file": "case-study-hrrp.html",
-    "source": ""
+    "source": "",
+    "presentation": {
+      "name": "Hospital readmissions policy",
+      "industry": "Healthcare",
+      "kind": "Research",
+      "status": "Published analysis",
+      "question": "Which hospitals disappear from public readmission scores?",
+      "result": "I analyzed 3,055 hospitals and traced how minimum sample rules affect coverage.",
+      "skill_links": [
+        {
+          "name": "SQL",
+          "href": "skills.html#sql"
+        },
+        {
+          "name": "DuckDB",
+          "href": "skills.html#duckdb"
+        },
+        {
+          "name": "Python",
+          "href": "skills.html#python"
+        },
+        {
+          "name": "pandas",
+          "href": "skills.html#pandas"
+        },
+        {
+          "name": "Missing Data",
+          "href": "skills.html#missing-data"
+        },
+        {
+          "name": "Health Policy",
+          "href": "skills.html#health-policy"
+        },
+        {
+          "name": "CMS HRRP",
+          "href": "skills.html#cms-hrrp"
+        }
+      ]
+    }
   },
   {
     "id": "hospital-readmission-analysis-in-six-tools",
@@ -435,7 +883,57 @@
       "business-operations"
     ],
     "file": "case-study-hospital-readmission-analysis-in-six-tools.html",
-    "source": ""
+    "source": "",
+    "presentation": {
+      "name": "Readmissions in six tools",
+      "industry": "Healthcare",
+      "kind": "Data analysis",
+      "status": "Portfolio analysis",
+      "question": "Can one patient dataset support consistent analysis in several tools?",
+      "result": "The project compares six workflows, including an interpretable logistic regression.",
+      "skill_links": [
+        {
+          "name": "R",
+          "href": "skills.html#r"
+        },
+        {
+          "name": "Logistic Regression",
+          "href": "skills.html#logistic-regression"
+        },
+        {
+          "name": "Odds Ratios",
+          "href": "skills.html#odds-ratios"
+        },
+        {
+          "name": "scikit-learn",
+          "href": "skills.html#scikit-learn"
+        },
+        {
+          "name": "SQL",
+          "href": "skills.html#sql"
+        },
+        {
+          "name": "Power BI",
+          "href": "skills.html#power-bi"
+        },
+        {
+          "name": "DAX",
+          "href": "skills.html#dax"
+        },
+        {
+          "name": "Looker Studio",
+          "href": "skills.html#looker-studio"
+        },
+        {
+          "name": "Excel",
+          "href": "skills.html#excel"
+        },
+        {
+          "name": "ROC / AUC",
+          "href": "skills.html#roc-auc"
+        }
+      ]
+    }
   },
   {
     "id": "employee-attrition-risk-dashboard",
@@ -459,7 +957,37 @@
       "business-operations"
     ],
     "file": "case-study-employee-attrition-risk-dashboard.html",
-    "source": "https://github.com/brandonduplantier-juice/python-portfolio/tree/main/HR-Attrition-PowerBI"
+    "source": "https://github.com/brandonduplantier-juice/python-portfolio/tree/main/HR-Attrition-PowerBI",
+    "presentation": {
+      "name": "Employee attrition dashboard",
+      "industry": "People analytics",
+      "kind": "Data analysis",
+      "status": "Portfolio analysis",
+      "question": "How can an analyst explore potential attrition indicators?",
+      "result": "I engineered a risk score in Python and presented it in Power BI.",
+      "skill_links": [
+        {
+          "name": "Python",
+          "href": "skills.html#python"
+        },
+        {
+          "name": "Power BI",
+          "href": "skills.html#power-bi"
+        },
+        {
+          "name": "DAX",
+          "href": "skills.html#dax"
+        },
+        {
+          "name": "RANKX",
+          "href": "skills.html#rankx"
+        },
+        {
+          "name": "HR Analytics",
+          "href": "skills.html#hr-analytics"
+        }
+      ]
+    }
   },
   {
     "id": "google-places-lead-sourcing-pipeline",
@@ -485,7 +1013,45 @@
       "business-operations"
     ],
     "file": "case-study-google-places-lead-sourcing-pipeline.html",
-    "source": "https://github.com/brandonduplantier-juice/python-portfolio"
+    "source": "https://github.com/brandonduplantier-juice/python-portfolio",
+    "presentation": {
+      "name": "Lead sourcing pipeline",
+      "industry": "Business operations",
+      "kind": "Data analysis",
+      "status": "Portfolio analysis",
+      "question": "Collecting leads repeatedly creates duplicates and inconsistent records.",
+      "result": "A Python pipeline organizes and checks business listings for review.",
+      "skill_links": [
+        {
+          "name": "Python",
+          "href": "skills.html#python"
+        },
+        {
+          "name": "REST APIs",
+          "href": "skills.html#rest-apis"
+        },
+        {
+          "name": "Google Places API",
+          "href": "skills.html#google-places-api"
+        },
+        {
+          "name": "Deduplication",
+          "href": "skills.html#deduplication"
+        },
+        {
+          "name": "Data Validation",
+          "href": "skills.html#data-validation"
+        },
+        {
+          "name": "Apps Script",
+          "href": "skills.html#apps-script"
+        },
+        {
+          "name": "Scheduled Jobs",
+          "href": "skills.html#scheduled-jobs"
+        }
+      ]
+    }
   },
   {
     "id": "sql-analytics",
@@ -514,7 +1080,37 @@
       "Segment and trend reports"
     ],
     "validation": "Public SQL files and README document execution in SQLPad in July2025. Query artifacts support project-level SQL evidence, not database administration tenure.",
-    "status": "Coursework and portfolio analysis."
+    "status": "Coursework and portfolio analysis.",
+    "presentation": {
+      "name": "SQL analytics",
+      "industry": "Business operations",
+      "kind": "Coursework",
+      "status": "Coursework",
+      "question": "How can relational queries turn raw records into segment and trend reports?",
+      "result": "Six queries across four databases demonstrate joins, CTEs and window functions.",
+      "skill_links": [
+        {
+          "name": "PostgreSQL",
+          "href": "skills.html#postgresql"
+        },
+        {
+          "name": "CTEs",
+          "href": "skills.html#ctes"
+        },
+        {
+          "name": "Window Functions",
+          "href": "skills.html#window-functions"
+        },
+        {
+          "name": "CASE",
+          "href": "skills.html#case"
+        },
+        {
+          "name": "DATE_TRUNC",
+          "href": "skills.html#date-trunc"
+        }
+      ]
+    }
   },
   {
     "id": "global-happiness-dashboard",
@@ -535,7 +1131,33 @@
       "ai-automation"
     ],
     "file": "case-study-global-happiness-dashboard.html",
-    "source": "https://public.tableau.com/views/global_happiness_dashboard/GlobalHappinessDashboard2019"
+    "source": "https://public.tableau.com/views/global_happiness_dashboard/GlobalHappinessDashboard2019",
+    "presentation": {
+      "name": "Global happiness dashboard",
+      "industry": "Public data",
+      "kind": "Data analysis",
+      "status": "Portfolio analysis",
+      "question": "How do reported happiness and national income vary across countries?",
+      "result": "The Tableau dashboard lets readers explore 156 countries.",
+      "skill_links": [
+        {
+          "name": "Tableau",
+          "href": "skills.html#tableau"
+        },
+        {
+          "name": "Choropleth Map",
+          "href": "skills.html#choropleth-map"
+        },
+        {
+          "name": "Trend Line",
+          "href": "skills.html#trend-line"
+        },
+        {
+          "name": "Python Prep",
+          "href": "skills.html#python-prep"
+        }
+      ]
+    }
   },
   {
     "id": "grammy-website-analytics",
@@ -554,7 +1176,33 @@
       "ai-automation"
     ],
     "file": "case-study-grammy-website-analytics.html",
-    "source": "https://github.com/brandonduplantier-juice/python-portfolio/tree/main/Grammys%20-%20Website%20Analytics%20Project"
+    "source": "https://github.com/brandonduplantier-juice/python-portfolio/tree/main/Grammys%20-%20Website%20Analytics%20Project",
+    "presentation": {
+      "name": "Grammy website analytics",
+      "industry": "Media",
+      "kind": "Coursework",
+      "status": "Coursework",
+      "question": "How do patterns in a music-industry dataset translate into a readable chart?",
+      "result": "An exploratory notebook documents cleaning, plotting and interpretation.",
+      "skill_links": [
+        {
+          "name": "Python",
+          "href": "skills.html#python"
+        },
+        {
+          "name": "Pandas",
+          "href": "skills.html#pandas"
+        },
+        {
+          "name": "Matplotlib",
+          "href": "skills.html#matplotlib"
+        },
+        {
+          "name": "Jupyter",
+          "href": "skills.html#jupyter"
+        }
+      ]
+    }
   },
   {
     "id": "python-livelab-exercises",
@@ -572,7 +1220,29 @@
       "ai-automation"
     ],
     "file": "case-study-python-livelab-exercises.html",
-    "source": "https://github.com/brandonduplantier-juice/python-portfolio/tree/main/LiveLab"
+    "source": "https://github.com/brandonduplantier-juice/python-portfolio/tree/main/LiveLab",
+    "presentation": {
+      "name": "Python LiveLab",
+      "industry": "Education",
+      "kind": "Coursework",
+      "status": "Coursework",
+      "question": "How can everyday data problems build repeatable analysis skills?",
+      "result": "Practice notebooks document data cleaning and transformations.",
+      "skill_links": [
+        {
+          "name": "Python",
+          "href": "skills.html#python"
+        },
+        {
+          "name": "Data Wrangling",
+          "href": "skills.html#data-wrangling"
+        },
+        {
+          "name": "Jupyter",
+          "href": "skills.html#jupyter"
+        }
+      ]
+    }
   },
   {
     "id": "skillbuilder-series",
@@ -591,7 +1261,33 @@
       "ai-automation"
     ],
     "file": "case-study-skillbuilder-series.html",
-    "source": "https://github.com/brandonduplantier-juice/python-portfolio/tree/main/SkillBuilder-01"
+    "source": "https://github.com/brandonduplantier-juice/python-portfolio/tree/main/SkillBuilder-01",
+    "presentation": {
+      "name": "SkillBuilder series",
+      "industry": "Education",
+      "kind": "Coursework",
+      "status": "Coursework",
+      "question": "Which skills connect basic cleaning to statistical analysis?",
+      "result": "Nine coursework units trace a progression through sales, retail and mobility data.",
+      "skill_links": [
+        {
+          "name": "Python",
+          "href": "skills.html#python"
+        },
+        {
+          "name": "Pandas",
+          "href": "skills.html#pandas"
+        },
+        {
+          "name": "NumPy",
+          "href": "skills.html#numpy"
+        },
+        {
+          "name": "Seaborn",
+          "href": "skills.html#seaborn"
+        }
+      ]
+    }
   },
   {
     "id": "omega",
@@ -621,7 +1317,33 @@
       "Adapters, task store and briefing"
     ],
     "validation": "Module structure and version0.5.0 were inspected locally. Historical reports contain broader claims, but this case does not treat them as proof of current unattended reliability.",
-    "status": "Private development framework. No uptime, autonomous completion rate or performance advantage is asserted."
+    "status": "Private development framework. No uptime, autonomous completion rate or performance advantage is asserted.",
+    "presentation": {
+      "name": "Omega",
+      "industry": "Developer tools",
+      "kind": "Software product",
+      "status": "Private development",
+      "question": "How can planning, resource limits and task state work together on one machine?",
+      "result": "I directed development of a local Python framework that separates policy, routing and execution.",
+      "skill_links": [
+        {
+          "name": "Python",
+          "href": "skills.html#python"
+        },
+        {
+          "name": "SQLite",
+          "href": "skills.html#sqlite"
+        },
+        {
+          "name": "Workflow Design",
+          "href": "skills.html#workflow-design"
+        },
+        {
+          "name": "AI-Assisted Development",
+          "href": "skills.html#ai-assisted-development"
+        }
+      ]
+    }
   },
   {
     "id": "new-normal",
@@ -651,7 +1373,33 @@
       "Reviewable history and backup"
     ],
     "validation": "Existing private README records Android 14/15/16 CI/emulator acceptance for source/signing, upgrade and recovery. The separate reminder engineering record reports nine browser preference/validation/accessibility cases and eleven native phase executions, with native delivery, pause/remove, reboot/time-zone behavior and unchanged administration history checked. These are dated project records, not checks rerun for this portfolio. Physical Samsung/OEM and overnight behavior, real external services, beta users and independent professional certification remain unperformed.",
-    "status": "Implemented private-beta recording and reminder workflows. No laboratory interpretation, dose recommendation, organ-rejection prediction, medical decision-making or clinical validation is claimed."
+    "status": "Implemented private-beta recording and reminder workflows. No laboratory interpretation, dose recommendation, organ-rejection prediction, medical decision-making or clinical validation is claimed.",
+    "presentation": {
+      "name": "New Normal",
+      "industry": "Personal health",
+      "kind": "Mobile application",
+      "status": "Private Android beta",
+      "question": "Keeping food, training, lab history and routine reminders together takes careful record handling.",
+      "result": "The private Android beta has recorded emulator checks for upgrades and recovery.",
+      "skill_links": [
+        {
+          "name": "Android",
+          "href": "skills.html#android"
+        },
+        {
+          "name": "Data Validation",
+          "href": "skills.html#data-validation"
+        },
+        {
+          "name": "Software Testing",
+          "href": "skills.html#software-testing"
+        },
+        {
+          "name": "Documentation",
+          "href": "skills.html#documentation"
+        }
+      ]
+    }
   },
   {
     "id": "warframe-research",
@@ -682,7 +1430,33 @@
       "Comparisons and validation report"
     ],
     "validation": "Recorded validation report dated December2:301 original-suite tests and3918 configuration tests, plus7976 subtests; real-game tests0. These are existing report values, not tests rerun by this portfolio task.",
-    "status": "Private unofficial fan research. Code checks do not establish game parity or a level-cap clear."
+    "status": "Private unofficial fan research. Code checks do not establish game parity or a level-cap clear.",
+    "presentation": {
+      "name": "Warframe build research",
+      "industry": "Games",
+      "kind": "Research",
+      "status": "Simulation",
+      "question": "Build choices need comparisons under explicit model assumptions.",
+      "result": "Simulation outputs are documented separately from observed in-game behavior.",
+      "skill_links": [
+        {
+          "name": "Python",
+          "href": "skills.html#python"
+        },
+        {
+          "name": "Simulation",
+          "href": "skills.html#simulation"
+        },
+        {
+          "name": "Automated Testing",
+          "href": "skills.html#automated-testing"
+        },
+        {
+          "name": "Data Provenance",
+          "href": "skills.html#data-provenance"
+        }
+      ]
+    }
   },
   {
     "id": "controller-software",
@@ -711,7 +1485,33 @@
       "Windows output and diagnostics"
     ],
     "validation": "README records365 passing tests for the November30 baseline. Physical hardware behavior and measured hardware latency are explicitly unverified; in-memory benchmarks are not device latency.",
-    "status": "Private Founder Edition, software-only development. Hardware work suspended; no game-policy approval or universal compatibility claimed."
+    "status": "Private Founder Edition, software-only development. Hardware work suspended; no game-policy approval or universal compatibility claimed.",
+    "presentation": {
+      "name": "Left-handed controller",
+      "industry": "Accessibility",
+      "kind": "Software product",
+      "status": "Software-only development",
+      "question": "Left-handed input needs a predictable path from calibration to remapping.",
+      "result": "The Windows software baseline recorded 365 passing tests. Physical hardware remains unverified.",
+      "skill_links": [
+        {
+          "name": ".NET / WPF",
+          "href": "skills.html#net-wpf"
+        },
+        {
+          "name": "Requirements",
+          "href": "skills.html#requirements"
+        },
+        {
+          "name": "Software Testing",
+          "href": "skills.html#software-testing"
+        },
+        {
+          "name": "Documentation",
+          "href": "skills.html#documentation"
+        }
+      ]
+    }
   },
   {
     "id": "amazon-sourcing",
@@ -741,7 +1541,33 @@
       "Human decision and feedback"
     ],
     "validation": "README and validator/schema artifacts were inspected. No verified profit, live automation deployment, purchase execution or Make/Zapier proficiency is inferred from the proposed stack.",
-    "status": "Private research/MVP. No scraping, automatic buying or guaranteed profitability."
+    "status": "Private research/MVP. No scraping, automatic buying or guaranteed profitability.",
+    "presentation": {
+      "name": "Amazon sourcing intelligence",
+      "industry": "Retail",
+      "kind": "Software product",
+      "status": "Private prototype",
+      "question": "Sourcing decisions need a consistent way to review candidate products.",
+      "result": "The MVP documents a review workflow and the limits of its data.",
+      "skill_links": [
+        {
+          "name": "Python",
+          "href": "skills.html#python"
+        },
+        {
+          "name": "Data Validation",
+          "href": "skills.html#data-validation"
+        },
+        {
+          "name": "Workflow Design",
+          "href": "skills.html#workflow-design"
+        },
+        {
+          "name": "Documentation",
+          "href": "skills.html#documentation"
+        }
+      ]
+    }
   },
   {
     "id": "funding-workflows",
@@ -770,7 +1596,33 @@
       "Owner-approved action and outcome log"
     ],
     "validation": "Existing dated correspondence and workflow records establish preparation and tracking activity. No funding award, investor commitment or revenue outcome is claimed.",
-    "status": "Active business operations work. Private plans, contacts, application answers and financial data are excluded."
+    "status": "Active business operations work. Private plans, contacts, application answers and financial data are excluded.",
+    "presentation": {
+      "name": "Funding operations",
+      "industry": "Business operations",
+      "kind": "Operations",
+      "status": "Documented workflow",
+      "question": "Which opportunities are actionable and which need a decision?",
+      "result": "A documented workflow tracks evidence, eligibility and handoffs.",
+      "skill_links": [
+        {
+          "name": "Research",
+          "href": "skills.html#research"
+        },
+        {
+          "name": "Documentation",
+          "href": "skills.html#documentation"
+        },
+        {
+          "name": "Workflow Design",
+          "href": "skills.html#workflow-design"
+        },
+        {
+          "name": "Data Quality",
+          "href": "skills.html#data-quality"
+        }
+      ]
+    }
   },
   {
     "id": "financial-tracking",
@@ -797,7 +1649,25 @@
       "Reviewable summaries"
     ],
     "validation": "The private README records local/PostgreSQL tests and a synthetic desktop/mobile journey. That is existing recorded evidence, not a test rerun in this audit. No household amounts, credentials or real records are used in the public example.",
-    "status": "Private household application with documented deployment. No public signup, automated trading, bank connection or guarantee of free-tier availability."
+    "status": "Private household application with documented deployment. No public signup, automated trading, bank connection or guarantee of free-tier availability.",
+    "presentation": {
+      "name": "Financial tracking",
+      "industry": "Business operations",
+      "kind": "Software product",
+      "status": "Private development",
+      "question": "Imported records need duplicate checks before they enter reports.",
+      "result": "A Django and PostgreSQL workflow has recorded local and synthetic journey tests.",
+      "skill_links": [
+        {
+          "name": "Data Quality",
+          "href": "skills.html#data-quality"
+        },
+        {
+          "name": "Documentation",
+          "href": "skills.html#documentation"
+        }
+      ]
+    }
   },
   {
     "id": "fame",
@@ -825,6 +1695,28 @@
       "Community commands and audit records"
     ],
     "validation": "README describes test and migration commands. Passing local tests alone do not establish Discord deployment; no new test count or deployed user scale is claimed.",
-    "status": "Private release-candidate project; source, community identities and private records withheld."
+    "status": "Private release-candidate project; source, community identities and private records withheld.",
+    "presentation": {
+      "name": "Community workflow automation",
+      "industry": "Community",
+      "kind": "Software product",
+      "status": "Private release candidate",
+      "question": "Community tasks need repeatable commands and reviewable records.",
+      "result": "A private Python project separates module scope, persistence and audit records.",
+      "skill_links": [
+        {
+          "name": "Python",
+          "href": "skills.html#python"
+        },
+        {
+          "name": "Workflow Design",
+          "href": "skills.html#workflow-design"
+        },
+        {
+          "name": "AI-Assisted Development",
+          "href": "skills.html#ai-assisted-development"
+        }
+      ]
+    }
   }
 ]

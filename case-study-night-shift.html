@@ -1,282 +1,192 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width,initial-scale=1" name="viewport"/>
-  <title>
-   Night Shift (working title): Co-op Physics Comedy Game | Brandon Duplantier
-  </title>
-  <link href="evidence.css" rel="stylesheet"/>
- </head>
- <body>
-  <main>
-   <nav aria-label="Portfolio navigation">
-    <a href="index.html">
-     Portfolio
-    </a>
-    <a href="skills.html">
-     Skills and evidence
-    </a>
-    <a href="qualifications.html">
-     Education and training
-    </a>
-    <a href="mailto:brandon.duplantier@gmail.com">
-     Contact
-    </a>
-   </nav>
-   <p class="eyebrow">
-    Evidence case study
-   </p>
-   <h1>
-    Night Shift (working title): Co-op Physics Comedy Game
-   </h1>
-   <p class="note">
-    See the preserved project write-up and linked source for recorded status. External deployment and current runtime behavior are not independently guaranteed by this page.
-   </p>
-   <nav aria-label="Case study contents">
-    <a href="#section-0">
-     Executive summary
-    </a>
-    <a href="#section-1">
-     Problem being solved
-    </a>
-    <a href="#section-2">
-     Project objectives
-    </a>
-    <a href="#section-3">
-     My responsibilities and contributions
-    </a>
-    <a href="#section-4">
-     Technologies used
-    </a>
-    <a href="#section-5">
-     System architecture
-    </a>
-    <a href="#section-6">
-     Implementation approach
-    </a>
-    <a href="#section-7">
-     Challenges and solutions
-    </a>
-    <a href="#section-8">
-     Verified testing and validation
-    </a>
-    <a href="#section-9">
-     Performance metrics and evidence limits
-    </a>
-    <a href="#section-10">
-     Demonstration and diagrams
-    </a>
-    <a href="#section-11">
-     Relevant professional skills
-    </a>
-    <a href="#section-12">
-     Source and demonstration links
-    </a>
-    <a href="#section-13">
-     Current project status
-    </a>
-    <a href="#section-14">
-     Proposed future development
-    </a>
-    <a href="#section-15">
-     AI-assisted development disclosure
-    </a>
-   </nav>
-   <section id="section-0">
-    <h2>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Night Shift (working title): Co-op Physics Comedy Game | Brandon Duplantier</title>
+<meta name="description" content="Two players grabbing the same exhibit need one consistent outcome. A playable co-op museum game tested host authority under simulated network delay.">
+<meta name="theme-color" content="#141719">
+<link rel="icon" href="studio/mark.svg">
+<script src="studio/theme.js"></script>
+<link rel="stylesheet" href="studio/site.css">
+<script defer src="studio/site.js"></script></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+<div class="frame mast-inner"><a class="brand" href="index.html" aria-label="Brandon Duplantier home"><img class="brand-symbol" src="studio/mark.svg" width="35" height="35" alt=""><span>Brandon Duplantier</span></a><button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" hidden>Menu</button>
+<nav id="main-nav" aria-label="Main navigation"><a href="work.html" aria-current="page">Work</a><a href="index.html#capabilities">Capabilities</a><a href="lab.html">Interface Lab</a><a href="about.html">About</a></nav>
+<div class="mast-end"><button class="theme" type="button" aria-label="Switch to light theme" title="Switch theme" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg></button><a class="contact-nav" href="mailto:brandon.duplantier@gmail.com">Contact <span aria-hidden="true">↗</span></a></div></div></header>
+<main id="main" tabindex="-1">
+<header class="frame page-head"><a class="crumb" href="work.html">← Project archive</a>
+<p class="eyeline">Games <span>/</span> Software product</p>
+<h1>Night Shift (working title): Co-op Physics Comedy Game</h1>
+<p>Two players grabbing the same exhibit need one consistent outcome.</p>
+<div class="skills"><a class="skill" href="skills.html#unity-6">Unity 6</a><a class="skill" href="skills.html#c">C#</a><a class="skill" href="skills.html#netcode">Netcode</a><a class="skill" href="skills.html#python">Python</a><a class="skill" href="skills.html#blender">Blender</a><a class="skill" href="skills.html#automated-testing">Automated Testing</a></div></header>
+<div class="frame case-lead">
+<figure class="project-art night"><img src="studio/night-shift.webp" width="1200" height="675" loading="lazy" alt="In-game museum hall from the Night Shift prototype"><figcaption>In-game capture</figcaption></figure>
+<div class="outcome">
+<p class="eyeline">PROJECT OUTCOME</p>
+<h2>A playable co-op museum game tested host authority under simulated network delay.</h2>
+<p>Playable prototype</p></div></div>
+<div class="frame case-layout">
+<aside>
+<nav class="chapter-links" aria-label="Case study contents"><a href="#section-0">Overview</a><a href="#section-3">My contribution</a><a href="#section-8">Validation</a><a href="#field-notes">Field notes</a><a href="#technical">Engineering details</a></nav></aside>
+<div class="reading">
+<section id="section-0">
+<h2>
      Executive summary
     </h2>
-    <p>
+<p>
      A cooperative 3 D comedy game where players are night staff at a haunted museum, rebuilding exhibits before the morning inspection while things go wrong around them. Designed for 1 to 6 players. Built in Unity 6 with C#, with Python and PowerShell tooling and a scripted Blender pipeline for 3 D assets. One full round is playable from start to finish. In multiplayer, the host decides outcomes, so when two players grab the same object at once exactly one wins. That was tested with two copies of the game running against each other under added network delay. Disruptive events come from a seeded system, so the same seed replays the same sequence and bugs can be reproduced. As of Nov 19, 2026: 145 automated tests passing locally (72 logic, 73 in-game), about 45,000 lines of C#. Newer work is still in testing. I directed design, quality gates, and releases, with an AI coding assistant writing most of the code. Windows only so far. Unlaunched. Code is private.
     </p>
-   </section>
-   <section id="section-1">
-    <h2>
-     Problem being solved
-    </h2>
-    <p>
-     The project addresses the question described in the existing project summary and source artifacts below.
-    </p>
-   </section>
-   <section id="section-2">
-    <h2>
-     Project objectives
-    </h2>
-    <p>
-     Produce reviewable outputs, preserve source traceability and document the limits of the implementation.
-    </p>
-   </section>
-   <section id="section-3">
-    <h2>
+</section>
+<section id="section-3">
+<h2>
      My responsibilities and contributions
     </h2>
-    <p>
+<p>
      Independent owner-directed work: requirements, decisions, review and validation are described in the project record. AI coding assistance is disclosed where documented; repository artifacts alone do not establish unaided proficiency in every implementation language.
     </p>
-   </section>
-   <section id="section-4">
-    <h2>
-     Technologies used
-    </h2>
-    <div class="skills">
-     <a href="skills.html#unity-6">
-      Unity 6
-     </a>
-     <a href="skills.html#c">
-      C#
-     </a>
-     <a href="skills.html#netcode">
-      Netcode
-     </a>
-     <a href="skills.html#python">
-      Python
-     </a>
-     <a href="skills.html#blender">
-      Blender
-     </a>
-     <a href="skills.html#automated-testing">
-      Automated Testing
-     </a>
-    </div>
-   </section>
-   <section id="section-5">
-    <h2>
-     System architecture
-    </h2>
-    <svg aria-label="Documented input → Analysis or application workflow → Reviewable output" role="img" viewbox="0 0 960 170">
-     <title>
-      Documented input → Analysis or application workflow → Reviewable output
-     </title>
-     <rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="10" y="35">
-     </rect>
-     <text fill="#141c24" font-size="15" text-anchor="middle" x="157" y="70">
-      Documented input
-     </text>
-     <text font-size="23" x="310" y="90">
-      →
-     </text>
-     <rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="330" y="35">
-     </rect>
-     <text fill="#141c24" font-size="15" text-anchor="middle" x="477" y="70">
-      Analysis or application workflow
-     </text>
-     <text font-size="23" x="630" y="90">
-      →
-     </text>
-     <rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="650" y="35">
-     </rect>
-     <text fill="#141c24" font-size="15" text-anchor="middle" x="797" y="70">
-      Reviewable output
-     </text>
-    </svg>
-   </section>
-   <section id="section-6">
-    <h2>
-     Implementation approach
-    </h2>
-    <p>
-     A cooperative 3 D comedy game where players are night staff at a haunted museum, rebuilding exhibits before the morning inspection while things go wrong around them. Designed for 1 to 6 players. Built in Unity 6 with C#, with Python and PowerShell tooling and a scripted Blender pipeline for 3 D assets. One full round is playable from start to finish. In multiplayer, the host decides outcomes, so when two players grab the same object at once exactly one wins. That was tested with two copies of the game running against each other under added network delay. Disruptive events come from a seeded system, so the same seed replays the same sequence and bugs can be reproduced. As of Nov 19, 2026: 145 automated tests passing locally (72 logic, 73 in-game), about 45,000 lines of C#. Newer work is still in testing. I directed design, quality gates, and releases, with an AI coding assistant writing most of the code. Windows only so far. Unlaunched. Code is private. The linked artifacts show the implementation scope; missing details are not inferred.
-    </p>
-   </section>
-   <section id="section-7">
-    <h2>
-     Challenges and solutions
-    </h2>
-    <p>
-     The record emphasizes traceable inputs, reproducible decisions and honest separation of modeled or tested behavior from real-world outcomes. Project-specific examples remain in the full write-up or linked artifacts.
-    </p>
-   </section>
-   <section id="section-8">
-    <h2>
+</section>
+<section id="section-8">
+<h2>
      Verified testing and validation
     </h2>
-    <p>
-     Validation evidence is limited to the existing project artifacts and full write-up below. No fresh project test suite was run during this portfolio content audit.
-    </p>
-   </section>
-   <section id="section-9">
-    <h2>
-     Performance metrics and evidence limits
+<p>A playable co-op museum game tested host authority under simulated network delay. Supporting evidence is in the detailed project record.</p>
+</section>
+<details class="appendix" id="technical"><summary>Engineering details and sources</summary>
+<section id="section-1">
+<h2>
+     Problem being solved
     </h2>
-    <p>
-     Only metrics explicitly identified in the validation section or preserved dated write-up are reported. No additional performance improvement, user adoption or business outcome is claimed.
+<p>Two players grabbing the same exhibit need one consistent outcome.</p>
+</section>
+<section id="section-2">
+<h2>
+     Project objectives
+    </h2>
+<p>
+     Produce reviewable outputs, preserve source traceability and document the limits of the implementation.
     </p>
-   </section>
-   <section id="section-10">
-    <h2>
+</section>
+<section id="section-4">
+<h2>
+     Technologies used
+    </h2>
+<div class="skills">
+<a href="skills.html#unity-6">
+      Unity 6
+     </a>
+<a href="skills.html#c">
+      C#
+     </a>
+<a href="skills.html#netcode">
+      Netcode
+     </a>
+<a href="skills.html#python">
+      Python
+     </a>
+<a href="skills.html#blender">
+      Blender
+     </a>
+<a href="skills.html#automated-testing">
+      Automated Testing
+     </a>
+</div>
+</section>
+<section id="section-5">
+<h2>System architecture</h2><ol class="steps"><li>Player action</li><li>Host authority</li><li>Shared outcome</li></ol></section>
+<section id="section-6">
+<h2>
+     Implementation approach
+    </h2>
+<p>
+     A cooperative 3 D comedy game where players are night staff at a haunted museum, rebuilding exhibits before the morning inspection while things go wrong around them. Designed for 1 to 6 players. Built in Unity 6 with C#, with Python and PowerShell tooling and a scripted Blender pipeline for 3 D assets. One full round is playable from start to finish. In multiplayer, the host decides outcomes, so when two players grab the same object at once exactly one wins. That was tested with two copies of the game running against each other under added network delay. Disruptive events come from a seeded system, so the same seed replays the same sequence and bugs can be reproduced. As of Nov 19, 2026: 145 automated tests passing locally (72 logic, 73 in-game), about 45,000 lines of C#. Newer work is still in testing. I directed design, quality gates, and releases, with an AI coding assistant writing most of the code. Windows only so far. Unlaunched. Code is private. The linked artifacts show the implementation scope; missing details are not inferred.
+    </p>
+</section>
+<section id="section-7">
+<h2>
+     Challenges and solutions
+    </h2>
+<p>
+     The record emphasizes traceable inputs, reproducible decisions and honest separation of modeled or tested behavior from real-world outcomes. Project-specific examples remain in the full write-up or linked artifacts.
+    </p>
+</section>
+<section id="section-10">
+<h2>
      Demonstration and diagrams
     </h2>
-    <p>
+<p>
      The architecture diagram above is an explanatory schematic, not proof of a deployed system. Existing demonstrations and screenshots remain in the preserved write-up or linked public artifacts.
     </p>
-   </section>
-   <section id="section-11">
-    <h2>
+</section>
+<section id="section-11">
+<h2>
      Relevant professional skills
     </h2>
-    <p>
+<p>
      Software engineering · Software quality assurance
     </p>
-   </section>
-   <section id="section-12">
-    <h2>
+</section>
+<section id="section-12">
+<h2>
      Source and demonstration links
     </h2>
-    <p>
+<p>
      Private source is withheld. The sanitized summary and preserved project write-up provide the public evidence.
     </p>
-   </section>
-   <section id="section-13">
-    <h2>
+</section></details>
+<details class="appendix" id="scope"><summary>Scope, limitations and AI assistance</summary>
+<section id="section-9">
+<h2>
+     Performance metrics and evidence limits
+    </h2>
+<p>
+     Only metrics explicitly identified in the validation section or preserved dated write-up are reported. No additional performance improvement, user adoption or business outcome is claimed.
+    </p>
+</section>
+<section id="section-13">
+<h2>
      Current project status
     </h2>
-    <p>
-     See the preserved project write-up and linked source for recorded status. External deployment and current runtime behavior are not independently guaranteed by this page.
-    </p>
-   </section>
-   <section id="section-14">
-    <h2>
+<p>Playable prototype.</p>
+</section>
+<section id="section-14">
+<h2>
      Proposed future development
     </h2>
-    <p>
+<p>
      Proposed next steps: keep validation evidence current, resolve the specific limitations in the project record and document user or runtime checks before claiming broader completion. These are proposed directions, not completed features.
     </p>
-   </section>
-   <section id="section-15">
-    <h2>
+</section>
+<section id="section-15">
+<h2>
      AI-assisted development disclosure
     </h2>
-    <p>
+<p>
      AI assistance is part of the documented development workflow. Requirements, review and validation work are distinguished from unaided coding proficiency. No automated test count is a substitute for independent clinical, security, hardware or real-world validation.
     </p>
-   </section>
-   <section class="preserved-writeup">
-    <h2>
-     Preserved detailed project write-up
-    </h2>
-    <a class="back" href="index.html">
-     ← Back to portfolio
-    </a>
-    <p class="label">
+</section></details>
+<section class="preserved-writeup" id="field-notes">
+
+
+<p class="label">
      Project Write-up - In Development - Game
     </p>
-    <h2>
+<h2>
      Night Shift: Co-op
      <em>
       Physics Comedy
      </em>
-    </h2>
-    <hr/>
-    <p class="sub">
+</h2>
+<hr/>
+<p class="sub">
      A cooperative game about the night staff at a haunted museum. Working title. Pre-alpha, unlaunched. Started November 17, 2026.
     </p>
-    <div class="note">
-     <div class="h">
+<div class="note">
+<div class="h">
       How to read the status labels
      </div>
-     <p>
-      <strong>
+<p>
+<strong>
        Built
       </strong>
       means the code exists.
@@ -297,282 +207,280 @@
       </strong>
       means designed but not built or not switched on.
      </p>
-    </div>
-    <h2>
+</div>
+<h2>
      What it is
     </h2>
-    <hr/>
-    <p>
+<hr/>
+<p>
      A cooperative 3 D comedy game, working title Night Shift. Players are the night staff at a haunted museum. They have to repair and rebuild damaged exhibits before the morning inspection while supernatural events get in the way.
     </p>
-    <p>
+<p>
      It is designed for 1 to 6 players. The idea is that players physically depend on each other, for example by carrying heavy objects together, and that problems are funny and recoverable instead of punishing.
     </p>
-    <p>
+<p>
      It is pre-alpha and unlaunched. The first commit was November 17, 2026. Only a Windows build exists and it has not been released to anyone.
     </p>
-    <figure>
-     <img alt="A staff character holding a dinosaur bone above a work table, with on-screen controller prompts" loading="lazy" src="img/night-shift-carry.jpg"/>
-     <figcaption>
+<figure>
+<img alt="A staff character holding a dinosaur bone above a work table, with on-screen controller prompts" loading="lazy" src="img/night-shift-carry.jpg"/>
+<figcaption>
       Carrying a piece to the exhibit. The prompts change with the input device: this frame shows a controller. Cropped screenshot from a local development build.
      </figcaption>
-    </figure>
-    <div class="kpis">
-     <div class="kpi">
-      <div class="n">
+</figure>
+<div class="kpis">
+<div class="kpi">
+<div class="n">
        145
       </div>
-      <div class="l">
+<div class="l">
        Automated tests passing locally, Nov 19, 2026
       </div>
-     </div>
-     <div class="kpi">
-      <div class="n">
+</div>
+<div class="kpi">
+<div class="n">
        ~45,400
       </div>
-      <div class="l">
+<div class="l">
        Lines of C# game code
       </div>
-     </div>
-     <div class="kpi">
-      <div class="n">
+</div>
+<div class="kpi">
+<div class="n">
        162
       </div>
-      <div class="l">
+<div class="l">
        Test methods in the project
       </div>
-     </div>
-     <div class="kpi">
-      <div class="n">
+</div>
+<div class="kpi">
+<div class="n">
        2
       </div>
-      <div class="l">
+<div class="l">
        Players verified together, on local test runs
       </div>
-     </div>
-    </div>
-    <p>
+</div>
+</div>
+<p>
      Test count: 72 logic tests plus 73 tests that run inside real game scenes. That full run is from Nov 19, 2026. Newer work on the current branch is still in testing and includes failing runs, so I am not claiming a full pass for the latest code.
     </p>
-    <h2>
+<h2>
      What is built, tested, and still planned
     </h2>
-    <hr/>
-    <table class="wide">
-     <thead>
-      <tr>
-       <th>
+<hr/>
+<table class="wide">
+<thead>
+<tr>
+<th>
         Area
        </th>
-       <th>
+<th>
         Status
        </th>
-      </tr>
-     </thead>
-     <tbody>
-      <tr>
-       <td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
         Third-person movement and camera, with controller and keyboard and mouse support and remappable controls
        </td>
-       <td>
+<td>
         Built, tested locally
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         Grabbing, rotating, throwing, and placing physics objects, with snap-into-place assembly
        </td>
-       <td>
+<td>
         Built, tested locally
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         Two players carrying a heavy object together, with an assist so a solo player is never blocked
        </td>
-       <td>
+<td>
         Built, tested locally
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         One complete round: clock in, work orders, rebuild a 15-piece exhibit, timed inspection, grade, reset for the next round
        </td>
-       <td>
+<td>
         Built, tested locally
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         Disruptive supernatural events with ways to counter and recover from them
        </td>
-       <td>
+<td>
         Built, tested locally
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         Accessibility options for camera shake and reduced motion
        </td>
-       <td>
+<td>
         Built, tested locally
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         Two-player networked play, with the host deciding outcomes
        </td>
-       <td>
+<td>
         Built, tested locally with two copies of the game and added network delay
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         A larger multi-room level and new mission types
        </td>
-       <td>
+<td>
         Built, not fully verified. Recent test runs include failures
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         3 to 6 players, online services, matchmaking
        </td>
-       <td>
+<td>
         Planned. Not tested
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         More content, long-term progression, final character design, release
        </td>
-       <td>
+<td>
         Planned
        </td>
-      </tr>
-     </tbody>
-    </table>
-    <figure>
-     <img alt="A partly rebuilt dinosaur skeleton on a display stand in a dark museum hall" loading="lazy" src="img/night-shift-exhibit.jpg"/>
-     <figcaption>
+</tr>
+</tbody>
+</table>
+<figure>
+<img alt="A partly rebuilt dinosaur skeleton on a display stand in a dark museum hall" loading="lazy" src="img/night-shift-exhibit.jpg"/>
+<figcaption>
       The exhibit partway through a rebuild. Cropped screenshot from a local development build. The art is in early look-development and is not final.
      </figcaption>
-    </figure>
-    <h2>
+</figure>
+<h2>
      Engineering problems solved
     </h2>
-    <hr/>
-    <ul>
-     <li>
-      <strong>
+<hr/>
+<ul>
+<li>
+<strong>
        One winner when two players grab the same object.
       </strong>
       In multiplayer the host is the authority on what happened. When two players grab the same object at the same moment, exactly one wins, and late or duplicate messages are ignored safely. This was checked by running two copies of the game against each other with 60 milliseconds of added delay.
      </li>
-     <li>
-      <strong>
+<li>
+<strong>
        Carrying heavy objects together without jitter.
       </strong>
       Heavy objects need more than one player. A solo player gets an assist so they are never stuck, and a carry with too few players degrades gracefully instead of breaking.
      </li>
-     <li>
-      <strong>
+<li>
+<strong>
        Chaos that can be replayed.
       </strong>
       The disruptive events come from a seeded system, so the same seed replays the same sequence of decisions. That makes chaotic gameplay testable and makes bugs reproducible.
      </li>
-     <li>
-      <strong>
+<li>
+<strong>
        Failure that players can recover from.
       </strong>
       Lost or thrown objects return home, wrong placements are flagged and reversible, and running out of time gives a grade instead of leaving the round stuck.
      </li>
-     <li>
-      <strong>
+<li>
+<strong>
        Tooling that keeps "it compiled" from being reported as "it works".
       </strong>
       A custom test runner, a network log analyzer, and a record of lessons from past failures that is consulted before retrying a failed approach. A run that finds zero tests counts as a failure, not a pass.
      </li>
-    </ul>
-    <figure>
-     <img alt="A museum hall with a staff character, storage crates, a time clock, and a trolley" loading="lazy" src="img/night-shift-hall.jpg"/>
-     <figcaption>
+</ul>
+<figure>
+<img alt="A museum hall with a staff character, storage crates, a time clock, and a trolley" loading="lazy" src="img/night-shift-hall.jpg"/>
+<figcaption>
       Part of the hall: storage, the time clock, and a trolley for moving pieces. Cropped screenshot from a local development build.
      </figcaption>
-    </figure>
-    <h2>
+</figure>
+<h2>
      How the work is run
     </h2>
-    <hr/>
-    <ul>
-     <li>
+<hr/>
+<ul>
+<li>
       The roadmap is split into milestones. Each one has written pass criteria and needs named evidence before it counts as passed.
      </li>
-     <li>
+<li>
       There are two test suites: one for rules and logic, and one that runs inside real game scenes, including long repeated grab, carry, attach, and throw cycles.
      </li>
-     <li>
+<li>
       Networked play is tested by a scripted two-copy scenario and a script that analyzes the logs.
      </li>
-     <li>
+<li>
       Game, art, and audio work happen on separate branches and are merged through reviewed change requests.
      </li>
-     <li>
+<li>
       3 D assets are produced by scripted Blender pipelines so they can be rebuilt the same way each time.
      </li>
-    </ul>
-    <h2>
+</ul>
+<h2>
      Limits
     </h2>
-    <hr/>
-    <ul>
-     <li>
+<hr/>
+<ul>
+<li>
       Unlaunched. No public build, no store page, and no outside playtesting.
      </li>
-     <li>
+<li>
       Only two players have been verified together, on local test runs. 3 to 6 players is designed, not tested.
      </li>
-     <li>
+<li>
       There is no online service or matchmaking. Play is one player hosting and another joining.
      </li>
-     <li>
+<li>
       Windows only. No console work has been done.
      </li>
-     <li>
+<li>
       The art is in early look-development and the character design is not final.
      </li>
-     <li>
+<li>
       The full test pass is from Nov 19, 2026. Newer work includes failing runs.
      </li>
-     <li>
+<li>
       The automated checks on the shared build server do not run the game's tests, so every test figure here is a local run.
      </li>
-    </ul>
-    <h2>
+</ul>
+<h2>
      My role and how AI was used
     </h2>
-    <hr/>
-    <p>
+<hr/>
+<p>
      I am the owner and final decision maker on this project. I set the requirements, decided what to build and in what order, set the rules for testing and evidence, reviewed the results, and approved every release.
     </p>
-    <p>
+<p>
      The code was written by AI coding assistants working under my direction and review. I am describing that plainly because it is how the work was done. On the main line of development, 236 of 324 commits carry an AI coding assistant co-author line.
     </p>
-    <h2>
+<h2>
      Stack
     </h2>
-    <hr/>
-    <p>
+<hr/>
+<p>
      Unity 6 with the Universal Render Pipeline, C#, Unity Netcode for GameObjects, Unity Test Framework, Python and PowerShell tooling, Blender.
     </p>
-   </section>
-   <footer>
-    Brandon Duplantier ·
-    <a href="index.html#career-pathways">
-     Targeted resumes
-    </a>
-    · Evidence reviewed December 2, 2026. Private source and personal data are excluded.
-   </footer>
-  </main>
- </body>
-</html>
+</section>
+<section>
+<p class="eyeline">RELATED WORK</p>
+<div class="related"><a href="case-study-unphucked.html">UNPHUCKED</a><a href="case-study-warframe-research.html">Warframe build research</a></div></section></div></div></main>
+<footer class="foot">
+<div class="frame">
+<div><span class="eyeline">CONTACT</span>
+<h2>Let’s talk <em>work.</em></h2><a class="textlink" href="mailto:brandon.duplantier@gmail.com">brandon.duplantier@gmail.com ↗</a></div>
+<nav aria-label="Professional links"><a href="resume.pdf">Résumé (PDF)</a><a href="https://www.linkedin.com/in/charles-brandon-duplantier/">LinkedIn ↗</a><a href="https://github.com/brandonduplantier-juice">GitHub ↗</a><a href="qualifications.html">Education and training</a></nav></div></footer></body></html>

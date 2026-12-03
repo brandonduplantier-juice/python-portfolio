@@ -1,282 +1,220 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width,initial-scale=1" name="viewport"/>
-  <title>
-   UNPHUCKED: Money, Body, and Life App | Brandon Duplantier
-  </title>
-  <link href="evidence.css" rel="stylesheet"/>
- </head>
- <body>
-  <main>
-   <nav aria-label="Portfolio navigation">
-    <a href="index.html">
-     Portfolio
-    </a>
-    <a href="skills.html">
-     Skills and evidence
-    </a>
-    <a href="qualifications.html">
-     Education and training
-    </a>
-    <a href="mailto:brandon.duplantier@gmail.com">
-     Contact
-    </a>
-   </nav>
-   <p class="eyebrow">
-    Evidence case study
-   </p>
-   <h1>
-    UNPHUCKED: Money, Body, and Life App
-   </h1>
-   <p class="note">
-    See the preserved project write-up and linked source for recorded status. External deployment and current runtime behavior are not independently guaranteed by this page.
-   </p>
-   <nav aria-label="Case study contents">
-    <a href="#section-0">
-     Executive summary
-    </a>
-    <a href="#section-1">
-     Problem being solved
-    </a>
-    <a href="#section-2">
-     Project objectives
-    </a>
-    <a href="#section-3">
-     My responsibilities and contributions
-    </a>
-    <a href="#section-4">
-     Technologies used
-    </a>
-    <a href="#section-5">
-     System architecture
-    </a>
-    <a href="#section-6">
-     Implementation approach
-    </a>
-    <a href="#section-7">
-     Challenges and solutions
-    </a>
-    <a href="#section-8">
-     Verified testing and validation
-    </a>
-    <a href="#section-9">
-     Performance metrics and evidence limits
-    </a>
-    <a href="#section-10">
-     Demonstration and diagrams
-    </a>
-    <a href="#section-11">
-     Relevant professional skills
-    </a>
-    <a href="#section-12">
-     Source and demonstration links
-    </a>
-    <a href="#section-13">
-     Current project status
-    </a>
-    <a href="#section-14">
-     Proposed future development
-    </a>
-    <a href="#section-15">
-     AI-assisted development disclosure
-    </a>
-   </nav>
-   <section id="section-0">
-    <h2>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>UNPHUCKED: Money, Body, and Life App | Brandon Duplantier</title>
+<meta name="description" content="Bills, workouts and chores compete for attention across separate tools. I directed product and privacy requirements for a mobile planner with private Android builds.">
+<meta name="theme-color" content="#141719">
+<link rel="icon" href="studio/mark.svg">
+<script src="studio/theme.js"></script>
+<link rel="stylesheet" href="studio/site.css">
+<script defer src="studio/site.js"></script></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+<div class="frame mast-inner"><a class="brand" href="index.html" aria-label="Brandon Duplantier home"><img class="brand-symbol" src="studio/mark.svg" width="35" height="35" alt=""><span>Brandon Duplantier</span></a><button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" hidden>Menu</button>
+<nav id="main-nav" aria-label="Main navigation"><a href="work.html" aria-current="page">Work</a><a href="index.html#capabilities">Capabilities</a><a href="lab.html">Interface Lab</a><a href="about.html">About</a></nav>
+<div class="mast-end"><button class="theme" type="button" aria-label="Switch to light theme" title="Switch theme" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg></button><a class="contact-nav" href="mailto:brandon.duplantier@gmail.com">Contact <span aria-hidden="true">↗</span></a></div></div></header>
+<main id="main" tabindex="-1">
+<header class="frame page-head"><a class="crumb" href="work.html">← Project archive</a>
+<p class="eyeline">Personal productivity <span>/</span> Mobile application</p>
+<h1>UNPHUCKED: Money, Body, and Life App</h1>
+<p>Bills, workouts and chores compete for attention across separate tools.</p>
+<div class="skills"><a class="skill" href="skills.html#react-native">React Native</a><a class="skill" href="skills.html#typescript">TypeScript</a><a class="skill" href="skills.html#python">Python</a><a class="skill" href="skills.html#postgresql">PostgreSQL</a><a class="skill" href="skills.html#privacy-by-design">Privacy by Design</a><a class="skill" href="skills.html#automated-testing">Automated Testing</a></div></header>
+<div class="frame case-lead">
+<div class="outcome">
+<p class="eyeline">PROJECT OUTCOME</p>
+<h2>I directed product and privacy requirements for a mobile planner with private Android builds.</h2>
+<p>Private Android beta</p></div></div>
+<div class="frame case-layout">
+<aside>
+<nav class="chapter-links" aria-label="Case study contents"><a href="#section-0">Overview</a><a href="#section-3">My contribution</a><a href="#section-8">Validation</a><a href="#field-notes">Field notes</a><a href="#technical">Engineering details</a></nav></aside>
+<div class="reading">
+<section id="section-0">
+<h2>
      Executive summary
     </h2>
-    <p>
+<p>
      A phone app that takes the mental load out of money, health, and daily routines: one place for bills and budgets, workouts and food, and recurring chores, with a short list of what to do next. Built for people who are not comfortable with technology. Phone app in React Native (Expo) and TypeScript, server in Python with PostgreSQL. The design rule is that private financial and health records are encrypted on the user's phone so that the operator cannot read them. Moving every feature to that model is the current work, and it has not yet had an independent security review. Private Android beta builds exist with a built-in updater. On-phone verification is in progress and there is no iPhone build yet. As of Nov 19, 2026: 484 server tests and 281 phone tests passing, plus 20 tests of the phone talking to a live test server. Every status report separates built, tested, and verified on a device. I directed product, privacy requirements, and release approval, with AI coding assistants writing the code. Unlaunched. Code is private.
     </p>
-   </section>
-   <section id="section-1">
-    <h2>
-     Problem being solved
-    </h2>
-    <p>
-     The project addresses the question described in the existing project summary and source artifacts below.
-    </p>
-   </section>
-   <section id="section-2">
-    <h2>
-     Project objectives
-    </h2>
-    <p>
-     Produce reviewable outputs, preserve source traceability and document the limits of the implementation.
-    </p>
-   </section>
-   <section id="section-3">
-    <h2>
+</section>
+<section id="section-3">
+<h2>
      My responsibilities and contributions
     </h2>
-    <p>
+<p>
      Independent owner-directed work: requirements, decisions, review and validation are described in the project record. AI coding assistance is disclosed where documented; repository artifacts alone do not establish unaided proficiency in every implementation language.
     </p>
-   </section>
-   <section id="section-4">
-    <h2>
-     Technologies used
-    </h2>
-    <div class="skills">
-     <a href="skills.html#react-native">
-      React Native
-     </a>
-     <a href="skills.html#typescript">
-      TypeScript
-     </a>
-     <a href="skills.html#python">
-      Python
-     </a>
-     <a href="skills.html#postgresql">
-      PostgreSQL
-     </a>
-     <a href="skills.html#privacy-by-design">
-      Privacy by Design
-     </a>
-     <a href="skills.html#automated-testing">
-      Automated Testing
-     </a>
-    </div>
-   </section>
-   <section id="section-5">
-    <h2>
-     System architecture
-    </h2>
-    <svg aria-label="Documented input → Analysis or application workflow → Reviewable output" role="img" viewbox="0 0 960 170">
-     <title>
-      Documented input → Analysis or application workflow → Reviewable output
-     </title>
-     <rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="10" y="35">
-     </rect>
-     <text fill="#141c24" font-size="15" text-anchor="middle" x="157" y="70">
-      Documented input
-     </text>
-     <text font-size="23" x="310" y="90">
-      →
-     </text>
-     <rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="330" y="35">
-     </rect>
-     <text fill="#141c24" font-size="15" text-anchor="middle" x="477" y="70">
-      Analysis or application workflow
-     </text>
-     <text font-size="23" x="630" y="90">
-      →
-     </text>
-     <rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="650" y="35">
-     </rect>
-     <text fill="#141c24" font-size="15" text-anchor="middle" x="797" y="70">
-      Reviewable output
-     </text>
-    </svg>
-   </section>
-   <section id="section-6">
-    <h2>
-     Implementation approach
-    </h2>
-    <p>
-     A phone app that takes the mental load out of money, health, and daily routines: one place for bills and budgets, workouts and food, and recurring chores, with a short list of what to do next. Built for people who are not comfortable with technology. Phone app in React Native (Expo) and TypeScript, server in Python with PostgreSQL. The design rule is that private financial and health records are encrypted on the user's phone so that the operator cannot read them. Moving every feature to that model is the current work, and it has not yet had an independent security review. Private Android beta builds exist with a built-in updater. On-phone verification is in progress and there is no iPhone build yet. As of Nov 19, 2026: 484 server tests and 281 phone tests passing, plus 20 tests of the phone talking to a live test server. Every status report separates built, tested, and verified on a device. I directed product, privacy requirements, and release approval, with AI coding assistants writing the code. Unlaunched. Code is private. The linked artifacts show the implementation scope; missing details are not inferred.
-    </p>
-   </section>
-   <section id="section-7">
-    <h2>
-     Challenges and solutions
-    </h2>
-    <p>
-     The record emphasizes traceable inputs, reproducible decisions and honest separation of modeled or tested behavior from real-world outcomes. Project-specific examples remain in the full write-up or linked artifacts.
-    </p>
-   </section>
-   <section id="section-8">
-    <h2>
+</section>
+<section id="section-8">
+<h2>
      Verified testing and validation
     </h2>
-    <p>
-     Validation evidence is limited to the existing project artifacts and full write-up below. No fresh project test suite was run during this portfolio content audit.
-    </p>
-   </section>
-   <section id="section-9">
-    <h2>
-     Performance metrics and evidence limits
+<p>I directed product and privacy requirements for a mobile planner with private Android builds. Supporting evidence is in the detailed project record.</p>
+</section>
+<details class="appendix" id="technical"><summary>Engineering details and sources</summary>
+<section id="section-1">
+<h2>
+     Problem being solved
     </h2>
-    <p>
-     Only metrics explicitly identified in the validation section or preserved dated write-up are reported. No additional performance improvement, user adoption or business outcome is claimed.
+<p>Bills, workouts and chores compete for attention across separate tools.</p>
+</section>
+<section id="section-2">
+<h2>
+     Project objectives
+    </h2>
+<p>
+     Produce reviewable outputs, preserve source traceability and document the limits of the implementation.
     </p>
-   </section>
-   <section id="section-10">
-    <h2>
+</section>
+<section id="section-4">
+<h2>
+     Technologies used
+    </h2>
+<div class="skills">
+<a href="skills.html#react-native">
+      React Native
+     </a>
+<a href="skills.html#typescript">
+      TypeScript
+     </a>
+<a href="skills.html#python">
+      Python
+     </a>
+<a href="skills.html#postgresql">
+      PostgreSQL
+     </a>
+<a href="skills.html#privacy-by-design">
+      Privacy by Design
+     </a>
+<a href="skills.html#automated-testing">
+      Automated Testing
+     </a>
+</div>
+</section>
+<section id="section-5">
+<h2>
+     System architecture
+    </h2>
+<svg aria-label="Documented input → Analysis or application workflow → Reviewable output" role="img" viewbox="0 0 960 170">
+<title>
+      Documented input → Analysis or application workflow → Reviewable output
+     </title>
+<rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="10" y="35">
+</rect>
+<text fill="#141c24" font-size="15" text-anchor="middle" x="157" y="70">
+      Documented input
+     </text>
+<text font-size="23" x="310" y="90">
+      →
+     </text>
+<rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="330" y="35">
+</rect>
+<text fill="#141c24" font-size="15" text-anchor="middle" x="477" y="70">
+      Analysis or application workflow
+     </text>
+<text font-size="23" x="630" y="90">
+      →
+     </text>
+<rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="650" y="35">
+</rect>
+<text fill="#141c24" font-size="15" text-anchor="middle" x="797" y="70">
+      Reviewable output
+     </text>
+</svg>
+</section>
+<section id="section-6">
+<h2>
+     Implementation approach
+    </h2>
+<p>
+     A phone app that takes the mental load out of money, health, and daily routines: one place for bills and budgets, workouts and food, and recurring chores, with a short list of what to do next. Built for people who are not comfortable with technology. Phone app in React Native (Expo) and TypeScript, server in Python with PostgreSQL. The design rule is that private financial and health records are encrypted on the user's phone so that the operator cannot read them. Moving every feature to that model is the current work, and it has not yet had an independent security review. Private Android beta builds exist with a built-in updater. On-phone verification is in progress and there is no iPhone build yet. As of Nov 19, 2026: 484 server tests and 281 phone tests passing, plus 20 tests of the phone talking to a live test server. Every status report separates built, tested, and verified on a device. I directed product, privacy requirements, and release approval, with AI coding assistants writing the code. Unlaunched. Code is private. The linked artifacts show the implementation scope; missing details are not inferred.
+    </p>
+</section>
+<section id="section-7">
+<h2>
+     Challenges and solutions
+    </h2>
+<p>
+     The record emphasizes traceable inputs, reproducible decisions and honest separation of modeled or tested behavior from real-world outcomes. Project-specific examples remain in the full write-up or linked artifacts.
+    </p>
+</section>
+<section id="section-10">
+<h2>
      Demonstration and diagrams
     </h2>
-    <p>
+<p>
      The architecture diagram above is an explanatory schematic, not proof of a deployed system. Existing demonstrations and screenshots remain in the preserved write-up or linked public artifacts.
     </p>
-   </section>
-   <section id="section-11">
-    <h2>
+</section>
+<section id="section-11">
+<h2>
      Relevant professional skills
     </h2>
-    <p>
+<p>
      AI and automation · Software quality assurance · Software engineering
     </p>
-   </section>
-   <section id="section-12">
-    <h2>
+</section>
+<section id="section-12">
+<h2>
      Source and demonstration links
     </h2>
-    <p>
+<p>
      Private source is withheld. The sanitized summary and preserved project write-up provide the public evidence.
     </p>
-   </section>
-   <section id="section-13">
-    <h2>
+</section></details>
+<details class="appendix" id="scope"><summary>Scope, limitations and AI assistance</summary>
+<section id="section-9">
+<h2>
+     Performance metrics and evidence limits
+    </h2>
+<p>
+     Only metrics explicitly identified in the validation section or preserved dated write-up are reported. No additional performance improvement, user adoption or business outcome is claimed.
+    </p>
+</section>
+<section id="section-13">
+<h2>
      Current project status
     </h2>
-    <p>
-     See the preserved project write-up and linked source for recorded status. External deployment and current runtime behavior are not independently guaranteed by this page.
-    </p>
-   </section>
-   <section id="section-14">
-    <h2>
+<p>Private Android beta.</p>
+</section>
+<section id="section-14">
+<h2>
      Proposed future development
     </h2>
-    <p>
+<p>
      Proposed next steps: keep validation evidence current, resolve the specific limitations in the project record and document user or runtime checks before claiming broader completion. These are proposed directions, not completed features.
     </p>
-   </section>
-   <section id="section-15">
-    <h2>
+</section>
+<section id="section-15">
+<h2>
      AI-assisted development disclosure
     </h2>
-    <p>
+<p>
      AI assistance is part of the documented development workflow. Requirements, review and validation work are distinguished from unaided coding proficiency. No automated test count is a substitute for independent clinical, security, hardware or real-world validation.
     </p>
-   </section>
-   <section class="preserved-writeup">
-    <h2>
-     Preserved detailed project write-up
-    </h2>
-    <a class="back" href="index.html">
-     ← Back to portfolio
-    </a>
-    <p class="label">
+</section></details>
+<section class="preserved-writeup" id="field-notes">
+
+
+<p class="label">
      Project Write-up - In Development - Mobile App
     </p>
-    <h2>
+<h2>
      UNPHUCKED: Money, Body,
      <em>
       and Life
      </em>
-    </h2>
-    <hr/>
-    <p class="sub">
+</h2>
+<hr/>
+<p class="sub">
      A phone app that takes the mental load out of money, health, and daily routines. Unlaunched, in private beta development. Started November 2026.
     </p>
-    <div class="note">
-     <div class="h">
+<div class="note">
+<div class="h">
       How to read the status labels
      </div>
-     <p>
-      <strong>
+<p>
+<strong>
        Built
       </strong>
       means the code exists.
@@ -293,279 +231,277 @@
       </strong>
       means it was run on a physical device. Nothing on this page is claimed as verified on a phone unless it says so.
      </p>
-    </div>
-    <h2>
+</div>
+<h2>
      What it is
     </h2>
-    <hr/>
-    <p>
+<hr/>
+<p>
      UNPHUCKED is a phone app with the tagline "Less thinking. More living." It puts money, body, and daily life in one place: bills and budgets, workouts, water and food, and recurring routines, with a short list of what to do next.
     </p>
-    <p>
+<p>
      The goal is to remove mental load. It is built for people who are not comfortable with technology: large touch targets, short labels, one-tap actions, and no tutorial needed. It deliberately avoids engagement tricks, punishing streaks, and heavy notifications.
     </p>
-    <p>
+<p>
      It is unlaunched and in private beta development. It has only ever held made-up test data.
     </p>
-    <div class="kpis">
-     <div class="kpi">
-      <div class="n">
+<div class="kpis">
+<div class="kpi">
+<div class="n">
        484
       </div>
-      <div class="l">
+<div class="l">
        Server tests passing, Nov 18 to 19, 2026
       </div>
-     </div>
-     <div class="kpi">
-      <div class="n">
+</div>
+<div class="kpi">
+<div class="n">
        281
       </div>
-      <div class="l">
+<div class="l">
        Phone app tests passing, Nov 18 to 19, 2026
       </div>
-     </div>
-     <div class="kpi">
-      <div class="n">
+</div>
+<div class="kpi">
+<div class="n">
        20
       </div>
-      <div class="l">
+<div class="l">
        Tests of the phone talking to a live test server
       </div>
-     </div>
-     <div class="kpi">
-      <div class="n">
+</div>
+<div class="kpi">
+<div class="n">
        0
       </div>
-      <div class="l">
+<div class="l">
        Real users or real personal records
       </div>
-     </div>
-    </div>
-    <p>
+</div>
+</div>
+<p>
      These counts are from Nov 18 to 19, 2026. The server tests ran against both a lightweight test database and PostgreSQL. Work since then has been tested locally and I do not have a newer combined total recorded here.
     </p>
-    <h2>
+<h2>
      The privacy requirement
     </h2>
-    <hr/>
-    <p>
+<hr/>
+<p>
      The app asks people for the most private information they have: finances, bills, health, sleep, and menstrual-cycle records. My requirement is that I must not be able to read it. Private records are to be encrypted on the user's phone under keys the user controls, with no copy the operator, the hosting company, or the database can read, and no back door.
     </p>
-    <p>
+<p>
      This is the largest piece of work in the project and it is not finished. The encrypted on-phone storage exists and features are being moved onto it one area at a time, with the phone's results compared against the server's on made-up data before anything is switched over.
     </p>
-    <p>
+<p>
      I am not describing this as a finished guarantee. It has not had an independent security review, and no real personal data will be accepted until it has.
     </p>
-    <h2>
+<h2>
      What is built, tested, and still planned
     </h2>
-    <hr/>
-    <table class="wide">
-     <thead>
-      <tr>
-       <th>
+<hr/>
+<table class="wide">
+<thead>
+<tr>
+<th>
         Area
        </th>
-       <th>
+<th>
         Status
        </th>
-      </tr>
-     </thead>
-     <tbody>
-      <tr>
-       <td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
         Accounts: sign-up by approved email, email confirmation, password reset, sign out everywhere
        </td>
-       <td>
+<td>
         Built, tested, checked on the test server
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         Today, Money, Body, Life routines, and bills screens with a working server
        </td>
-       <td>
+<td>
         Built, tested, checked on the test server
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         Changes made offline are queued and sent safely when the phone reconnects
        </td>
-       <td>
+<td>
         Built, tested
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         In-app problem and crash reports, with an owner-only review screen
        </td>
-       <td>
+<td>
         Built, tested
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         Invitation-only beta with individual invitations
        </td>
-       <td>
+<td>
         Built, tested
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         Private Android test builds with a built-in updater
        </td>
-       <td>
+<td>
         Built. Builds exist. Not yet verified on a phone in the records I am working from
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         Encrypted on-phone storage and moving each feature onto it
        </td>
-       <td>
+<td>
         In progress. Tested locally. Kept switched off for regular use
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         Workout safety rule: a rest period after reported pain cannot quietly expire early
        </td>
-       <td>
+<td>
         Built, tested locally
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         iPhone version
        </td>
-       <td>
+<td>
         Planned. No iPhone build exists
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         Bank statement upload, bank connection, AI coaching, paid subscriptions
        </td>
-       <td>
+<td>
         Planned, or built and kept switched off
        </td>
-      </tr>
-      <tr>
-       <td>
+</tr>
+<tr>
+<td>
         Independent security review
        </td>
-       <td>
+<td>
         Planned. Required before launch
        </td>
-      </tr>
-     </tbody>
-    </table>
-    <h2>
+</tr>
+</tbody>
+</table>
+<h2>
      Engineering problems solved
     </h2>
-    <hr/>
-    <ul>
-     <li>
-      <strong>
+<hr/>
+<ul>
+<li>
+<strong>
        Sign-in protection that cannot be turned against the user.
       </strong>
       A common defence against password guessing locks the account, which lets a stranger lock someone out on purpose. The app is designed so that someone else's wrong guesses cannot block a phone the account has already used.
      </li>
-     <li>
-      <strong>
+<li>
+<strong>
        Offline changes that are safe to send twice.
       </strong>
       A phone with a bad connection may send the same change more than once. Every change on the server is all-or-nothing and can be repeated without creating duplicates, with tests for replay and for a failure halfway through.
      </li>
-     <li>
-      <strong>
+<li>
+<strong>
        A data leak between two accounts on one phone, found in review and fixed.
       </strong>
       A problem report written by one person and waiting to send could have gone out under another account on the same phone. Each waiting report now records its owner and only sends under that account.
      </li>
-     <li>
-      <strong>
+<li>
+<strong>
        A safety rule that depends on the calendar.
       </strong>
       A rest period after reported pain is counted in days. Travel or a changed phone clock could have shortened it. The account's saved time zone is now the calendar that counts, and when the date cannot be trusted the restriction stays in place.
      </li>
-     <li>
-      <strong>
+<li>
+<strong>
        Honest naming.
       </strong>
       A button is only called Undo if the original data can really be restored. One that recreated a different record was treated as a defect.
      </li>
-    </ul>
-    <h2>
+</ul>
+<h2>
      How the work is run
     </h2>
-    <hr/>
-    <ul>
-     <li>
+<hr/>
+<ul>
+<li>
       Every status report separates built, tested, checked on the test server, and verified on a phone. Nothing is called verified on a phone until I report it myself.
      </li>
-     <li>
+<li>
       Merges, deployments, and new app builds need my go-ahead. So does anything that spends money, turns on a paid service, or touches real personal data.
      </li>
-     <li>
+<li>
       The test server only accepts sign-ups from approved addresses and only holds made-up data.
      </li>
-     <li>
+<li>
       Before any change to the test server's database, there is a checklist: confirm the data is made-up, take a backup that can be restored, and rehearse the change first.
      </li>
-     <li>
+<li>
       One-time codes and secrets must never appear in code history, logs, or build records.
      </li>
-    </ul>
-    <h2>
+</ul>
+<h2>
      Limits
     </h2>
-    <hr/>
-    <ul>
-     <li>
+<hr/>
+<ul>
+<li>
       Unlaunched. No real users and no real personal data.
      </li>
-     <li>
+<li>
       On-phone verification is still in progress, and there is no iPhone build.
      </li>
-     <li>
+<li>
       The privacy design is partly built and has not been independently reviewed.
      </li>
-     <li>
+<li>
       Bank connection, AI coaching, and paid subscriptions are not active.
      </li>
-     <li>
+<li>
       The test counts on this page are from Nov 18 to 19, 2026.
      </li>
-    </ul>
-    <h2>
+</ul>
+<h2>
      My role and how AI was used
     </h2>
-    <hr/>
-    <p>
+<hr/>
+<p>
      I am the owner and final decision maker on this project. I set the requirements, decided what to build and in what order, set the rules for testing and evidence, reviewed the results, and approved every release.
     </p>
-    <p>
+<p>
      The code was written by AI coding assistants working under my direction and review. I am describing that plainly because it is how the work was done.
     </p>
-    <h2>
+<h2>
      Stack
     </h2>
-    <hr/>
-    <p>
+<hr/>
+<p>
      React Native with Expo, TypeScript, Python, PostgreSQL, Jest, GitHub Actions.
     </p>
-   </section>
-   <footer>
-    Brandon Duplantier ·
-    <a href="index.html#career-pathways">
-     Targeted resumes
-    </a>
-    · Evidence reviewed December 2, 2026. Private source and personal data are excluded.
-   </footer>
-  </main>
- </body>
-</html>
+</section>
+<section>
+<p class="eyeline">RELATED WORK</p>
+<div class="related"><a href="case-study-beauty-platform.html">Beauty merchant platform</a><a href="case-study-warframe-research.html">Warframe build research</a></div></section></div></div></main>
+<footer class="foot">
+<div class="frame">
+<div><span class="eyeline">CONTACT</span>
+<h2>Let’s talk <em>work.</em></h2><a class="textlink" href="mailto:brandon.duplantier@gmail.com">brandon.duplantier@gmail.com ↗</a></div>
+<nav aria-label="Professional links"><a href="resume.pdf">Résumé (PDF)</a><a href="https://www.linkedin.com/in/charles-brandon-duplantier/">LinkedIn ↗</a><a href="https://github.com/brandonduplantier-juice">GitHub ↗</a><a href="qualifications.html">Education and training</a></nav></div></footer></body></html>

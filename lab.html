@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Interface Lab | Brandon Duplantier</title>
+<meta name="description" content="Explore an input pipeline, compare documented client measurements and operate a workflow simulation.">
+<meta name="theme-color" content="#141719">
+<link rel="icon" href="studio/mark.svg">
+<script src="studio/theme.js"></script>
+<link rel="stylesheet" href="studio/site.css">
+<script defer src="studio/site.js"></script>
+<script defer src="studio/lab.js"></script></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+<div class="frame mast-inner"><a class="brand" href="index.html" aria-label="Brandon Duplantier home"><img class="brand-symbol" src="studio/mark.svg" width="35" height="35" alt=""><span>Brandon Duplantier</span></a><button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" hidden>Menu</button>
+<nav id="main-nav" aria-label="Main navigation"><a href="work.html">Work</a><a href="index.html#capabilities">Capabilities</a><a href="lab.html" aria-current="page">Interface Lab</a><a href="about.html">About</a></nav>
+<div class="mast-end"><button class="theme" type="button" aria-label="Switch to light theme" title="Switch theme" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg></button><a class="contact-nav" href="mailto:brandon.duplantier@gmail.com">Contact <span aria-hidden="true">↗</span></a></div></div></header>
+<main id="main" tabindex="-1">
+<header class="frame page-head">
+<p class="eyeline">INTERFACE LAB</p>
+<h1>Ideas you can <em>operate.</em></h1>
+<p>Three hands-on studies in systems, data and verification. Each runs entirely in your browser.</p></header>
+<div class="frame lab-stack">
+<section class="experiment" id="architecture">
+<div>
+<p class="eyeline">SYSTEM ARCHITECTURE</p>
+<h2>Follow a record.</h2>
+<p>Inspect a simplified input pipeline inspired by the controller software.</p><a href="case-study-controller-software.html">Read the controller case study →</a></div>
+<div>
+<div class="lab-controls" aria-label="Pipeline components"><button data-stage="0" aria-pressed="true">Input</button><button data-stage="1" aria-pressed="false">Calibration</button><button data-stage="2" aria-pressed="false">Mapping</button></div><dl id="stage-info" class="stage-info" aria-live="polite"><dt>Input</dt><dd>Raw control values enter the parser.</dd></dl></div></section>
+<section class="experiment">
+<div>
+<p class="eyeline">DATA VISUALIZATION</p>
+<h2>Compare traffic.</h2>
+<p>Two documented annual observations for Alterations by Josetta. Switch the scale to compare volume with relative change.</p><a href="case-study-alterations.html">Read the analytics case study →</a></div>
+<div>
+<div class="lab-controls"><button data-unit="visits" aria-pressed="true">Annual visits</button><button data-unit="index" aria-pressed="false">Index (2018 = 100)</button><button data-unit="growth" aria-pressed="false">Gain since 2018</button></div>
+<div class="chart-art live-chart" id="traffic" aria-live="polite">
+<div><span>2018</span><i style="--bar:30.7%"></i><b>927</b></div>
+<div><span>2025</span><i style="--bar:100%"></i><b>3,020</b></div></div>
+<p class="caption">Two endpoints. Intervening years are omitted.</p></div></section>
+<section class="experiment">
+<div>
+<p class="eyeline">WORKFLOW SIMULATION</p>
+<h2>Verify a handoff.</h2>
+<p>Step through a fictional job. Introduce a missing result to see how validation changes the next action.</p><a href="case-study-omega.html">Explore Omega’s architecture →</a></div>
+<div><ol id="workflow" class="steps"><li aria-current="step">Plan</li><li>Execute</li><li>Validate</li><li>Review</li><li>Complete</li></ol>
+<label class="check"><input type="checkbox" id="fault"> Simulate a missing result</label>
+<p role="status" id="run-state">Ready to execute the plan.</p>
+<div class="lab-controls"><button id="advance">Next step →</button><button id="restart">Reset</button></div></div></section>
+<details class="appendix"><summary>Implementation and accessibility</summary>
+<p>The controls use native buttons with explicit state. Measurements stay available as text, the workflow advances only on request, and reduced-motion preferences disable transitions. The architecture is illustrative and the workflow uses synthetic state.</p></details></div></main>
+<footer class="foot">
+<div class="frame">
+<div><span class="eyeline">CONTACT</span>
+<h2>Let’s talk <em>work.</em></h2><a class="textlink" href="mailto:brandon.duplantier@gmail.com">brandon.duplantier@gmail.com ↗</a></div>
+<nav aria-label="Professional links"><a href="resume.pdf">Résumé (PDF)</a><a href="https://www.linkedin.com/in/charles-brandon-duplantier/">LinkedIn ↗</a><a href="https://github.com/brandonduplantier-juice">GitHub ↗</a><a href="qualifications.html">Education and training</a></nav></div></footer></body></html>

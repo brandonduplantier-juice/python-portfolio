@@ -1,0 +1,146 @@
+[
+  {
+    "title": "Software engineering",
+    "description": "Build and connect dependable software.",
+    "role": {
+      "name": "Software engineering",
+      "href": "pathway-software-engineering.html"
+    },
+    "projects": [
+      {
+        "name": "Search and rescue systems",
+        "href": "case-study-qsar.html"
+      },
+      {
+        "name": "Left-handed controller",
+        "href": "case-study-controller-software.html"
+      }
+    ]
+  },
+  {
+    "title": "Artificial intelligence",
+    "description": "Compare model behavior against a useful baseline.",
+    "role": {
+      "name": "AI and automation",
+      "href": "pathway-ai-automation.html"
+    },
+    "projects": [
+      {
+        "name": "Genomic AI vs. baselines",
+        "href": "case-study-genomic-ai.html"
+      },
+      {
+        "name": "Omega",
+        "href": "case-study-omega.html"
+      }
+    ]
+  },
+  {
+    "title": "Automation",
+    "description": "Turn recurring work into reviewable steps.",
+    "role": {
+      "name": "AI and automation",
+      "href": "pathway-ai-automation.html"
+    },
+    "projects": [
+      {
+        "name": "Omega",
+        "href": "case-study-omega.html"
+      },
+      {
+        "name": "Community workflow automation",
+        "href": "case-study-fame.html"
+      }
+    ]
+  },
+  {
+    "title": "Data science",
+    "description": "Translate measurements into operating decisions.",
+    "role": {
+      "name": "Data analytics",
+      "href": "pathway-data-analytics.html"
+    },
+    "projects": [
+      {
+        "name": "Alterations by Josetta",
+        "href": "case-study-alterations.html"
+      },
+      {
+        "name": "Hospital readmissions policy",
+        "href": "case-study-hrrp.html"
+      }
+    ]
+  },
+  {
+    "title": "Research",
+    "description": "Design comparisons and report negative results.",
+    "role": {
+      "name": "Bioinformatics and computational biology",
+      "href": "pathway-bioinformatics.html"
+    },
+    "projects": [
+      {
+        "name": "Genomic AI vs. baselines",
+        "href": "case-study-genomic-ai.html"
+      },
+      {
+        "name": "Warframe build research",
+        "href": "case-study-warframe-research.html"
+      }
+    ]
+  },
+  {
+    "title": "Computational biology",
+    "description": "Evaluate biological models on held-out data.",
+    "role": {
+      "name": "Bioinformatics and computational biology",
+      "href": "pathway-bioinformatics.html"
+    },
+    "projects": [
+      {
+        "name": "DNA methylation aging clock",
+        "href": "case-study-dna-methylation.html"
+      },
+      {
+        "name": "Single-cell aging pathways",
+        "href": "case-study-single-cell.html"
+      }
+    ]
+  },
+  {
+    "title": "Software quality assurance",
+    "description": "Verify input, recovery and release behavior.",
+    "role": {
+      "name": "Software quality assurance",
+      "href": "pathway-software-qa.html"
+    },
+    "projects": [
+      {
+        "name": "Left-handed controller",
+        "href": "case-study-controller-software.html"
+      },
+      {
+        "name": "New Normal",
+        "href": "case-study-new-normal.html"
+      }
+    ]
+  },
+  {
+    "title": "Systems integration",
+    "description": "Connect services across platform boundaries.",
+    "role": {
+      "name": "Business and data operations",
+      "href": "pathway-business-operations.html"
+    },
+    "projects": [
+      {
+        "name": "Search and rescue systems",
+        "href": "case-study-qsar.html"
+      },
+      {
+        "name": "Loadout Oracle",
+        "href": "case-study-loadout-oracle.html"
+      }
+    ]
+  }
+]

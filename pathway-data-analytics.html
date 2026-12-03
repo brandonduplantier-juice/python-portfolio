@@ -1,208 +1,235 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width,initial-scale=1" name="viewport"/>
-  <title>
-   Data analytics | Brandon Duplantier
-  </title>
-  <link href="evidence.css" rel="stylesheet"/>
- </head>
- <body>
-  <main>
-   <nav aria-label="Portfolio navigation">
-    <a href="index.html">
-     Portfolio
-    </a>
-    <a href="skills.html">
-     Skills and evidence
-    </a>
-    <a href="qualifications.html">
-     Education and training
-    </a>
-    <a href="mailto:brandon.duplantier@gmail.com">
-     Contact
-    </a>
-   </nav>
-   <p class="eyebrow">
-    Hiring pathway
-   </p>
-   <h1>
-    Data analytics
-   </h1>
-   <p>
-    <a href="resumes/data-analytics.pdf">
-     Download the targeted resume (PDF)
-    </a>
-   </p>
-   <p>
-    Evidence comes from paid employment, independent projects and coursework. Project tools are not presented as professional tenure or unaided language mastery.
-   </p>
-   <div class="grid">
-    <article class="box">
-     <h2>
-      <a href="case-study-beauty-platform.html">
-       Beauty Storefront and Merchant Platform
-      </a>
-     </h2>
-     <p>
-      An online beauty store and the phone-friendly back office that runs it, built as two separate apps. Shoppers can browse, build routines, and try makeup shades on a photo in the browser, with photos staying on their own device. The owner manages products, stock, orders, and reports from a phone. I owned the product, the architecture decisions, the quality gates, and every release, and directed AI coding assistants to write the code. 1,408 automated tests passing locally as of Nov 23, 2026. Daily encrypted backups with a restore drill, and one full database recovery run and passed. Traced a database outage to a single background check and cut its data use from about 986 KB per call to about 12 bytes. Runs at $0 fixed monthly cost. Unlaunched. Code and preview are private.
-     </p>
-     <p>
-      Documented portfolio project
-     </p>
-    </article>
-    <article class="box">
-     <h2>
-      <a href="case-study-qsar.html">
-       Building for a Search and Rescue Team in Western Alaska
-      </a>
-     </h2>
-     <p>
-      My current work, for a search and rescue organization covering a remote part of western Alaska with no roads in. Six tools, each answering one question a search leader actually asks. The one I am most pleased with closed a gap that left iPhone users unable to either see or file a casualty request, because their version of the mapping app does not have that feature and cannot be modified. Rather than wait for a vendor, two small services use plain map markers as the transport, and the parser can tell the difference between a blank template and someone typing in a hurry, so it neither files an empty casualty nor throws away a real one. The rest covers a coverage model that reports a probability and refuses to declare an area searched, a callout report that will not claim a pattern until enough data supports it and hides counts small enough to identify a person in a small village, a vitals framework that raises attention but never calls an emergency on its own, and a crew board whose login fails closed because the alternative to a broken feature is a location leak. Published with the organization’s approval.
-     </p>
-     <p>
-      Documented portfolio project
-     </p>
-    </article>
-    <article class="box">
-     <h2>
-      <a href="case-study-alterations.html">
-       Client Analytics for Alterations by Josetta
-      </a>
-     </h2>
-     <p>
-      This is the client project I have worked on the longest. Since 2018, I have managed the analytics for a local alterations and tailoring shop. I built the website, set up the tracking, and create the reports the owner uses to decide when and where to advertise. Annual visits grew from 927 in 2018 to 3,020 in 2025, even with the shop receiving zero website visits for two straight months during the 2020 shutdown. Over time, the website also collected 399 contacts from people who had reached out to the business. We started using that list based on the business calendar, sending emails before prom and wedding season and during slower months when the shop had open capacity. Direct traffic later passed Google for the first time, which is consistent with more returning customers visiting the site. The full case study explains why that pattern matters, what it suggests, and why it cannot prove the emails caused the increase.
-     </p>
-     <p>
-      Documented portfolio project
-     </p>
-    </article>
-    <article class="box">
-     <h2>
-      <a href="case-study-hrrp.html">
-       What the Readmissions Program Cannot See
-      </a>
-     </h2>
-     <p>
-      Medicare penalizes hospitals when too many patients return within 30 days of being discharged. I analyzed the government's results file for 3,055 hospitals to see what the scoring system measures and what it leaves out. More than one third of the records have no score because a hospital needs at least 25 qualifying patients before Medicare will grade it. That rule removes many small and rural hospitals from the program's view. The system also compares hospitals with one another instead of using a fixed standard, which means roughly half of graded hospitals will remain on the wrong side of the line even if care improves across the country. Finally, a hospital that performs badly for one condition is only slightly more likely to perform badly for another. That raises questions about treating six loosely related conditions as one measure of overall hospital quality. The analysis was built with SQL and Python, and the full code is published with the project.
-     </p>
-     <p>
-      Documented portfolio project
-     </p>
-    </article>
-    <article class="box">
-     <h2>
-      <a href="case-study-hospital-readmission-analysis-in-six-tools.html">
-       Hospital Readmission Analysis in Six Tools
-      </a>
-     </h2>
-     <p>
-      A readmission happens when a patient returns to the hospital within 30 days of being discharged. Hospitals can be penalized when their readmission rates are too high. This project looks at which patients appear most at risk and answers the same question in six different tools. The dataset is a synthetic practice dataset containing 300 patients and was designed to resemble the structure of the Medicare program. The logistic regression compared readmission odds across diagnoses. Results come from a synthetic practice dataset and do not establish effects in real patients. Patients with a follow up appointment also appeared less likely to return, but the difference was not large enough to support a confident conclusion. I reported that uncertainty instead of presenting the pattern as a proven result.
-     </p>
-     <p>
-      Documented portfolio project
-     </p>
-    </article>
-    <article class="box">
-     <h2>
-      <a href="case-study-employee-attrition-risk-dashboard.html">
-       Employee Attrition Risk Dashboard
-      </a>
-     </h2>
-     <p>
-      This dashboard looks at which employees are most likely to leave and where turnover is creating the greatest risk. I scored each employee using eight factors commonly connected with attrition, including overtime, pay, job satisfaction, and time with the company. I then built an interactive dashboard so managers could filter the results by department and explore the factors behind each score. Sales and Marketing showed 28 percent turnover, which was 13 percentage points above the company's 15 percent target.
-     </p>
-     <p>
-      Documented portfolio project
-     </p>
-    </article>
-    <article class="box">
-     <h2>
-      <a href="case-study-google-places-lead-sourcing-pipeline.html">
-       Google Places Lead Sourcing Pipeline
-      </a>
-     </h2>
-     <p>
-      I built this tool to find potential clients for my own consulting practice. It runs daily, searches business listings across 1,037 cities in 38 states, and records the results in a spreadsheet that tracks outreach and follow up. The hardest part is not collecting the businesses. It is keeping the results clean. Nearby cities often return the same listings, so the pipeline has to recognize duplicate businesses and avoid counting them more than once. This is a production tool I use for my own work, not a practice exercise.
-     </p>
-     <p>
-      Documented portfolio project
-     </p>
-    </article>
-    <article class="box">
-     <h2>
-      <a href="case-study-sql-analytics.html">
-       SQL Analytics Portfolio
-      </a>
-     </h2>
-     <p>
-      This project answers six business questions across four databases and uses the SQL techniques an analyst works with regularly. The most useful finding came from a mobile game dataset. A group of 210 players generated 52 percent of all revenue while representing only 9 percent of the players who spent money. That level of concentration changes how a company should think about its customers, retention strategy, and the risks of relying on a small group for most of its revenue.
-     </p>
-     <p>
-      Coursework and portfolio analysis.
-     </p>
-    </article>
-    <article class="box">
-     <h2>
-      <a href="case-study-global-happiness-dashboard.html">
-       Global Happiness Dashboard
-      </a>
-     </h2>
-     <p>
-      This Tableau dashboard explores reported happiness across 156 countries and compares it with national wealth. Users can select a country, examine its individual results, and use the trend line to see how much of the difference in happiness can be explained by income. The project was built to be explored interactively rather than read as a fixed report.
-     </p>
-     <p>
-      Documented portfolio project
-     </p>
-    </article>
-    <article class="box">
-     <h2>
-      <a href="case-study-warframe-research.html">
-       Warframe Simulation and Build Research
-      </a>
-     </h2>
-     <p>
-      Reproducible simulation checks with provenance and explicit real-game limits.
-     </p>
-     <p>
-      Private unofficial fan research. Code checks do not establish game parity or a level-cap clear.
-     </p>
-    </article>
-    <article class="box">
-     <h2>
-      <a href="case-study-amazon-sourcing.html">
-       Amazon Sourcing Intelligence MVP
-      </a>
-     </h2>
-     <p>
-      Schema validation and human-reviewed sourcing decisions without automatic purchases.
-     </p>
-     <p>
-      Private research/MVP. No scraping, automatic buying or guaranteed profitability.
-     </p>
-    </article>
-    <article class="box">
-     <h2>
-      <a href="case-study-financial-tracking.html">
-       Independent Financial Tracking
-      </a>
-     </h2>
-     <p>
-      Django/PostgreSQL record import, duplicate detection and guarded financial workflow design.
-     </p>
-     <p>
-      Private household application with documented deployment. No public signup, automated trading, bank connection or guarantee of free-tier availability.
-     </p>
-    </article>
-   </div>
-   <footer>
-    Brandon Duplantier ·
-    <a href="index.html#career-pathways">
-     Targeted resumes
-    </a>
-    · Evidence reviewed December 2, 2026. Private source and personal data are excluded.
-   </footer>
-  </main>
- </body>
-</html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Data analytics | Brandon Duplantier</title>
+<meta name="description" content="Projects, qualifications and a targeted résumé for Data analytics.">
+<meta name="theme-color" content="#141719">
+<link rel="icon" href="studio/mark.svg">
+<script src="studio/theme.js"></script>
+<link rel="stylesheet" href="studio/site.css">
+<script defer src="studio/site.js"></script></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+<div class="frame mast-inner"><a class="brand" href="index.html" aria-label="Brandon Duplantier home"><img class="brand-symbol" src="studio/mark.svg" width="35" height="35" alt=""><span>Brandon Duplantier</span></a><button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" hidden>Menu</button>
+<nav id="main-nav" aria-label="Main navigation"><a href="work.html">Work</a><a href="index.html#capabilities" aria-current="page">Capabilities</a><a href="lab.html">Interface Lab</a><a href="about.html">About</a></nav>
+<div class="mast-end"><button class="theme" type="button" aria-label="Switch to light theme" title="Switch theme" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg></button><a class="contact-nav" href="mailto:brandon.duplantier@gmail.com">Contact <span aria-hidden="true">↗</span></a></div></div></header>
+<main id="main" tabindex="-1">
+<header class="frame page-head"><a class="crumb" href="index.html#career-pathways">← Career pathways</a>
+<p class="eyeline">HIRING PATHWAY</p>
+<h1>Data analytics</h1>
+<p>Give a business owner a report they can use.</p>
+<div class="actions"><a class="btn primary" href="resumes/data-analytics.pdf">Targeted résumé (PDF) ↗</a><a class="btn" href="qualifications.html">Education and training →</a></div></header>
+<section class="frame band">
+<p class="eyeline">RELEVANT SKILLS</p>
+<div class="skills"><a class="skill" href="skills.html#apps-script">Apps Script</a><a class="skill" href="skills.html#automated-testing">Automated Testing</a><a class="skill" href="skills.html#case">CASE</a><a class="skill" href="skills.html#cms-hrrp">CMS HRRP</a><a class="skill" href="skills.html#ctes">CTEs</a><a class="skill" href="skills.html#campaign-attribution">Campaign Attribution</a><a class="skill" href="skills.html#choropleth-map">Choropleth Map</a><a class="skill" href="skills.html#client-reporting">Client Reporting</a><a class="skill" href="skills.html#date-trunc">DATE_TRUNC</a><a class="skill" href="skills.html#dax">DAX</a><a class="skill" href="skills.html#data-privacy">Data Privacy</a><a class="skill" href="skills.html#data-provenance">Data Provenance</a></div>
+<h2>Project <em>evidence.</em></h2>
+<div class="archive-grid">
+<article class="project">
+<!-- project-copy: beauty-storefront-and-merchant-platform -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Retail</span>
+    <span>Private development</span>
+  </div>
+  <h3><a class="stretch" href="case-study-beauty-platform.html">Beauty merchant platform <span aria-hidden="true">↗</span></a></h3>
+  <p>A merchant needs to manage stock and orders from a phone.</p>
+  <p class="result">I directed development of separate shopper and merchant applications and a documented recovery drill.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#python">Python</a>
+    <a class="skill" href="skills.html#flask">Flask</a>
+    <a class="skill" href="skills.html#postgresql">PostgreSQL</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="project">
+<!-- project-copy: building-for-a-search-and-rescue-team-in-western-alaska -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Public safety</span>
+    <span>Integration work</span>
+  </div>
+  <h3><a class="stretch" href="case-study-qsar.html">Search and rescue systems <span aria-hidden="true">↗</span></a></h3>
+  <p>A missing iPhone feature left search teams with a gap in casualty reporting.</p>
+  <p class="result">I built a two-service bridge using map markers, with safeguards for blank forms and incomplete reports.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#python">Python</a>
+    <a class="skill" href="skills.html#sql">SQL</a>
+    <a class="skill" href="skills.html#data-privacy">Data Privacy</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="project">
+<!-- project-copy: alterations-client-analytics -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Retail</span>
+    <span>Client reporting</span>
+  </div>
+  <h3><a class="stretch" href="case-study-alterations.html">Alterations by Josetta <span aria-hidden="true">↗</span></a></h3>
+  <p>A tailoring shop needed to know when to advertise and what brought people back.</p>
+  <p class="result">I built its website and measurement program. Annual visits rose from 927 in 2018 to 3,020 in 2025.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#google-analytics">Google Analytics</a>
+    <a class="skill" href="skills.html#seasonality">Seasonality</a>
+    <a class="skill" href="skills.html#funnel-analysis">Funnel Analysis</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="project">
+<!-- project-copy: what-the-readmissions-program-cannot-see -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Healthcare</span>
+    <span>Published analysis</span>
+  </div>
+  <h3><a class="stretch" href="case-study-hrrp.html">Hospital readmissions policy <span aria-hidden="true">↗</span></a></h3>
+  <p>Which hospitals disappear from public readmission scores?</p>
+  <p class="result">I analyzed 3,055 hospitals and traced how minimum sample rules affect coverage.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#sql">SQL</a>
+    <a class="skill" href="skills.html#duckdb">DuckDB</a>
+    <a class="skill" href="skills.html#python">Python</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="project">
+<!-- project-copy: hospital-readmission-analysis-in-six-tools -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Healthcare</span>
+    <span>Portfolio analysis</span>
+  </div>
+  <h3><a class="stretch" href="case-study-hospital-readmission-analysis-in-six-tools.html">Readmissions in six tools <span aria-hidden="true">↗</span></a></h3>
+  <p>Can one patient dataset support consistent analysis in several tools?</p>
+  <p class="result">The project compares six workflows, including an interpretable logistic regression.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#r">R</a>
+    <a class="skill" href="skills.html#logistic-regression">Logistic Regression</a>
+    <a class="skill" href="skills.html#odds-ratios">Odds Ratios</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="project">
+<!-- project-copy: employee-attrition-risk-dashboard -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>People analytics</span>
+    <span>Portfolio analysis</span>
+  </div>
+  <h3><a class="stretch" href="case-study-employee-attrition-risk-dashboard.html">Employee attrition dashboard <span aria-hidden="true">↗</span></a></h3>
+  <p>How can an analyst explore potential attrition indicators?</p>
+  <p class="result">I engineered a risk score in Python and presented it in Power BI.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#python">Python</a>
+    <a class="skill" href="skills.html#power-bi">Power BI</a>
+    <a class="skill" href="skills.html#dax">DAX</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="project">
+<!-- project-copy: google-places-lead-sourcing-pipeline -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Business operations</span>
+    <span>Portfolio analysis</span>
+  </div>
+  <h3><a class="stretch" href="case-study-google-places-lead-sourcing-pipeline.html">Lead sourcing pipeline <span aria-hidden="true">↗</span></a></h3>
+  <p>Collecting leads repeatedly creates duplicates and inconsistent records.</p>
+  <p class="result">A Python pipeline organizes and checks business listings for review.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#python">Python</a>
+    <a class="skill" href="skills.html#rest-apis">REST APIs</a>
+    <a class="skill" href="skills.html#google-places-api">Google Places API</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="project">
+<!-- project-copy: sql-analytics -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Business operations</span>
+    <span>Coursework</span>
+  </div>
+  <h3><a class="stretch" href="case-study-sql-analytics.html">SQL analytics <span aria-hidden="true">↗</span></a></h3>
+  <p>How can relational queries turn raw records into segment and trend reports?</p>
+  <p class="result">Six queries across four databases demonstrate joins, CTEs and window functions.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#postgresql">PostgreSQL</a>
+    <a class="skill" href="skills.html#ctes">CTEs</a>
+    <a class="skill" href="skills.html#window-functions">Window Functions</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="project">
+<!-- project-copy: global-happiness-dashboard -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Public data</span>
+    <span>Portfolio analysis</span>
+  </div>
+  <h3><a class="stretch" href="case-study-global-happiness-dashboard.html">Global happiness dashboard <span aria-hidden="true">↗</span></a></h3>
+  <p>How do reported happiness and national income vary across countries?</p>
+  <p class="result">The Tableau dashboard lets readers explore 156 countries.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#tableau">Tableau</a>
+    <a class="skill" href="skills.html#choropleth-map">Choropleth Map</a>
+    <a class="skill" href="skills.html#trend-line">Trend Line</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="project">
+<!-- project-copy: warframe-research -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Games</span>
+    <span>Simulation</span>
+  </div>
+  <h3><a class="stretch" href="case-study-warframe-research.html">Warframe build research <span aria-hidden="true">↗</span></a></h3>
+  <p>Build choices need comparisons under explicit model assumptions.</p>
+  <p class="result">Simulation outputs are documented separately from observed in-game behavior.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#python">Python</a>
+    <a class="skill" href="skills.html#simulation">Simulation</a>
+    <a class="skill" href="skills.html#automated-testing">Automated Testing</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="project">
+<!-- project-copy: amazon-sourcing -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Retail</span>
+    <span>Private prototype</span>
+  </div>
+  <h3><a class="stretch" href="case-study-amazon-sourcing.html">Amazon sourcing intelligence <span aria-hidden="true">↗</span></a></h3>
+  <p>Sourcing decisions need a consistent way to review candidate products.</p>
+  <p class="result">The MVP documents a review workflow and the limits of its data.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#python">Python</a>
+    <a class="skill" href="skills.html#data-validation">Data Validation</a>
+    <a class="skill" href="skills.html#workflow-design">Workflow Design</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="project">
+<!-- project-copy: financial-tracking -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Business operations</span>
+    <span>Private development</span>
+  </div>
+  <h3><a class="stretch" href="case-study-financial-tracking.html">Financial tracking <span aria-hidden="true">↗</span></a></h3>
+  <p>Imported records need duplicate checks before they enter reports.</p>
+  <p class="result">A Django and PostgreSQL workflow has recorded local and synthetic journey tests.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#data-quality">Data Quality</a>
+    <a class="skill" href="skills.html#documentation">Documentation</a>
+  </div>
+</div>
+<!-- end project-copy --></article></div></section></main>
+<footer class="foot">
+<div class="frame">
+<div><span class="eyeline">CONTACT</span>
+<h2>Let’s talk <em>work.</em></h2><a class="textlink" href="mailto:brandon.duplantier@gmail.com">brandon.duplantier@gmail.com ↗</a></div>
+<nav aria-label="Professional links"><a href="resume.pdf">Résumé (PDF)</a><a href="https://www.linkedin.com/in/charles-brandon-duplantier/">LinkedIn ↗</a><a href="https://github.com/brandonduplantier-juice">GitHub ↗</a><a href="qualifications.html">Education and training</a></nav></div></footer></body></html>
