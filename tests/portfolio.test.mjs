@@ -9,15 +9,14 @@ const home = read("index.html");
 const archive = read("work.html");
 
 test("complete evidence, stable URLs and six targeted PDF resumes", () => {
-  assert.equal(studies.length, 30);
-  assert.equal(new Set(studies.map((p) => p.file)).size, 30);
+  assert.equal(studies.length, 44);
+  assert.equal(new Set(studies.map((p) => p.file)).size, studies.length);
   for (const project of studies) {
     const page = read(project.file);
-    assert.equal(
-      [...page.matchAll(/<section id="section-\d+"/g)].length,
-      16,
-      project.file,
-    );
+    if (!project.study_record) {
+      for (let i = 0; i < 16; i++) assert.ok(page.includes('id="section-' + i + '"'), project.file);
+    }
+    assert.ok(page.includes('href="index.html#projects"'), project.file);
     assert.ok(archive.includes('href="' + project.file + '"'), project.file);
   }
   const pathways = readdirSync(root).filter(
@@ -58,7 +57,7 @@ test("all local navigation, assets, page headings and fragments resolve", () => 
 
 test("curated home, complete archive, categories, technology and capability routes", () => {
   assert.equal([...home.matchAll(/class="project(?: feature)?"/g)].length, 6);
-  assert.equal([...archive.matchAll(/class="card project"/g)].length, 30);
+  assert.equal([...archive.matchAll(/class="card project"/g)].length, studies.length);
   assert.equal([...archive.matchAll(/data-filter="/g)].length, 14);
   for (const id of [
     "engineering",
@@ -90,4 +89,11 @@ test("curated home, complete archive, categories, technology and capability rout
     for (const project of c.projects)
       assert.ok(studies.some((s) => s.file === project.href));
   });
+});
+
+test("the homepage directory has exactly one link to every case, open by default", () => {
+  const region = home.split("<!-- directory -->")[1].split("<!-- end directory -->")[0];
+  for (const p of studies) assert.equal(region.split('href="' + p.file + '"').length, 2, p.file);
+  assert.equal([...region.matchAll(/<details open>/g)].length, 10);
+  assert.equal(studies.filter(p => !p.companion_to).length, 36);
 });

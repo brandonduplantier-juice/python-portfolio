@@ -1,0 +1,3 @@
+[build]
+  command = "python3 write_index.py --check && python3 tools/build_public.py"
+  publish = ".portfolio-public"
