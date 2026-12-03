@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   CraftPath: Path of Exile 2 Optimizer | Brandon Duplantier
+  </title>
+  <link href="evidence.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <main>
+   <nav aria-label="Portfolio navigation">
+    <a href="index.html">
+     Portfolio
+    </a>
+    <a href="skills.html">
+     Skills and evidence
+    </a>
+    <a href="qualifications.html">
+     Education and training
+    </a>
+    <a href="mailto:brandon.duplantier@gmail.com">
+     Contact
+    </a>
+   </nav>
+   <p class="eyebrow">
+    Evidence case study
+   </p>
+   <h1>
+    CraftPath: Path of Exile 2 Optimizer
+   </h1>
+   <p class="note">
+    Public source; optimizer implementation documented. Live market features require the owner's local authorization and are not enabled by this portfolio.
+   </p>
+   <nav aria-label="Case study contents">
+    <a href="#section-0">
+     Executive summary
+    </a>
+    <a href="#section-1">
+     Problem being solved
+    </a>
+    <a href="#section-2">
+     Project objectives
+    </a>
+    <a href="#section-3">
+     My responsibilities and contributions
+    </a>
+    <a href="#section-4">
+     Technologies used
+    </a>
+    <a href="#section-5">
+     System architecture
+    </a>
+    <a href="#section-6">
+     Implementation approach
+    </a>
+    <a href="#section-7">
+     Challenges and solutions
+    </a>
+    <a href="#section-8">
+     Verified testing and validation
+    </a>
+    <a href="#section-9">
+     Performance metrics and evidence limits
+    </a>
+    <a href="#section-10">
+     Demonstration and diagrams
+    </a>
+    <a href="#section-11">
+     Relevant professional skills
+    </a>
+    <a href="#section-12">
+     Source and demonstration links
+    </a>
+    <a href="#section-13">
+     Current project status
+    </a>
+    <a href="#section-14">
+     Proposed future development
+    </a>
+    <a href="#section-15">
+     AI-assisted development disclosure
+    </a>
+   </nav>
+   <section id="section-0">
+    <h2>
+     Executive summary
+    </h2>
+    <p>
+     CraftPath helps players make better decisions in a game where crafting an item can involve a large number of possible outcomes. The application calculates the odds of those outcomes and helps users compare their options before spending valuable resources. It is available as a browser application and as a downloadable version that uses live market prices. Building the calculation engine was only part of the work. I also had to manage releases, maintain versioned downloads, publish the repository, and make sure both versions stayed usable as the project changed.
+    </p>
+   </section>
+   <section id="section-1">
+    <h2>
+     Problem being solved
+    </h2>
+    <p>
+     Crafting decisions combine uncertain outcomes, currency costs and changing market inputs.
+    </p>
+   </section>
+   <section id="section-2">
+    <h2>
+     Project objectives
+    </h2>
+    <p>
+     Produce reviewable outputs, preserve source traceability and document the limits of the implementation.
+    </p>
+   </section>
+   <section id="section-3">
+    <h2>
+     My responsibilities and contributions
+    </h2>
+    <p>
+     Independent owner-directed work: requirements, decisions, review and validation are described in the project record. AI coding assistance is disclosed where documented; repository artifacts alone do not establish unaided proficiency in every implementation language.
+    </p>
+   </section>
+   <section id="section-4">
+    <h2>
+     Technologies used
+    </h2>
+    <div class="skills">
+     <a href="skills.html#flask">
+      Flask
+     </a>
+     <a href="skills.html#python">
+      Python
+     </a>
+     <a href="skills.html#rest-api">
+      REST API
+     </a>
+     <a href="skills.html#render">
+      Render
+     </a>
+     <a href="skills.html#github-cli">
+      GitHub CLI
+     </a>
+    </div>
+   </section>
+   <section id="section-5">
+    <h2>
+     System architecture
+    </h2>
+    <svg aria-label="Target and budget → Probability model and value iteration → Expected-cost decision support" role="img" viewbox="0 0 960 170">
+     <title>
+      Target and budget → Probability model and value iteration → Expected-cost decision support
+     </title>
+     <rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="10" y="35">
+     </rect>
+     <text fill="#141c24" font-size="15" text-anchor="middle" x="157" y="70">
+      Target and budget
+     </text>
+     <text font-size="23" x="310" y="90">
+      →
+     </text>
+     <rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="330" y="35">
+     </rect>
+     <text fill="#141c24" font-size="15" text-anchor="middle" x="477" y="70">
+      Probability model and value iter
+     </text>
+     <text font-size="23" x="630" y="90">
+      →
+     </text>
+     <rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="650" y="35">
+     </rect>
+     <text fill="#141c24" font-size="15" text-anchor="middle" x="797" y="70">
+      Expected-cost decision support
+     </text>
+    </svg>
+   </section>
+   <section id="section-6">
+    <h2>
+     Implementation approach
+    </h2>
+    <p>
+     The project models crafting as a Markov decision process and uses value iteration to choose expected-cost paths. Market access is optional and local-only.
+    </p>
+   </section>
+   <section id="section-7">
+    <h2>
+     Challenges and solutions
+    </h2>
+    <p>
+     The record emphasizes traceable inputs, reproducible decisions and honest separation of modeled or tested behavior from real-world outcomes. Project-specific examples remain in the full write-up or linked artifacts.
+    </p>
+   </section>
+   <section id="section-8">
+    <h2>
+     Verified testing and validation
+    </h2>
+    <p>
+     Repository describes a Monte Carlo comparison of expected costs. No new benchmark was run during this portfolio audit; market prices are not guaranteed.
+    </p>
+   </section>
+   <section id="section-9">
+    <h2>
+     Performance metrics and evidence limits
+    </h2>
+    <p>
+     Only metrics explicitly identified in the validation section or preserved dated write-up are reported. No additional performance improvement, user adoption or business outcome is claimed.
+    </p>
+   </section>
+   <section id="section-10">
+    <h2>
+     Demonstration and diagrams
+    </h2>
+    <p>
+     The architecture diagram above is an explanatory schematic, not proof of a deployed system. Existing demonstrations and screenshots remain in the preserved write-up or linked public artifacts.
+    </p>
+   </section>
+   <section id="section-11">
+    <h2>
+     Relevant professional skills
+    </h2>
+    <p>
+     Software engineering · AI and automation
+    </p>
+   </section>
+   <section id="section-12">
+    <h2>
+     Source and demonstration links
+    </h2>
+    <a href="https://craftpath.onrender.com" rel="noopener noreferrer">
+     Previously published project source or demonstration
+    </a>
+    <p>
+     <a href="https://github.com/brandonduplantier-juice/CraftPath">
+      Public source and recorded methods
+     </a>
+    </p>
+    <p>
+     Hosted demonstrations may sleep or be unavailable. Current external runtime availability was not confirmed in this review; source and recorded results remain available separately.
+    </p>
+   </section>
+   <section id="section-13">
+    <h2>
+     Current project status
+    </h2>
+    <p>
+     Public source; optimizer implementation documented. Live market features require the owner's local authorization and are not enabled by this portfolio.
+    </p>
+   </section>
+   <section id="section-14">
+    <h2>
+     Proposed future development
+    </h2>
+    <p>
+     Proposed next steps: keep validation evidence current, resolve the specific limitations in the project record and document user or runtime checks before claiming broader completion. These are proposed directions, not completed features.
+    </p>
+   </section>
+   <section id="section-15">
+    <h2>
+     AI-assisted development disclosure
+    </h2>
+    <p>
+     AI assistance is part of the documented development workflow. Requirements, review and validation work are distinguished from unaided coding proficiency. No automated test count is a substitute for independent clinical, security, hardware or real-world validation.
+    </p>
+   </section>
+   <footer>
+    Brandon Duplantier ·
+    <a href="index.html#career-pathways">
+     Targeted resumes
+    </a>
+    · Evidence reviewed December 2, 2026. Private source and personal data are excluded.
+   </footer>
+  </main>
+ </body>
+</html>

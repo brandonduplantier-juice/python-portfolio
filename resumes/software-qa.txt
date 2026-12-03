@@ -1,0 +1,51 @@
+Charles Brandon Duplantier
+
+Dayton, Ohio | brandon.duplantier@gmail.com
+
+brandonpython.netlify.app | github.com/brandonduplantier-juice | linkedin.com/in/charles-brandon-duplantier
+
+SOFTWARE QUALITY ASSURANCE AND TESTING
+
+Validate software behavior, investigate discrepancies and document reproducible evidence. Current paid integration development and test work, with independent AI-assisted projects and prior confidential clinical documentation.
+
+RELEVANT SKILLS
+
+Functional and regression testing | Reproducible test cases | Input validation | Merge compatibility | Python test workflows | Clear defect documentation
+
+PROFESSIONAL EXPERIENCE
+
+Data Analyst and Integration Developer | Nalaquq, LLC
+
+Paid part-time internship | May 2026-present | Remote
+
+Build and test casualty-report interoperability for Quinhagak Search and Rescue, including duplicate and loop guards. Document simulated acceptance evidence and integration requirements.
+
+Develop GPS coverage modeling and privacy-aware operational reporting with minimum-sample thresholds and small-count protections. Real-data reporting remains blocked pending schema confirmation.
+
+Data Analyst and Consultant | Duplantier Advertising
+
+2018-present | Intermittent paid client projects
+
+Use Google Analytics and campaign records to assess website activity and seasonal campaign timing. Organize leads and reporting records in a Google Sheets CRM; document attribution limitations.
+
+Pathologist Assistant | Montgomery County Coroner's Office
+
+January 2010-December 2013 | Produced precise anatomical documentation under confidentiality protocols and quality standards.
+
+Technical Support Specialist | Geek Squad
+
+January 2013-December 2014 | Diagnosed and resolved computer hardware and software problems.
+
+SELECTED PROJECT EVIDENCE
+
+QSAR integration exercise: recorded 240/240 tests passing on a temporary combined branch. Separate logger compatibility checks found one shared-import conflict; passing tests were not treated as proof of deployment.
+
+Independent projects use AI assistance where documented; portfolio case studies distinguish ownership, implementation, recorded tests and deployment status.
+
+EDUCATION AND TRAINING
+
+B.S. Bioinformatics | University of Arizona Online | IN PROGRESS | Expected December 2027 | Cumulative GPA 3.483
+
+Google Data Analytics Professional Certificate, 2024; Global Career Accelerator Python and Data training, 2025. Credential history is documented in existing approved materials.
+
+Available immediately for fully home-based work. Occasional internal meetings acceptable.

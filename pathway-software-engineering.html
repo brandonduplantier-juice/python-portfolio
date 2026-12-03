@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   Software engineering | Brandon Duplantier
+  </title>
+  <link href="evidence.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <main>
+   <nav aria-label="Portfolio navigation">
+    <a href="index.html">
+     Portfolio
+    </a>
+    <a href="skills.html">
+     Skills and evidence
+    </a>
+    <a href="qualifications.html">
+     Education and training
+    </a>
+    <a href="mailto:brandon.duplantier@gmail.com">
+     Contact
+    </a>
+   </nav>
+   <p class="eyebrow">
+    Hiring pathway
+   </p>
+   <h1>
+    Software engineering
+   </h1>
+   <p>
+    <a href="resumes/software-engineering.pdf">
+     Download the targeted resume (PDF)
+    </a>
+   </p>
+   <p>
+    Evidence comes from paid employment, independent projects and coursework. Project tools are not presented as professional tenure or unaided language mastery.
+   </p>
+   <div class="grid">
+    <article class="box">
+     <h2>
+      <a href="case-study-loadout-oracle.html">
+       Loadout Oracle: Destiny 2 Loadout Sharing
+      </a>
+     </h2>
+     <p>
+      Loadout Oracle is a web application that lets Destiny 2 players share complete character setups with one link. It connects securely to a player's game account, retrieves live inventory data, and scores thousands of possible equipment combinations based on what the player is trying to build. The project also gave me experience maintaining a live application after launch. When an outside bot protection service started blocking legitimate traffic, I had to identify the cause and change the application so users could access it again.
+     </p>
+     <p>
+      Public source and previously published hosted application; external service availability is checked separately.
+     </p>
+    </article>
+    <article class="box">
+     <h2>
+      <a href="case-study-craftpath.html">
+       CraftPath: Path of Exile 2 Optimizer
+      </a>
+     </h2>
+     <p>
+      CraftPath helps players make better decisions in a game where crafting an item can involve a large number of possible outcomes. The application calculates the odds of those outcomes and helps users compare their options before spending valuable resources. It is available as a browser application and as a downloadable version that uses live market prices. Building the calculation engine was only part of the work. I also had to manage releases, maintain versioned downloads, publish the repository, and make sure both versions stayed usable as the project changed.
+     </p>
+     <p>
+      Public source; optimizer implementation documented. Live market features require the owner's local authorization and are not enabled by this portfolio.
+     </p>
+    </article>
+    <article class="box">
+     <h2>
+      <a href="case-study-beauty-platform.html">
+       Beauty Storefront and Merchant Platform
+      </a>
+     </h2>
+     <p>
+      An online beauty store and the phone-friendly back office that runs it, built as two separate apps. Shoppers can browse, build routines, and try makeup shades on a photo in the browser, with photos staying on their own device. The owner manages products, stock, orders, and reports from a phone. I owned the product, the architecture decisions, the quality gates, and every release, and directed AI coding assistants to write the code. 1,408 automated tests passing locally as of Nov 23, 2026. Daily encrypted backups with a restore drill, and one full database recovery run and passed. Traced a database outage to a single background check and cut its data use from about 986 KB per call to about 12 bytes. Runs at $0 fixed monthly cost. Unlaunched. Code and preview are private.
+     </p>
+     <p>
+      Documented portfolio project
+     </p>
+    </article>
+    <article class="box">
+     <h2>
+      <a href="case-study-unphucked.html">
+       UNPHUCKED: Money, Body, and Life App
+      </a>
+     </h2>
+     <p>
+      A phone app that takes the mental load out of money, health, and daily routines: one place for bills and budgets, workouts and food, and recurring chores, with a short list of what to do next. Built for people who are not comfortable with technology. Phone app in React Native (Expo) and TypeScript, server in Python with PostgreSQL. The design rule is that private financial and health records are encrypted on the user's phone so that the operator cannot read them. Moving every feature to that model is the current work, and it has not yet had an independent security review. Private Android beta builds exist with a built-in updater. On-phone verification is in progress and there is no iPhone build yet. As of Nov 19, 2026: 484 server tests and 281 phone tests passing, plus 20 tests of the phone talking to a live test server. Every status report separates built, tested, and verified on a device. I directed product, privacy requirements, and release approval, with AI coding assistants writing the code. Unlaunched. Code is private.
+     </p>
+     <p>
+      Documented portfolio project
+     </p>
+    </article>
+    <article class="box">
+     <h2>
+      <a href="case-study-night-shift.html">
+       Night Shift (working title): Co-op Physics Comedy Game
+      </a>
+     </h2>
+     <p>
+      A cooperative 3 D comedy game where players are night staff at a haunted museum, rebuilding exhibits before the morning inspection while things go wrong around them. Designed for 1 to 6 players. Built in Unity 6 with C#, with Python and PowerShell tooling and a scripted Blender pipeline for 3 D assets. One full round is playable from start to finish. In multiplayer, the host decides outcomes, so when two players grab the same object at once exactly one wins. That was tested with two copies of the game running against each other under added network delay. Disruptive events come from a seeded system, so the same seed replays the same sequence and bugs can be reproduced. As of Nov 19, 2026: 145 automated tests passing locally (72 logic, 73 in-game), about 45,000 lines of C#. Newer work is still in testing. I directed design, quality gates, and releases, with an AI coding assistant writing most of the code. Windows only so far. Unlaunched. Code is private.
+     </p>
+     <p>
+      Documented portfolio project
+     </p>
+    </article>
+    <article class="box">
+     <h2>
+      <a href="case-study-genomic-ai.html">
+       Does Genomic AI Beat the Cheap Baselines?
+      </a>
+     </h2>
+     <p>
+      A self-funded research project testing whether a large AI model trained on DNA can predict the measured effect of DNA changes better than older, cheaper scoring methods. The first experiment used a public lab dataset of 3,893 single-letter changes in the BRCA 1 gene (Findlay et al., Nature 2018). I ran a 7-billion-parameter DNA model (Evo 2) on one home graphics card, kept the big model frozen, and trained a small prediction layer on top. Scoring held out one whole region of the gene at a time across 12 regions, and every method was compared on the same 3,593 variants. Result: the established scores performed better. I reported that and stopped, with no tuning until something won. Data checks matched the published figures, with zero reference mismatches when placing variants on the genome. Computer analysis on lab data only, not clinical, not peer reviewed. AI assistants were used for engineering and review under my direction. Code is private.
+     </p>
+     <p>
+      Documented portfolio project
+     </p>
+    </article>
+    <article class="box">
+     <h2>
+      <a href="case-study-qsar.html">
+       Building for a Search and Rescue Team in Western Alaska
+      </a>
+     </h2>
+     <p>
+      My current work, for a search and rescue organization covering a remote part of western Alaska with no roads in. Six tools, each answering one question a search leader actually asks. The one I am most pleased with closed a gap that left iPhone users unable to either see or file a casualty request, because their version of the mapping app does not have that feature and cannot be modified. Rather than wait for a vendor, two small services use plain map markers as the transport, and the parser can tell the difference between a blank template and someone typing in a hurry, so it neither files an empty casualty nor throws away a real one. The rest covers a coverage model that reports a probability and refuses to declare an area searched, a callout report that will not claim a pattern until enough data supports it and hides counts small enough to identify a person in a small village, a vitals framework that raises attention but never calls an emergency on its own, and a crew board whose login fails closed because the alternative to a broken feature is a location leak. Published with the organization’s approval.
+     </p>
+     <p>
+      Documented portfolio project
+     </p>
+    </article>
+    <article class="box">
+     <h2>
+      <a href="case-study-omega.html">
+       Omega: Engineering Workflow Framework
+      </a>
+     </h2>
+     <p>
+      A local Python framework separating planning, task state, routing and resource policy.
+     </p>
+     <p>
+      Private development framework. No uptime, autonomous completion rate or performance advantage is asserted.
+     </p>
+    </article>
+    <article class="box">
+     <h2>
+      <a href="case-study-new-normal.html">
+       New Normal: Private Android Health App
+      </a>
+     </h2>
+     <p>
+      Local-first recording, reviewable nutrition workflows and recovery boundaries.
+     </p>
+     <p>
+      Private beta. Records inputs; no treatment, dose recommendation, rejection-risk model or clinical clearance claimed.
+     </p>
+    </article>
+    <article class="box">
+     <h2>
+      <a href="case-study-warframe-research.html">
+       Warframe Simulation and Build Research
+      </a>
+     </h2>
+     <p>
+      Reproducible simulation checks with provenance and explicit real-game limits.
+     </p>
+     <p>
+      Private unofficial fan research. Code checks do not establish game parity or a level-cap clear.
+     </p>
+    </article>
+    <article class="box">
+     <h2>
+      <a href="case-study-controller-software.html">
+       Left-Handed Controller Software
+      </a>
+     </h2>
+     <p>
+      Input parsing, calibration, remapping and safety validation in a private Windows application.
+     </p>
+     <p>
+      Private Founder Edition, software-only development. Hardware work suspended; no game-policy approval or universal compatibility claimed.
+     </p>
+    </article>
+    <article class="box">
+     <h2>
+      <a href="case-study-fame.html">
+       Community Workflow Automation
+      </a>
+     </h2>
+     <p>
+      Consent-aware modular automation, documented without private community records.
+     </p>
+     <p>
+      Private release-candidate project; source, community identities and private records withheld.
+     </p>
+    </article>
+   </div>
+   <footer>
+    Brandon Duplantier ·
+    <a href="index.html#career-pathways">
+     Targeted resumes
+    </a>
+    · Evidence reviewed December 2, 2026. Private source and personal data are excluded.
+   </footer>
+  </main>
+ </body>
+</html>
