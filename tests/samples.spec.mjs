@@ -81,3 +81,14 @@ test('inventory download, themes, code fallback and no-JS access',async({page,br
   await page.goto(base+'lab.html');const event=page.waitForEvent('download');await page.getByRole('link',{name:'Download sample inventory'}).click();expect(readFileSync(await(await event).path(),'utf8')).toContain('Publication safety');
   const context=await browser.newContext({javaScriptEnabled:false});const plain=await context.newPage();await plain.goto(base+'lab.html');await expect(plain.locator('.sample-card')).toHaveCount(samples.length);await plain.goto(base+'case-study-unphucked.html');await expect(plain.locator('noscript a[href^="img/unphucked-"]')).toHaveCount(8);await context.close();
 });
+
+for(const width of [320,1440]) test(`sample feedback preserves surrounding layout at ${width}`,async({page})=>{
+  await page.setViewportSize({width,height:1000});await page.emulateMedia({reducedMotion:'reduce'});
+  await page.goto(base+'sample-review-undo.html');await page.evaluate(()=>document.fonts.ready);
+  const box=()=>page.locator('.interactive-sample').boundingBox();const before=await box();
+  for(const name of ['Approve','Prepare proposal','Approve','Save a later edit','Undo','Reset example']){
+    await page.getByRole('button',{name,exact:true}).click();expect(Math.abs((await box()).height-before.height)).toBeLessThan(.1);
+  }
+  await page.goto(base+'sample-known-budget.html');await page.evaluate(()=>document.fonts.ready);const initial=await box();
+  for(const value of ['', '0', '-1','1800']){await page.locator('[name="bills"]').fill(value);expect(Math.abs((await box()).height-initial.height)).toBeLessThan(.1);}
+});

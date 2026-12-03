@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { budget, portion, responseCurve, probability, classification, publicCount, ReviewExample, ReplayExample } from '../studio/sample-models.mjs';
@@ -56,4 +56,11 @@ test('publication inventory and screenshot provenance remain complete and safe',
   const captures=JSON.parse(readFileSync(new URL('../samples/unphucked-capture-provenance.json',import.meta.url),'utf8'));
   assert.equal(captures.length,8);
   for(const capture of captures){const bytes=readFileSync(new URL('../img/unphucked-'+capture.screen+'.png',import.meta.url));assert.equal(bytes.subarray(0,8).toString('hex'),'89504e470d0a1a0a');assert.equal(createHash('sha256').update(bytes).digest('hex'),capture.sha256);}
+});
+
+test('public HTML remains readable UTF-8 and skill facets are case-consistent',()=>{
+  const root=new URL('../',import.meta.url);
+  for(const file of readdirSync(root).filter(x=>x.endsWith('.html'))){const html=readFileSync(new URL(file,root),'utf8');assert.ok(!/â€|Ã©|�/.test(html),file);}
+  const skills=JSON.parse(readFileSync(new URL('../work-samples.json',import.meta.url),'utf8')).flatMap(s=>s.skills);
+  const unique=new Set(skills);assert.equal(new Set([...unique].map(s=>s.toLowerCase())).size,unique.size);
 });
