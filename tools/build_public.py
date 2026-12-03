@@ -6,7 +6,7 @@ import os
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / ".portfolio-public"
 PUBLIC_FOLDERS = {
-    "studio": {".css", ".js", ".json", ".woff2", ".svg", ".webp", ".txt"},
+    "studio": {".css", ".js", ".mjs", ".json", ".woff2", ".svg", ".webp", ".txt"},
     "resumes": {".pdf"},
     "img": {".jpg", ".png", ".webp"},
 }

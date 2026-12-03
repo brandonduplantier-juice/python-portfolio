@@ -77,6 +77,22 @@ def directory_html(projects):
         lines.extend(['</ul>', '</details>'])
     lines.extend(['</div><a class="textlink" href="work.html">Advanced project filters →</a></section>'])
     return "\n".join(lines)
+def capability_panels():
+    """Reserve every natural panel size without duplicating the content source."""
+    capabilities = json.loads((ROOT / "studio/capabilities.json").read_bytes())
+    panels = []
+    for index, item in enumerate(capabilities):
+        links = [*item["projects"], {"href": item["role"]["href"],
+                 "name": item["role"]["name"] + " pathway →"}]
+        anchors = "".join(f'<a href="{escape(link["href"])}">{escape(link["name"])}</a>'
+                          for link in links)
+        state = ' inert aria-hidden="true"' if index else ''
+        panels.append(f'<div class="map-panel" data-panel="{index}"{state}><div>'
+                      f'<strong>{escape(item["title"])}</strong><p>{escape(item["description"])}</p>'
+                      f'</div><div class="map-links">{anchors}</div></div>')
+    return '<div id="map-detail" class="map-detail" aria-live="polite">' + "".join(panels) + '</div>'
+
+
 def refresh(check):
     projects = json.loads((ROOT / "project-evidence.json").read_bytes())
     catalog = {project["id"]: project for project in projects}
@@ -90,6 +106,8 @@ def refresh(check):
             raise ValueError("Archive and evidence manifest differ")
         rendered = REGION.sub(lambda match: card_copy(catalog[match[1]]), original)
         if page.name == "index.html":
+            rendered = re.sub(r'<div id="map-detail".*?(?=<a class="atlas-index")',
+                              lambda _: capability_panels(), rendered, flags=re.DOTALL)
             start, end = "<!-- directory -->", "<!-- end directory -->"
             before, remaining = rendered.split(start)
             _, after = remaining.split(end)

@@ -1433,3 +1433,91 @@ select {
 .report-export { margin: 1.5rem 0 2rem; }
 .report-export img { width: 100%; height: auto; }
 .report-export figcaption { margin-top: .65rem; color: var(--muted); }
+
+/* Portfolio 3.2: intrinsic Atlas sizing, restrained motion, readable wide layouts. */
+.map-face { background-image: linear-gradient(#88938018 1px, transparent 1px), linear-gradient(90deg, #88938018 1px, transparent 1px); background-size: 28px 28px; }
+.map-face > .contour-art { stroke: none; stroke-dasharray: none; opacity: 1; }
+.map-face > .connections { z-index: 1; }
+.connections path.selected { stroke: #ffd38e; stroke-width: .48; opacity: 1; }
+.map-center, .pin { z-index: 2; }
+.map-detail { display: grid; grid-template-columns: minmax(0,1fr); padding: 0; min-height: 0; }
+.map-panel { grid-area: 1/1; display: grid; grid-template-columns: 1.1fr 1fr; gap: 12px; padding: 14px 18px; visibility: visible; opacity: 1; min-width: 0; }
+.map-panel[inert] { visibility: hidden; opacity: 0; pointer-events: none; }
+.map-panel > *, .map-links a { min-width: 0; overflow-wrap: anywhere; }
+.resume-download { font-size: .82rem; align-self: center; white-space: nowrap; }
+.resume-toolbar { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; padding-block: 20px; border-bottom: 1px solid var(--line); }
+.resume-main { max-width: 1060px; padding-block: 32px 70px; }
+.resume-main h1 { font-size: clamp(1.7rem,4vw,2.8rem); line-height: 1.15; margin-bottom: 20px; }
+.resume-choice { display: grid; gap: 6px; max-width: 480px; margin-bottom: 16px; }
+.resume-choice select { padding: 10px; background: var(--panel); border: 1px solid var(--line); max-width: 100%; }
+#pdf-status { color: var(--muted); margin-block: 16px 24px; }
+#pdf-pages figure { margin-block: 0 28px; }
+#pdf-pages canvas { display: block; width: 100%; height: auto; background: white; box-shadow: 0 8px 28px #0003; }
+#pdf-pages figcaption { margin-top: 8px; color: var(--muted); font-size: .85rem; }
+#pdf-text { border: 1px solid var(--line); padding: 16px; }
+#pdf-text p { white-space: pre-wrap; margin-block: 18px; }
+@media (min-width: 1440px) {
+  .frame { width: calc(100% - 112px); max-width: 1680px; }
+  .hero { grid-template-columns: minmax(0,.92fr) minmax(0,1.08fr); gap: clamp(55px,5vw,110px); }
+  .hero .intro { max-width: 620px; }
+  .hero h1 { font-size: clamp(7.1rem,7vw,8.5rem); }
+  .resume-main { max-width: 1060px; }
+}
+@media (max-width: 480px) {
+  .map-panel { grid-template-columns: minmax(0,1fr); gap: 10px; padding: 14px; }
+  .map-links { align-self: start; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  :root { --ease-out: cubic-bezier(.22,1,.36,1); }
+  body, .mast, .project, .band, .foot { transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease; }
+  .hero .intro { animation: none; }
+  .hero .intro > * { animation: settle 480ms var(--ease-out) both; }
+  .hero .intro > :nth-child(2) { animation-delay: 35ms; }
+  .hero .intro > :nth-child(3) { animation-delay: 70ms; }
+  .hero .intro > :nth-child(n+4) { animation-delay: 100ms; }
+  .contour-art path { animation: trace-contour 1000ms var(--ease-out) both; }
+  .contour-art path:nth-child(3n) { animation-delay: 60ms; }
+  .contour-art path:nth-child(3n+1) { animation-delay: 110ms; }
+  .map-panel { transition: opacity 160ms ease, transform 220ms var(--ease-out), visibility 160ms; transform: translateY(0); }
+  .map-panel[inert] { transform: translateY(3px); }
+  .connections path { transition: stroke 180ms ease, stroke-width 180ms ease, opacity 180ms ease; }
+  .pin i { transition: background-color 140ms ease, box-shadow 180ms ease, transform 180ms var(--ease-out); }
+  .pin:hover i, .pin:focus-visible i { transform: scale(1.25); }
+  .pin:active i { transform: scale(.9); }
+  .btn:active, .contact-nav:active { transform: translateY(0) scale(.98); }
+  .project-art img, .project-art svg { transition: transform 350ms var(--ease-out); }
+  .project:hover .project-art img, .project:focus-within .project-art img { transform: scale(1.025); }
+  .project-art { overflow: clip; }
+  .project h3 span, .textlink, .directory-groups li a > span:last-child { transition: transform 180ms var(--ease-out), color 160ms ease; }
+  .project:hover h3 span { display: inline-block; transform: translate(2px,-2px); }
+  .directory-groups li a:hover > span:last-child { transform: translateX(3px); }
+  #main-nav a { position: relative; }
+  #main-nav a::after { content: ''; position: absolute; height: 1px; background: var(--gold); inset: auto 0 -5px; transform: scaleX(0); transform-origin: left; transition: transform 180ms var(--ease-out); }
+  #main-nav a:hover::after, #main-nav a:focus-visible::after { transform: scaleX(1); }
+  .lab-controls button, .quick button, .clear, .theme, summary { transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease; }
+  .section-intro h2, .directory-heading h2 { animation: settle 450ms var(--ease-out); }
+  @supports (animation-timeline: view()) {
+    .project { animation: settle 1ms linear both; animation-timeline: view(); animation-range: entry 0% entry 28%; }
+  }
+  @keyframes settle { from { transform: translateY(8px); } to { transform: translateY(0); } }
+  @keyframes trace-contour { from { stroke-dasharray: 1; stroke-dashoffset: 1; opacity: .55; } to { stroke-dasharray: 1; stroke-dashoffset: 0; opacity: 1; } }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* Lab descriptions share their maximum intrinsic size, just like the Atlas. */
+.stage-info { display: grid; min-height: 0; }
+.stage-panel { grid-area: 1/1; margin: 0; min-width: 0; }
+.stage-panel[inert] { visibility: hidden; pointer-events: none; }
+.lab-controls button:hover:not(:disabled), .quick button:hover, .clear:hover { border-color: var(--gold); }
+.lab-controls button:active:not(:disabled) { background: var(--lift); }
+.lab-controls button:disabled { cursor: default; opacity: .55; }
+@media (prefers-reduced-motion: no-preference) {
+  .stage-panel { transition: opacity 160ms ease, visibility 160ms; opacity: 1; }
+  .stage-panel[inert] { opacity: 0; }
+}
+
+.run-status { display: grid; }
+.run-status > p { grid-area: 1/1; }
+.run-status > [inert] { visibility: hidden; }

@@ -1,6 +1,12 @@
 name: Portfolio checks
 on:
   pull_request:
+  workflow_dispatch:
+    inputs:
+      public_url:
+        description: Optional deployed URL for browser verification
+        required: false
+        type: string
   push:
     branches: [main]
 permissions:
@@ -33,3 +39,41 @@ jobs:
             sleep 1
           done
           PORTFOLIO_BROWSER_CHANNEL=chrome npx playwright test tests/portfolio.browser.spec.mjs --workers=1
+  refinement:
+    runs-on: ubuntu-24.04
+    env:
+      PORTFOLIO_TEST_URL: ${{ inputs.public_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --package-lock=false @playwright/test@1.56.1
+      - run: npx playwright install --with-deps firefox ffmpeg
+      - name: Build candidate and immutable production baseline
+        run: |
+          python3 tools/build_public.py
+          mkdir -p /tmp/portfolio-before
+          git archive c994ee9 | tar -x -C /tmp/portfolio-before
+          (cd /tmp/portfolio-before && python3 tools/build_public.py)
+      - name: Record before and after; verify interaction and PDF rendering
+        run: |
+          python3 -m http.server --directory .portfolio-public 8765 --bind 127.0.0.1 > /tmp/after-http.log 2>&1 &
+          python3 -m http.server --directory /tmp/portfolio-before/.portfolio-public 8766 --bind 127.0.0.1 > /tmp/before-http.log 2>&1 &
+          npx playwright test --config playwright.refinement.config.mjs
+      - name: Measure baseline and candidate Lighthouse
+        if: always()
+        run: |
+          mkdir -p refinement-lighthouse
+          npx --yes lighthouse@13.0.1 http://127.0.0.1:8766 --chrome-flags="--headless --no-sandbox" --only-categories=performance,accessibility --output=json --output=html --output-path=refinement-lighthouse/before --quiet
+          npx --yes lighthouse@13.0.1 http://127.0.0.1:8765 --chrome-flags="--headless --no-sandbox" --only-categories=performance,accessibility --output=json --output=html --output-path=refinement-lighthouse/after --quiet
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: portfolio-3-2-browser-evidence
+          path: |
+            refinement-results
+            refinement-report
+            refinement-lighthouse
