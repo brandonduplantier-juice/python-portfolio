@@ -18,13 +18,64 @@
 <header class="frame page-head"><a class="crumb" href="index.html#career-pathways">← Career pathways</a>
 <p class="eyeline">HIRING PATHWAY</p>
 <h1>Bioinformatics and computational biology</h1>
-<p>Measure what generalizes beyond a training sample.</p>
+<p>I study aging using public datasets. Two questions run through my work: does the result hold in a second cohort, and did I choose the right unit of comparison?</p>
 <div class="actions"><a class="btn primary" href="resumes/bioinformatics.pdf">Targeted résumé (PDF) ↗</a><a class="btn" href="qualifications.html">Education and training →</a></div></header>
 <section class="frame band">
 <p class="eyeline">RELEVANT SKILLS</p>
-<div class="skills"><a class="skill" href="skills.html#android">Android</a><a class="skill" href="skills.html#anndata">AnnData</a><a class="skill" href="skills.html#bioinformatics">Bioinformatics</a><a class="skill" href="skills.html#cox-ph">Cox PH</a><a class="skill" href="skills.html#deseq2">DESeq 2</a><a class="skill" href="skills.html#data-validation">Data Validation</a><a class="skill" href="skills.html#documentation">Documentation</a><a class="skill" href="skills.html#elastic-net">Elastic Net</a><a class="skill" href="skills.html#evidence-grading">Evidence grading</a><a class="skill" href="skills.html#evo-2">Evo 2</a><a class="skill" href="skills.html#kaplan-meier">Kaplan-Meier</a><a class="skill" href="skills.html#plotly">Plotly</a></div>
+<div class="skills"><a class="skill" href="skills.html#bioinformatics">Bioinformatics</a><a class="skill" href="skills.html#python">Python</a><a class="skill" href="skills.html#research-methods">Research Methods</a><a class="skill" href="skills.html#data-validation">Data Validation</a><a class="skill" href="skills.html#elastic-net">Elastic Net</a></div>
 <h2>Project <em>evidence.</em></h2>
 <div class="archive-grid">
+<article class="project">
+<!-- project-copy: dna-methylation -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Life sciences</span>
+    <span>Published analysis</span>
+  </div>
+  <h3><a class="stretch" href="case-study-dna-methylation.html">DNA methylation aging clock <span aria-hidden="true">↗</span></a></h3>
+  <p>Can a model estimate age from methylation patterns in a separate cohort?</p>
+  <p class="result">On a separate cohort of 689 people, the model’s age estimates were off by 6.36 years on average.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#python">Python</a>
+    <a class="skill" href="skills.html#scikit-learn">scikit-learn</a>
+    <a class="skill" href="skills.html#elastic-net">Elastic Net</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="project">
+<!-- project-copy: biological-age-mortality -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Life sciences</span>
+    <span>Published analysis</span>
+  </div>
+  <h3><a class="stretch" href="case-study-biological-age-mortality.html">Biological age and mortality <span aria-hidden="true">↗</span></a></h3>
+  <p>How does biological age relate to mortality at the population level?</p>
+  <p class="result">I analyzed linked records for 28,510 adults and reported adjusted associations.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#streamlit">Streamlit</a>
+    <a class="skill" href="skills.html#lifelines">lifelines</a>
+    <a class="skill" href="skills.html#cox-ph">Cox PH</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="project">
+<!-- project-copy: single-cell -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Life sciences</span>
+    <span>Published analysis</span>
+  </div>
+  <h3><a class="stretch" href="case-study-single-cell.html">Single-cell aging pathways <span aria-hidden="true">↗</span></a></h3>
+  <p>Treating individual cells as independent observations can distort comparisons.</p>
+  <p class="result">The pipeline groups counts by animal before estimating expression differences.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#python">Python</a>
+    <a class="skill" href="skills.html#pydeseq2">pydeseq 2</a>
+    <a class="skill" href="skills.html#anndata">AnnData</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
 <article class="project"><!-- project-copy: aging-clock-dashboard -->
 <div class="project-copy">
   <div class="project-meta">
@@ -50,28 +101,11 @@
   </div>
   <h3><a class="stretch" href="case-study-genomic-ai.html">Genomic AI vs. baselines <span aria-hidden="true">↗</span></a></h3>
   <p>Can a large frozen model outperform established scores on the same variants?</p>
-  <p class="result">Established scores won the held-out comparison. I documented the negative result.</p>
+  <p class="result">The established scores beat the larger model on held-out data. I reported that result and stopped.</p>
   <div class="skills">
     <a class="skill" href="skills.html#python">Python</a>
     <a class="skill" href="skills.html#pytorch">PyTorch</a>
     <a class="skill" href="skills.html#evo-2">Evo 2</a>
-  </div>
-</div>
-<!-- end project-copy --></article>
-<article class="project">
-<!-- project-copy: biological-age-mortality -->
-<div class="project-copy">
-  <div class="project-meta">
-    <span>Life sciences</span>
-    <span>Published analysis</span>
-  </div>
-  <h3><a class="stretch" href="case-study-biological-age-mortality.html">Biological age and mortality <span aria-hidden="true">↗</span></a></h3>
-  <p>How does biological age relate to mortality at the population level?</p>
-  <p class="result">I analyzed linked records for 28,510 adults and reported adjusted associations.</p>
-  <div class="skills">
-    <a class="skill" href="skills.html#streamlit">Streamlit</a>
-    <a class="skill" href="skills.html#lifelines">lifelines</a>
-    <a class="skill" href="skills.html#cox-ph">Cox PH</a>
   </div>
 </div>
 <!-- end project-copy --></article>
@@ -110,40 +144,6 @@
 </div>
 <!-- end project-copy --></article>
 <article class="project">
-<!-- project-copy: dna-methylation -->
-<div class="project-copy">
-  <div class="project-meta">
-    <span>Life sciences</span>
-    <span>Published analysis</span>
-  </div>
-  <h3><a class="stretch" href="case-study-dna-methylation.html">DNA methylation aging clock <span aria-hidden="true">↗</span></a></h3>
-  <p>Can a model estimate age from methylation patterns in a separate cohort?</p>
-  <p class="result">The 176-marker model recorded 6.36 years mean absolute error in 689 independent samples.</p>
-  <div class="skills">
-    <a class="skill" href="skills.html#python">Python</a>
-    <a class="skill" href="skills.html#scikit-learn">scikit-learn</a>
-    <a class="skill" href="skills.html#elastic-net">Elastic Net</a>
-  </div>
-</div>
-<!-- end project-copy --></article>
-<article class="project">
-<!-- project-copy: single-cell -->
-<div class="project-copy">
-  <div class="project-meta">
-    <span>Life sciences</span>
-    <span>Published analysis</span>
-  </div>
-  <h3><a class="stretch" href="case-study-single-cell.html">Single-cell aging pathways <span aria-hidden="true">↗</span></a></h3>
-  <p>Treating individual cells as independent observations can distort comparisons.</p>
-  <p class="result">The pipeline groups counts by animal before estimating expression differences.</p>
-  <div class="skills">
-    <a class="skill" href="skills.html#python">Python</a>
-    <a class="skill" href="skills.html#pydeseq2">pydeseq 2</a>
-    <a class="skill" href="skills.html#anndata">AnnData</a>
-  </div>
-</div>
-<!-- end project-copy --></article>
-<article class="project">
 <!-- project-copy: new-normal -->
 <div class="project-copy">
   <div class="project-meta">
@@ -152,7 +152,7 @@
   </div>
   <h3><a class="stretch" href="case-study-new-normal.html">New Normal <span aria-hidden="true">↗</span></a></h3>
   <p>Keeping food, training, lab history and routine reminders together takes careful record handling.</p>
-  <p class="result">The private Android beta has recorded emulator checks for upgrades and recovery.</p>
+  <p class="result">I defined how the app should preserve existing records through upgrades, recipe edits and reminder changes.</p>
   <div class="skills">
     <a class="skill" href="skills.html#android">Android</a>
     <a class="skill" href="skills.html#data-validation">Data Validation</a>
@@ -164,4 +164,4 @@
 <div class="frame">
 <div><span class="eyeline">CONTACT</span>
 <h2>Let’s talk <em>work.</em></h2><a class="textlink" href="mailto:brandon.duplantier@gmail.com">brandon.duplantier@gmail.com ↗</a></div>
-<nav aria-label="Professional links"><a href="resume.pdf">Résumé (PDF)</a><a href="https://www.linkedin.com/in/charles-brandon-duplantier/">LinkedIn ↗</a><a href="https://github.com/brandonduplantier-juice">GitHub ↗</a><a href="qualifications.html">Education and training</a></nav></div></footer></body></html>
+<nav aria-label="Professional links"><a href="skills.html">Skills and projects</a><a href="resume.pdf">Résumé (PDF)</a><a href="https://www.linkedin.com/in/charles-brandon-duplantier/">LinkedIn ↗</a><a href="https://github.com/brandonduplantier-juice">GitHub ↗</a><a href="qualifications.html">Education and training</a></nav></div></footer></body></html>

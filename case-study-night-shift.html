@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Night Shift (working title): Co-op Physics Comedy Game | Brandon Duplantier</title>
-<meta name="description" content="Two players grabbing the same exhibit need one consistent outcome. A playable co-op museum game tested host authority under simulated network delay.">
+<meta name="description" content="Two players grabbing the same exhibit need one consistent outcome. I directed a two-player test of what happens when both players grab the same museum exhibit.">
 <meta name="theme-color" content="#141719">
 <link rel="icon" href="studio/mark.svg">
 <script src="studio/theme.js"></script>
@@ -23,35 +23,17 @@
 <div class="frame case-lead">
 <figure class="project-art night"><img src="studio/night-shift.webp" width="1200" height="675" loading="lazy" alt="In-game museum hall from the Night Shift prototype"><figcaption>In-game capture</figcaption></figure>
 <div class="outcome">
-<p class="eyeline">PROJECT OUTCOME</p>
-<h2>A playable co-op museum game tested host authority under simulated network delay.</h2>
-<p>Playable prototype</p></div></div>
+<p class="eyeline">AT A GLANCE</p>
+<h2>I directed a two-player test of what happens when both players grab the same museum exhibit.</h2></div></div>
 <div class="frame case-layout">
 <aside>
-<nav class="chapter-links" aria-label="Case study contents"><a href="#section-0">Overview</a><a href="#section-8">Validation</a><a href="#field-notes">Field notes</a><a href="#technical">Engineering details</a></nav></aside>
+<nav class="chapter-links" aria-label="Case study contents"><a href="#section-0">Overview</a><a href="#section-8">A closer look</a><a href="#field-notes">Field notes</a><a href="#technical">Engineering details</a></nav></aside>
 <div class="reading">
-<section id="section-0">
-<h2>
-     Executive summary
-    </h2>
-<p>
-     A cooperative 3 D comedy game where players are night staff at a haunted museum, rebuilding exhibits before the morning inspection while things go wrong around them. Designed for 1 to 6 players. Built in Unity 6 with C#, with Python and PowerShell tooling and a scripted Blender pipeline for 3 D assets. One full round is playable from start to finish. In multiplayer, the host decides outcomes, so when two players grab the same object at once exactly one wins. That was tested with two copies of the game running against each other under added network delay. Disruptive events come from a seeded system, so the same seed replays the same sequence and bugs can be reproduced. As of Nov 19, 2026: 145 automated tests passing locally (72 logic, 73 in-game), about 45,000 lines of C#. Newer work is still in testing. I directed design, quality gates, and releases, with an AI coding assistant writing most of the code. Windows only so far. Unlaunched. Code is private.
-    </p>
-</section>
+<section id="section-0"><h2>My work</h2><p>I designed a co-op museum game around a physical problem: two players reach for the same exhibit at the same time. The host decides who gets it. I directed development and tested that rule with two copies of the game and added network delay. The images below come from the playable prototype.</p></section>
 <span class="legacy-anchor" id="section-3" aria-hidden="true"></span>
-<section id="section-8">
-<h2>
-     Verified testing and validation
-    </h2>
-<p>A playable co-op museum game tested host authority under simulated network delay.</p>
-</section>
-<details class="appendix" id="technical"><summary>Engineering details and sources</summary>
-<section id="section-1">
-<h2>
-     Problem being solved
-    </h2>
-<p>Two players grabbing the same exhibit need one consistent outcome.</p>
-</section>
+<section id="section-8"><h2>A closer look</h2><p>The November 19 build passed 72 logic tests and 73 in-game tests. Two-player local sessions covered the contested grab. Multiplayer behavior with three to six players remains untested.</p></section>
+<details class="appendix" id="technical"><summary>Tools, methods and sources</summary>
+<span class="legacy-anchor" id="section-1" aria-hidden="true"></span>
 <span class="legacy-anchor" id="section-2" aria-hidden="true"></span>
 <section id="section-4">
 <h2>
@@ -82,46 +64,19 @@
 <h2>System architecture</h2><ol class="steps"><li>Player action</li><li>Host authority</li><li>Shared outcome</li></ol></section>
 <section id="section-6">
 <h2>
-     Implementation approach
+     How it works
     </h2>
-<p>
-     A cooperative 3 D comedy game where players are night staff at a haunted museum, rebuilding exhibits before the morning inspection while things go wrong around them. Designed for 1 to 6 players. Built in Unity 6 with C#, with Python and PowerShell tooling and a scripted Blender pipeline for 3 D assets. One full round is playable from start to finish. In multiplayer, the host decides outcomes, so when two players grab the same object at once exactly one wins. That was tested with two copies of the game running against each other under added network delay. Disruptive events come from a seeded system, so the same seed replays the same sequence and bugs can be reproduced. As of Nov 19, 2026: 145 automated tests passing locally (72 logic, 73 in-game), about 45,000 lines of C#. Newer work is still in testing. I directed design, quality gates, and releases, with an AI coding assistant writing most of the code. Windows only so far. Unlaunched. Code is private.
-    </p>
+<p>The host resolves simultaneous grabs. Seeded events make it possible to replay a sequence and investigate a bug. I used Unity, C# and a scripted Blender pipeline for the prototype.</p>
 </section>
 <span class="legacy-anchor" id="section-7" aria-hidden="true"></span>
 <span class="legacy-anchor" id="section-10" aria-hidden="true"></span>
-<section id="section-11">
-<h2>
-     Relevant professional skills
-    </h2>
-<p>
-     Software engineering · Software quality assurance
-    </p>
-</section>
-<section id="section-12">
-<h2>
-     Source and demonstration links
-    </h2>
-<p>
-     Private source is withheld. The sanitized summary and preserved project write-up provide the public evidence.
-    </p>
-</section></details>
-<details class="appendix" id="scope"><summary>Scope, limitations and AI assistance</summary>
-<span class="legacy-anchor" id="section-9" aria-hidden="true"></span>
-<section id="section-13">
-<h2>
-     Current project status
-    </h2>
-<p>Playable prototype.</p>
-</section>
-<span class="legacy-anchor" id="section-14" aria-hidden="true"></span>
-<section id="section-15"><h2>Development credit</h2><p><a href="about.html">How I work with AI coding assistants</a></p></section></details>
+<span class="legacy-anchor" id="section-11" aria-hidden="true"></span>
+<span class="legacy-anchor" id="section-12" aria-hidden="true"></span></details>
+<span aria-hidden="true" class="legacy-anchor" id="scope"></span><span aria-hidden="true" class="legacy-anchor" id="section-9"></span><span aria-hidden="true" class="legacy-anchor" id="section-13"></span><span aria-hidden="true" class="legacy-anchor" id="section-14"></span><span aria-hidden="true" class="legacy-anchor" id="section-15"></span>
 <section class="preserved-writeup" id="field-notes">
 
 
-<p class="label">
-     Project Write-up - In Development - Game
-    </p>
+
 <h2>
      Night Shift: Co-op
      <em>
@@ -164,7 +119,7 @@
     </h2>
 <hr/>
 <p>
-     A cooperative 3 D comedy game, working title Night Shift. Players are the night staff at a haunted museum. They have to repair and rebuild damaged exhibits before the morning inspection while supernatural events get in the way.
+     A cooperative 3D comedy game, working title Night Shift. Players are the night staff at a haunted museum. They have to repair and rebuild damaged exhibits before the morning inspection while supernatural events get in the way.
     </p>
 <p>
      It is designed for 1 to 6 players. The idea is that players physically depend on each other, for example by carrying heavy objects together, and that problems are funny and recoverable instead of punishing.
@@ -379,7 +334,7 @@
       Game, art, and audio work happen on separate branches and are merged through reviewed change requests.
      </li>
 <li>
-      3 D assets are produced by scripted Blender pipelines so they can be rebuilt the same way each time.
+      3D assets are produced by scripted Blender pipelines so they can be rebuilt the same way each time.
      </li>
 </ul>
 <h2>
@@ -414,8 +369,7 @@
     </h2>
 <hr/>
 <p>
-     I am the owner and final decision maker on this project. I set the requirements, decided what to build and in what order, set the rules for testing and evidence, reviewed the results, and approved every release.
-    </p>
+     I set the co-op rules and decided which failures had to be fixed before a multiplayer build was ready to test.</p>
 <p>
      The code was written by AI coding assistants working under my direction and review. I am describing that plainly because it is how the work was done. On the main line of development, 236 of 324 commits carry an AI coding assistant co-author line.
     </p>
@@ -434,4 +388,4 @@
 <div class="frame">
 <div><span class="eyeline">CONTACT</span>
 <h2>Let’s talk <em>work.</em></h2><a class="textlink" href="mailto:brandon.duplantier@gmail.com">brandon.duplantier@gmail.com ↗</a></div>
-<nav aria-label="Professional links"><a href="resume.pdf">Résumé (PDF)</a><a href="https://www.linkedin.com/in/charles-brandon-duplantier/">LinkedIn ↗</a><a href="https://github.com/brandonduplantier-juice">GitHub ↗</a><a href="qualifications.html">Education and training</a></nav></div></footer></body></html>
+<nav aria-label="Professional links"><a href="skills.html">Skills and projects</a><a href="resume.pdf">Résumé (PDF)</a><a href="https://www.linkedin.com/in/charles-brandon-duplantier/">LinkedIn ↗</a><a href="https://github.com/brandonduplantier-juice">GitHub ↗</a><a href="qualifications.html">Education and training</a></nav></div></footer></body></html>

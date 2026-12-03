@@ -1,5 +1,9 @@
 import { test, expect } from "@playwright/test";
 
+if (process.env.PORTFOLIO_BROWSER_CHANNEL) {
+  test.use({ channel: process.env.PORTFOLIO_BROWSER_CHANNEL });
+}
+
 const base = "http://127.0.0.1:8765/";
 for (const width of [320, 390, 768, 1024, 1440, 1920]) {
   test(
@@ -70,7 +74,8 @@ for (const width of [320, 390, 768, 1024, 1440, 1920]) {
         .click();
       await expect(page.locator("h1")).toHaveText("Software quality assurance");
       await page.locator('h3 a[href="case-study-new-normal.html"]').click();
-      await expect(page.locator('section[id^="section-"]')).toHaveCount(16);
+      await expect(page.locator('[id^="section-"]')).toHaveCount(16);
+      await expect(page.getByRole("heading", { name: "My role", exact: true })).toBeVisible();
       await page
         .locator('.page-head .skills a[href="skills.html#data-validation"]')
         .click();

@@ -35,3 +35,11 @@ These are simulated review perspectives. No external hiring manager, designer or
 - All seven downloadable résumé files matched the staged originals byte for byte. The build stages visitor-facing HTML, styles, scripts, illustrations, public evidence and résumés. Tests, internal guidance, project working files and repository documentation stay in Git. A targeted scan found no recognized credential formats or personal home-directory paths in the staged release. Seven PDFs had no phone-number matches, and checked images had no GPS tags. One personal filesystem path was removed from an analytics README.
 - Source and demo links were checked separately. The two hosted game tools responded successfully after a longer cold-start allowance. LinkedIn rejected automated requests with HTTP 999. A third-party page returning success does not establish that every on-page feature or shared dashboard is available to every visitor.
 - To roll back, restore the prior Netlify deploy or revert the release merge. The previous production commit was `9e94a7e7c11d81bf3e3c245bb0ae76fb1121efe4`.
+
+## Recruiter-facing editorial follow-up
+
+All 56 public HTML pages were opened with the case-study appendices expanded. The revised homepage leads with work for a western Alaska search and rescue team and an independent tailoring business. Each hiring pathway starts with projects relevant to that role. The skills index, contact details and résumé are reachable from every footer.
+
+The employee attrition and readmission case studies include images rendered from the original Power BI exports. The captions identify the datasets and link to the source PDFs. The role-specific résumés keep the public education and employment record and include clickable contact, portfolio and case-study links. Legacy case-study section IDs remain available.
+
+The local browser walkthrough covered all 44 projects on desktop and touch-emulated mobile. The responsive sweep found no horizontal overflow at six widths. Ten pages in two themes returned zero automated accessibility violations. These checks do not measure employer response.

@@ -1429,3 +1429,7 @@ select {
  .study-notes {margin-inline:auto}
 }
 @media(max-width:510px){.brand>span{display:none}.mast-inner .brand{margin-right:auto}.directory-groups small{max-width:13ch}}
+
+.report-export { margin: 1.5rem 0 2rem; }
+.report-export img { width: 100%; height: auto; }
+.report-export figcaption { margin-top: .65rem; color: var(--muted); }

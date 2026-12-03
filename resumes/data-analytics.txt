@@ -6,7 +6,7 @@ brandonpython.netlify.app | github.com/brandonduplantier-juice | linkedin.com/in
 
 DATA ANALYST AND DATA OPERATIONS
 
-Data analysis, reporting and validation across Python, SQL, spreadsheets and dashboards. Current paid integration work and intermittent client analytics; document missing data, uncertainty and attribution limits.
+I use Python, SQL and dashboards to answer operational questions. My work includes eight years of client traffic reporting and an analysis of missing readmission scores across 3,055 hospitals.
 
 RELEVANT SKILLS
 
@@ -18,15 +18,15 @@ Data Analyst and Integration Developer | Nalaquq, LLC
 
 Paid part-time internship | May 2026-present | Remote
 
-Build and test casualty-report interoperability for Quinhagak Search and Rescue, including duplicate and loop guards. Document simulated acceptance evidence and integration requirements.
+Build and test a bridge that carries casualty reports between mapping tools. Check simulated submissions for duplicate reports, feedback loops and incomplete forms.
 
-Develop GPS coverage modeling and privacy-aware operational reporting with minimum-sample thresholds and small-count protections. Real-data reporting remains blocked pending schema confirmation.
+Develop GPS coverage models and reporting rules that suppress small counts. Testing with operational records depends on confirmation of the source data format.
 
 Data Analyst and Consultant | Duplantier Advertising
 
 2018-present | Intermittent paid client projects
 
-Use Google Analytics and campaign records to assess website activity and seasonal campaign timing. Organize leads and reporting records in a Google Sheets CRM; document attribution limitations.
+Built the client website and set up Google Analytics. Annual visits rose from 927 in 2018 to 3,020 in 2025. Use campaign and traffic records to help the owner time advertising.
 
 Pathologist Assistant | Montgomery County Coroner's Office
 
@@ -36,16 +36,14 @@ Technical Support Specialist | Geek Squad
 
 January 2013-December 2014 | Diagnosed and resolved computer hardware and software problems.
 
-SELECTED PROJECT EVIDENCE
+SELECTED PROJECT
 
-CMS hospital reporting: analyzed 18,330 hospital-measure records across 3,055 hospitals with SQL reconciliation checks and explicit missing-score limitations.
-
-Independent projects use AI assistance where documented; portfolio case studies distinguish ownership, implementation, recorded tests and deployment status.
+Hospital reporting | Analyzed 18,330 hospital-measure records in SQL and Python and found 6,610 missing published ratios. Checked the footnotes before comparing hospitals.
 
 EDUCATION AND TRAINING
 
 B.S. Bioinformatics | University of Arizona Online | IN PROGRESS | Expected December 2027 | Cumulative GPA 3.483
 
-Google Data Analytics Professional Certificate, 2024; Global Career Accelerator Python and Data training, 2025. Credential history is documented in existing approved materials.
+Google Data Analytics Professional Certificate (2024) and Global Career Accelerator Python and Data training (2025).
 
-Available immediately for fully home-based work. Occasional internal meetings acceptable.
+Available immediately for fully remote work, with occasional internal meetings.

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Does Genomic AI Beat the Cheap Baselines? | Brandon Duplantier</title>
-<meta name="description" content="Can a large frozen model outperform established scores on the same variants? Established scores won the held-out comparison. I documented the negative result.">
+<meta name="description" content="Can a large frozen model outperform established scores on the same variants? The established scores beat the larger model on held-out data. I reported that result and stopped.">
 <meta name="theme-color" content="#141719">
 <link rel="icon" href="studio/mark.svg">
 <script src="studio/theme.js"></script>
@@ -22,35 +22,17 @@
 <div class="skills"><a class="skill" href="skills.html#python">Python</a><a class="skill" href="skills.html#pytorch">PyTorch</a><a class="skill" href="skills.html#evo-2">Evo 2</a><a class="skill" href="skills.html#bioinformatics">Bioinformatics</a><a class="skill" href="skills.html#research-methods">Research Methods</a></div></header>
 <div class="frame case-lead">
 <div class="outcome">
-<p class="eyeline">PROJECT OUTCOME</p>
-<h2>Established scores won the held-out comparison. I documented the negative result.</h2>
-<p>Published analysis</p></div></div>
+<p class="eyeline">AT A GLANCE</p>
+<h2>The established scores beat the larger model on held-out data. I reported that result and stopped.</h2></div></div>
 <div class="frame case-layout">
 <aside>
-<nav class="chapter-links" aria-label="Case study contents"><a href="#section-0">Overview</a><a href="#section-8">Validation</a><a href="#field-notes">Field notes</a><a href="#technical">Engineering details</a></nav></aside>
+<nav class="chapter-links" aria-label="Case study contents"><a href="#section-0">Overview</a><a href="#section-8">What I found</a><a href="#field-notes">Field notes</a><a href="#technical">Engineering details</a></nav></aside>
 <div class="reading">
-<section id="section-0">
-<h2>
-     Executive summary
-    </h2>
-<p>
-     A self-funded research project testing whether a large AI model trained on DNA can predict the measured effect of DNA changes better than older, cheaper scoring methods. The first experiment used a public lab dataset of 3,893 single-letter changes in the BRCA 1 gene (Findlay et al., Nature 2018). I ran a 7-billion-parameter DNA model (Evo 2) on one home graphics card, kept the big model frozen, and trained a small prediction layer on top. Scoring held out one whole region of the gene at a time across 12 regions, and every method was compared on the same 3,593 variants. Result: the established scores performed better. I reported that and stopped, with no tuning until something won. Data checks matched the published figures, with zero reference mismatches when placing variants on the genome. Computer analysis on lab data only, not clinical, not peer reviewed. AI assistants were used for engineering and review under my direction. Code is private.
-    </p>
-</section>
+<section id="section-0"><h2>My work</h2><p>I compared a large genomic model with established scoring methods on the same set of BRCA1 variants. I held out whole regions of the gene to test whether the result would carry over to a region the prediction layer hadn’t seen. The simpler scores won.</p></section>
 <span class="legacy-anchor" id="section-3" aria-hidden="true"></span>
-<section id="section-8">
-<h2>
-     Verified testing and validation
-    </h2>
-<p>Established scores won the held-out comparison. I documented the negative result.</p>
-</section>
-<details class="appendix" id="technical"><summary>Engineering details and sources</summary>
-<section id="section-1">
-<h2>
-     Problem being solved
-    </h2>
-<p>Can a large frozen model outperform established scores on the same variants?</p>
-</section>
+<section id="section-8"><h2>What I found</h2><p>I compared all methods on 3,593 shared variants across 12 held-out regions. Comparing the same variants kept differences in coverage from deciding the winner.</p></section>
+<details class="appendix" id="technical"><summary>Tools, methods and sources</summary>
+<span class="legacy-anchor" id="section-1" aria-hidden="true"></span>
 <span class="legacy-anchor" id="section-2" aria-hidden="true"></span>
 <section id="section-4">
 <h2>
@@ -79,38 +61,13 @@
 <span class="legacy-anchor" id="section-6" aria-hidden="true"></span>
 <span class="legacy-anchor" id="section-7" aria-hidden="true"></span>
 <span class="legacy-anchor" id="section-10" aria-hidden="true"></span>
-<section id="section-11">
-<h2>
-     Relevant professional skills
-    </h2>
-<p>
-     AI and automation · Bioinformatics and computational biology · Software quality assurance · Software engineering
-    </p>
-</section>
-<section id="section-12">
-<h2>
-     Source and demonstration links
-    </h2>
-<p>
-     Private source is withheld. The sanitized summary and preserved project write-up provide the public evidence.
-    </p>
-</section></details>
-<details class="appendix" id="scope"><summary>Scope, limitations and AI assistance</summary>
-<span class="legacy-anchor" id="section-9" aria-hidden="true"></span>
-<section id="section-13">
-<h2>
-     Current project status
-    </h2>
-<p>Published analysis.</p>
-</section>
-<span class="legacy-anchor" id="section-14" aria-hidden="true"></span>
-<section id="section-15"><h2>Development credit</h2><p><a href="about.html">How I work with AI coding assistants</a></p></section></details>
+<span class="legacy-anchor" id="section-11" aria-hidden="true"></span>
+<span class="legacy-anchor" id="section-12" aria-hidden="true"></span></details>
+<span aria-hidden="true" class="legacy-anchor" id="scope"></span><span aria-hidden="true" class="legacy-anchor" id="section-9"></span><span aria-hidden="true" class="legacy-anchor" id="section-13"></span><span aria-hidden="true" class="legacy-anchor" id="section-14"></span><span aria-hidden="true" class="legacy-anchor" id="section-15"></span>
 <section class="preserved-writeup" id="field-notes">
 
 
-<p class="label">
-     Project Write-up - Early Research - Bioinformatics
-    </p>
+
 <h2>
      Does Genomic AI Beat the
      <em>
@@ -181,7 +138,7 @@
     </h2>
 <hr/>
 <p>
-     The data is a public lab dataset (Findlay et al., Nature 2018, MaveDB urn:mavedb:00000097-0-2) in which scientists measured the effect of nearly every single-letter change in key parts of the BRCA 1 gene. These are lab measurements in cells. They say nothing about any person.
+     The data is a public lab dataset (Findlay et al., Nature 2018, MaveDB urn:mavedb:00000097-0-2) in which scientists measured the effect of nearly every single-letter change in key parts of the BRCA1 gene. These are lab measurements in cells. They say nothing about any person.
     </p>
 <ul>
 <li>
@@ -295,7 +252,7 @@
 </tr>
 <tr>
 <td>
-        Data pipeline for the BRCA 1 dataset
+        Data pipeline for the BRCA1 dataset
        </td>
 <td>
         Built, tested locally, checked against published figures
@@ -434,7 +391,7 @@
       No outside validation. The reserved datasets have not been opened.
      </li>
 <li>
-      Even later it will not be a perfectly clean test: the AI model saw BRCA 1 sequence during its own original training. Only leakage of the lab answers can be controlled.
+      Even later it will not be a perfectly clean test: the AI model saw BRCA1 sequence during its own original training. Only leakage of the lab answers can be controlled.
      </li>
 <li>
       Nothing here is about aging, and nothing here is clinical. There is no patient data, no diagnosis, and no risk prediction.
@@ -471,4 +428,4 @@
 <div class="frame">
 <div><span class="eyeline">CONTACT</span>
 <h2>Let’s talk <em>work.</em></h2><a class="textlink" href="mailto:brandon.duplantier@gmail.com">brandon.duplantier@gmail.com ↗</a></div>
-<nav aria-label="Professional links"><a href="resume.pdf">Résumé (PDF)</a><a href="https://www.linkedin.com/in/charles-brandon-duplantier/">LinkedIn ↗</a><a href="https://github.com/brandonduplantier-juice">GitHub ↗</a><a href="qualifications.html">Education and training</a></nav></div></footer></body></html>
+<nav aria-label="Professional links"><a href="skills.html">Skills and projects</a><a href="resume.pdf">Résumé (PDF)</a><a href="https://www.linkedin.com/in/charles-brandon-duplantier/">LinkedIn ↗</a><a href="https://github.com/brandonduplantier-juice">GitHub ↗</a><a href="qualifications.html">Education and training</a></nav></div></footer></body></html>

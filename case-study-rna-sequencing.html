@@ -19,40 +19,27 @@
 <p class="eyeline">Life sciences <span>/</span> Research</p>
 <h1>RNA Sequencing Aging Explorer</h1>
 <p>Which gene-expression differences persist after correcting for multiple comparisons?</p>
-<div class="skills"><a class="skill" href="skills.html#streamlit">Streamlit</a><a class="skill" href="skills.html#deseq2">DESeq 2</a><a class="skill" href="skills.html#pydeseq2">pydeseq 2</a><a class="skill" href="skills.html#plotly">Plotly</a><a class="skill" href="skills.html#bioinformatics">Bioinformatics</a></div></header>
+<div class="skills"><a class="skill" href="skills.html#streamlit">Streamlit</a><a class="skill" href="skills.html#deseq2">DESeq2</a><a class="skill" href="skills.html#pydeseq2">PyDESeq2</a><a class="skill" href="skills.html#plotly">Plotly</a><a class="skill" href="skills.html#bioinformatics">Bioinformatics</a></div></header>
 <div class="frame case-lead">
 <div class="outcome">
-<p class="eyeline">PROJECT OUTCOME</p>
-<h2>The analysis reported 119 genes at a 5% false discovery rate.</h2>
-<p>Published analysis</p></div></div>
+<p class="eyeline">AT A GLANCE</p>
+<h2>The analysis reported 119 genes at a 5% false discovery rate.</h2></div></div>
 <div class="frame case-layout">
 <aside>
-<nav class="chapter-links" aria-label="Case study contents"><a href="#section-0">Overview</a><a href="#section-8">Validation</a><a href="#technical">Engineering details</a></nav></aside>
+<nav class="chapter-links" aria-label="Case study contents"><a href="#section-0">Overview</a><a href="#section-8">What I found</a><a href="#technical">Engineering details</a></nav></aside>
 <div class="reading">
 <section id="section-0">
 <h2>
-     Executive summary
+     About the project
     </h2>
 <p>
      This project looks at which genes behave differently in older brain tissue compared with younger brain tissue. I found 119 genes whose activity changed reliably with age. Many of the strongest changes involved the material that insulates nerve fibers and helps signals move through the brain. The interactive explorer lets users search for any gene and see how its activity changed between the two groups. It also provides a plain language explanation of the gene's function using information pulled from the national genetics database.
     </p>
 </section>
 <span class="legacy-anchor" id="section-3" aria-hidden="true"></span>
-<section id="section-8">
-<h2>
-     Verified testing and validation
-    </h2>
-<p>
-     Public repository records 119 genes at 5% FDR across 8 young and 10 aged donors. This small-cohort association does not establish causation.
-    </p>
-</section>
-<details class="appendix" id="technical"><summary>Engineering details and sources</summary>
-<section id="section-1">
-<h2>
-     Problem being solved
-    </h2>
-<p>Which gene-expression differences persist after correcting for multiple comparisons?</p>
-</section>
+<section id="section-8"><h2>What I found</h2><p>The analysis compared eight younger donors with ten older donors. At a 5% false discovery rate, 119 genes differed between the two groups. This small observational study cannot establish what caused the differences.</p></section>
+<details class="appendix" id="technical"><summary>Tools, methods and sources</summary>
+<span class="legacy-anchor" id="section-1" aria-hidden="true"></span>
 <span class="legacy-anchor" id="section-2" aria-hidden="true"></span>
 <section id="section-4">
 <h2>
@@ -63,10 +50,10 @@
       Streamlit
      </a>
 <a href="skills.html#deseq2">
-      DESeq 2
+      DESeq2
      </a>
 <a href="skills.html#pydeseq2">
-      pydeseq 2
+      PyDESeq2
      </a>
 <a href="skills.html#plotly">
       Plotly
@@ -82,7 +69,7 @@
     </h2>
 <svg aria-label="Public count matrix → DESeq2 and FDR correction → Tables and exploration dashboard" role="img" viewbox="0 0 960 170">
 <title>
-      Public count matrix → DESeq 2 and FDR correction → Tables and exploration dashboard
+      Public count matrix → DESeq2 and FDR correction → Tables and exploration dashboard
      </title>
 <rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="10" y="35">
 </rect>
@@ -95,7 +82,7 @@
 <rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="330" y="35">
 </rect>
 <text fill="#141c24" font-size="15" text-anchor="middle" x="477" y="70">
-      DESeq 2 and FDR correction
+      DESeq2 and FDR correction
      </text>
 <text font-size="23" x="630" y="90">
       →
@@ -109,46 +96,24 @@
 </section>
 <section id="section-6">
 <h2>
-     Implementation approach
+     How it works
     </h2>
 <p>Public human cortex counts are analyzed through pydeseq2 with multiple-testing correction and a gene-exploration dashboard.</p>
 </section>
 <span class="legacy-anchor" id="section-7" aria-hidden="true"></span>
 <span class="legacy-anchor" id="section-10" aria-hidden="true"></span>
-<section id="section-11">
-<h2>
-     Relevant professional skills
-    </h2>
-<p>
-     AI and automation · Bioinformatics and computational biology
-    </p>
-</section>
-<section id="section-12">
-<h2>
-     Source and demonstration links
-    </h2>
-<a href="https://rnaseq-aging-de-jpkkcc38svluidpwzw3gag.streamlit.app/" rel="noopener noreferrer">
-     Previously published project source or demonstration
-    </a>
-<p>
-<a href="https://github.com/brandonduplantier-juice/rnaseq-aging-de">
-      Public source and recorded methods
-     </a>
-</p>
-<p>
-     Hosted demonstrations may sleep or be unavailable. Current external runtime availability was not confirmed in this review; source and recorded results remain available separately.
-    </p>
-</section></details>
-<details class="appendix" id="scope"><summary>Scope, limitations and AI assistance</summary>
+<span class="legacy-anchor" id="section-11" aria-hidden="true"></span>
+<section id="section-12"><h2>Explore the project</h2><ul><li><a href="https://rnaseq-aging-de-jpkkcc38svluidpwzw3gag.streamlit.app/">Open the dashboard ↗</a></li><li><a href="https://github.com/brandonduplantier-juice/rnaseq-aging-de">View the project on GitHub ↗</a></li></ul></section></details>
+<details class="appendix" id="scope"><summary>Project scope</summary>
 <span class="legacy-anchor" id="section-9" aria-hidden="true"></span>
 <section id="section-13">
 <h2>
      Current project status
     </h2>
-<p>Public-data computational research; no wet-lab or clinical validation claimed.</p>
+<p>This is an analysis of public human brain data. It has no experimental or clinical validation.</p>
 </section>
 <span class="legacy-anchor" id="section-14" aria-hidden="true"></span>
-<section id="section-15"><h2>Development credit</h2><p><a href="about.html">How I work with AI coding assistants</a></p></section></details>
+<span class="legacy-anchor" id="section-15" aria-hidden="true"></span></details>
 <section>
 <p class="eyeline">RELATED WORK</p>
 <div class="related"><a href="case-study-biological-age-mortality.html">Biological age and mortality</a><a href="case-study-longevity-evidence.html">Longevity evidence explorer</a></div></section></div></div><div class="frame return-directory"><a class="textlink" href="index.html#projects">← Back to all projects</a></div></main>
@@ -156,4 +121,4 @@
 <div class="frame">
 <div><span class="eyeline">CONTACT</span>
 <h2>Let’s talk <em>work.</em></h2><a class="textlink" href="mailto:brandon.duplantier@gmail.com">brandon.duplantier@gmail.com ↗</a></div>
-<nav aria-label="Professional links"><a href="resume.pdf">Résumé (PDF)</a><a href="https://www.linkedin.com/in/charles-brandon-duplantier/">LinkedIn ↗</a><a href="https://github.com/brandonduplantier-juice">GitHub ↗</a><a href="qualifications.html">Education and training</a></nav></div></footer></body></html>
+<nav aria-label="Professional links"><a href="skills.html">Skills and projects</a><a href="resume.pdf">Résumé (PDF)</a><a href="https://www.linkedin.com/in/charles-brandon-duplantier/">LinkedIn ↗</a><a href="https://github.com/brandonduplantier-juice">GitHub ↗</a><a href="qualifications.html">Education and training</a></nav></div></footer></body></html>

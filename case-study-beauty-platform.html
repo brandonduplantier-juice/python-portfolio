@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Beauty Storefront and Merchant Platform | Brandon Duplantier</title>
-<meta name="description" content="A merchant needs to manage stock and orders from a phone. I directed development of separate shopper and merchant applications and a documented recovery drill.">
+<meta name="description" content="A merchant needs to manage stock and orders from a phone. I separated the shopping experience from the tools the merchant uses to manage orders on a phone.">
 <meta name="theme-color" content="#141719">
 <link rel="icon" href="studio/mark.svg">
 <script src="studio/theme.js"></script>
@@ -22,35 +22,17 @@
 <div class="skills"><a class="skill" href="skills.html#python">Python</a><a class="skill" href="skills.html#flask">Flask</a><a class="skill" href="skills.html#postgresql">PostgreSQL</a><a class="skill" href="skills.html#javascript">JavaScript</a><a class="skill" href="skills.html#pytest">pytest</a><a class="skill" href="skills.html#playwright">Playwright</a></div></header>
 <div class="frame case-lead">
 <div class="outcome">
-<p class="eyeline">PROJECT OUTCOME</p>
-<h2>I directed development of separate shopper and merchant applications and a documented recovery drill.</h2>
-<p>Private development</p></div></div>
+<p class="eyeline">AT A GLANCE</p>
+<h2>I separated the shopping experience from the tools the merchant uses to manage orders on a phone.</h2></div></div>
 <div class="frame case-layout">
 <aside>
-<nav class="chapter-links" aria-label="Case study contents"><a href="#section-0">Overview</a><a href="#section-8">Validation</a><a href="#field-notes">Field notes</a><a href="#technical">Engineering details</a></nav></aside>
+<nav class="chapter-links" aria-label="Case study contents"><a href="#section-0">Overview</a><a href="#section-8">A closer look</a><a href="#field-notes">Field notes</a><a href="#technical">Engineering details</a></nav></aside>
 <div class="reading">
-<section id="section-0">
-<h2>
-     Executive summary
-    </h2>
-<p>
-     An online beauty store and the phone-friendly back office that runs it, built as two separate apps. Shoppers can browse, build routines, and try makeup shades on a photo in the browser, with photos staying on their own device. The owner manages products, stock, orders, and reports from a phone. I owned the product, the architecture decisions, the quality gates, and every release, and directed AI coding assistants to write the code. 1,408 automated tests passing locally as of Nov 23, 2026. Daily encrypted backups with a restore drill, and one full database recovery run and passed. Traced a database outage to a single background check and cut its data use from about 986 KB per call to about 12 bytes. Runs at $0 fixed monthly cost. Unlaunched. Code and preview are private.
-    </p>
-</section>
+<section id="section-0"><h2>My work</h2><p>I directed the design of two applications for one store. Shoppers need to browse products and build routines. The merchant needs to check stock and handle orders from a phone. Keeping those jobs separate also gave me a clear place to control checkout.</p></section>
 <span class="legacy-anchor" id="section-3" aria-hidden="true"></span>
-<section id="section-8">
-<h2>
-     Verified testing and validation
-    </h2>
-<p>I directed development of separate shopper and merchant applications and a documented recovery drill.</p>
-</section>
-<details class="appendix" id="technical"><summary>Engineering details and sources</summary>
-<section id="section-1">
-<h2>
-     Problem being solved
-    </h2>
-<p>A merchant needs to manage stock and orders from a phone.</p>
-</section>
+<section id="section-8"><h2>A closer look</h2><p>The private preview kept checkout switched off. I also required a database recovery drill before approving changes that could affect orders.</p></section>
+<details class="appendix" id="technical"><summary>Tools, methods and sources</summary>
+<span class="legacy-anchor" id="section-1" aria-hidden="true"></span>
 <span class="legacy-anchor" id="section-2" aria-hidden="true"></span>
 <section id="section-4">
 <h2>
@@ -81,38 +63,13 @@
 <span class="legacy-anchor" id="section-6" aria-hidden="true"></span>
 <span class="legacy-anchor" id="section-7" aria-hidden="true"></span>
 <span class="legacy-anchor" id="section-10" aria-hidden="true"></span>
-<section id="section-11">
-<h2>
-     Relevant professional skills
-    </h2>
-<p>
-     Data analytics · Software engineering · AI and automation · Software quality assurance · Business and data operations
-    </p>
-</section>
-<section id="section-12">
-<h2>
-     Source and demonstration links
-    </h2>
-<p>
-     Private source is withheld. The sanitized summary and preserved project write-up provide the public evidence.
-    </p>
-</section></details>
-<details class="appendix" id="scope"><summary>Scope, limitations and AI assistance</summary>
-<span class="legacy-anchor" id="section-9" aria-hidden="true"></span>
-<section id="section-13">
-<h2>
-     Current project status
-    </h2>
-<p>Private development.</p>
-</section>
-<span class="legacy-anchor" id="section-14" aria-hidden="true"></span>
-<section id="section-15"><h2>Development credit</h2><p><a href="about.html">How I work with AI coding assistants</a></p></section></details>
+<span class="legacy-anchor" id="section-11" aria-hidden="true"></span>
+<span class="legacy-anchor" id="section-12" aria-hidden="true"></span></details>
+<span aria-hidden="true" class="legacy-anchor" id="scope"></span><span aria-hidden="true" class="legacy-anchor" id="section-9"></span><span aria-hidden="true" class="legacy-anchor" id="section-13"></span><span aria-hidden="true" class="legacy-anchor" id="section-14"></span><span aria-hidden="true" class="legacy-anchor" id="section-15"></span>
 <section class="preserved-writeup" id="field-notes">
 
 
-<p class="label">
-     Project Write-up - In Development - E-commerce
-    </p>
+
 <h2>
      Beauty Storefront and
      <em>
@@ -419,8 +376,7 @@
     </h2>
 <hr/>
 <p>
-     I am the owner and final decision maker on this project. I set the requirements, decided what to build and in what order, set the rules for testing and evidence, reviewed the results, and approved every release.
-    </p>
+     I set the store requirements and decided when a preview was ready for the merchant to review.</p>
 <p>
      The code was written by AI coding assistants working under my direction and review. I am describing that plainly because it is how the work was done. On this project I also ran the database recovery on my own computer and wrote a fix to the start-up safety check during it.
     </p>
@@ -439,4 +395,4 @@
 <div class="frame">
 <div><span class="eyeline">CONTACT</span>
 <h2>Let’s talk <em>work.</em></h2><a class="textlink" href="mailto:brandon.duplantier@gmail.com">brandon.duplantier@gmail.com ↗</a></div>
-<nav aria-label="Professional links"><a href="resume.pdf">Résumé (PDF)</a><a href="https://www.linkedin.com/in/charles-brandon-duplantier/">LinkedIn ↗</a><a href="https://github.com/brandonduplantier-juice">GitHub ↗</a><a href="qualifications.html">Education and training</a></nav></div></footer></body></html>
+<nav aria-label="Professional links"><a href="skills.html">Skills and projects</a><a href="resume.pdf">Résumé (PDF)</a><a href="https://www.linkedin.com/in/charles-brandon-duplantier/">LinkedIn ↗</a><a href="https://github.com/brandonduplantier-juice">GitHub ↗</a><a href="qualifications.html">Education and training</a></nav></div></footer></body></html>
