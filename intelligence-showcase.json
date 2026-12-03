@@ -1,0 +1,66 @@
+[
+  {
+    "title": "The documentation problem",
+    "text": "A growing set of projects needs durable, attributable evidence rather than repeated reconstruction of development history."
+  },
+  {
+    "title": "My contribution",
+    "text": "I defined privacy, approval, cost and evidence requirements and directed AI-assisted implementation. The service and portfolio examples are newly created engineering work; they do not establish unaided expertise in every listed technology."
+  },
+  {
+    "title": "Registered sources",
+    "text": "Only explicitly registered projects are reconciled. Discovery returns metadata candidates; it does not silently register or publish them."
+  },
+  {
+    "title": "Multiple update signals",
+    "text": "The collector reads branch changes, releases, merged pull requests and completed CI. Local reports work offline. External event hints must still be reconciled against registered sources."
+  },
+  {
+    "title": "A private ledger",
+    "text": "SQLite retains source identity, artifact fingerprints, contributions, test receipts, limitations, approvals and supersession. Runtime data stays outside the public portfolio repository and website."
+  },
+  {
+    "title": "Change is a candidate",
+    "text": "A commit or green workflow is not a verified feature claim. Binary and routine metadata changes are deprioritized; structured milestone reports carry the actual engineering context."
+  },
+  {
+    "title": "Verification",
+    "text": "Pinned Git blobs are compared with artifact fingerprints. Dated test reports remain attributable historical records unless independently rerun. Missing or mismatched artifacts prevent approval."
+  },
+  {
+    "title": "Publication safety",
+    "text": "A strict public-field schema, conservative sensitive-pattern check and explicit founder review precede export. Automated scanning alone cannot determine patentability or confidentiality."
+  },
+  {
+    "title": "Correction and recovery",
+    "text": "A regression invalidates the old approval immediately. Failed events can retry without duplicate public claims. Old private records remain available for traceability."
+  },
+  {
+    "title": "Proposals, not automatic publication",
+    "text": "Reviewed public wording updates the existing manifest in a separate staging area. A clean feature worktree can prepare a local proposal commit. No automatic push, merge or production deployment is enabled."
+  },
+  {
+    "title": "Freshness view",
+    "text": "A private local dashboard shows registered projects, checks, pending records, failed processing, outdated claims and deployment receipts. It is not a public administrative interface."
+  },
+  {
+    "title": "Independent of Omega",
+    "text": "A provider-neutral reporting contract lets development agents submit evidence. Omega receives no autonomous publication authority and the collector works while Omega is offline."
+  },
+  {
+    "title": "Validation",
+    "text": "The initial implementation passed 21 controlled tests and reconciled five real approved repositories without access errors. Fixtures cover duplicates, missed polling, offline records, fingerprint mismatches, corrections, private export and bounded spending."
+  },
+  {
+    "title": "Cost and scheduling",
+    "text": "The service uses the Python standard library, SQLite and existing GitHub access. No paid models or recurring Actions jobs are enabled. A local scheduled reconciliation avoids additional hosting charges."
+  },
+  {
+    "title": "Current limits",
+    "text": "Polling is bounded to recent API history. Raw prose needs review rather than automatic semantic trust. Separate remote-proposal credentials and a public webhook receiver are not configured. Source attribution is not a security certification."
+  },
+  {
+    "title": "Try the publication boundary",
+    "text": "Use the independent evidence-to-proposal example in Work Samples. Its synthetic rules make no external writes and reveal no private ledger or source content."
+  }
+]

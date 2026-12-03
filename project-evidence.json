@@ -63,7 +63,8 @@
       "Software and application development",
       "Game development and simulation",
       "Systems integration and operational software"
-    ]
+    ],
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "craftpath",
@@ -128,7 +129,8 @@
     "categories": [
       "Game development and simulation",
       "Software and application development"
-    ]
+    ],
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "beauty-storefront-and-merchant-platform",
@@ -199,6 +201,19 @@
       "Software and application development",
       "Front-end development and UI/UX",
       "Software testing and quality assurance"
+    ],
+    "last_reviewed": "2026-12-03",
+    "development_timeline": [
+      {
+        "date": "2026-12-03",
+        "title": "Review the engineering evidence",
+        "problem": "Make the implemented work and its limits inspectable.",
+        "challenge": "Separate private implementation, recorded tests and published examples.",
+        "decision": "Retain only scoped public evidence and label synthetic demonstrations.",
+        "implemented": "The existing case study and its safe work samples remain available.",
+        "verification": "Review of the already published portfolio evidence; no new private-app test run.",
+        "limitations": "Source and project-specific verification boundaries remain in the case study."
+      }
     ]
   },
   {
@@ -306,7 +321,20 @@
       "Encrypted local record boundary, reviewed proposals and recoverable state"
     ],
     "validation": "Source-inspected at 83748c0. Recorded e6aa802 candidate: 3,094 mobile tests passed / 37 skipped; SQLite 1,476 OK / 48 skipped. Intact emulator captures are from earlier source 8e18ca9. Current app test suites were not rerun by the portfolio audit.",
-    "status": "Unlaunched private Android development. Later local-first, device, AI and external-integration capabilities carry separate verification/activation gates."
+    "status": "Unlaunched private Android development. Later local-first, device, AI and external-integration capabilities carry separate verification/activation gates.",
+    "last_reviewed": "2026-12-03",
+    "development_timeline": [
+      {
+        "date": "2026-12-03",
+        "title": "Review the engineering evidence",
+        "problem": "Make the implemented work and its limits inspectable.",
+        "challenge": "Separate private implementation, recorded tests and published examples.",
+        "decision": "Retain only scoped public evidence and label synthetic demonstrations.",
+        "implemented": "The existing case study and its safe work samples remain available.",
+        "verification": "Source-inspected at 83748c0. Recorded e6aa802 candidate: 3,094 mobile tests passed / 37 skipped; SQLite 1,476 OK / 48 skipped. Intact emulator captures are from earlier source 8e18ca9. Current app test suites were not rerun by the portfolio audit.",
+        "limitations": "Unlaunched private Android development. Later local-first, device, AI and external-integration capabilities carry separate verification/activation gates."
+      }
+    ]
   },
   {
     "id": "night-shift-working-title-co-op-physics-comedy-game",
@@ -366,7 +394,8 @@
     "categories": [
       "Game development and simulation",
       "Software testing and quality assurance"
-    ]
+    ],
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "does-genomic-ai-beat-the-cheap-baselines",
@@ -429,7 +458,8 @@
     "categories": [
       "Computational biology and bioinformatics",
       "Artificial intelligence and automation"
-    ]
+    ],
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "biological-age-mortality",
@@ -498,7 +528,8 @@
       "Computational biology and bioinformatics",
       "Healthcare analytics",
       "Data analytics and business intelligence"
-    ]
+    ],
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "rna-sequencing",
@@ -564,7 +595,8 @@
     "categories": [
       "Computational biology and bioinformatics",
       "Data analytics and business intelligence"
-    ]
+    ],
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "longevity-evidence",
@@ -626,7 +658,8 @@
       "Computational biology and bioinformatics",
       "Data analytics and business intelligence",
       "Front-end development and UI/UX"
-    ]
+    ],
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "dna-methylation",
@@ -693,7 +726,8 @@
     "categories": [
       "Computational biology and bioinformatics",
       "Artificial intelligence and automation"
-    ]
+    ],
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "single-cell",
@@ -759,7 +793,8 @@
     "categories": [
       "Computational biology and bioinformatics",
       "Data analytics and business intelligence"
-    ]
+    ],
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "building-for-a-search-and-rescue-team-in-western-alaska",
@@ -834,6 +869,19 @@
       "Systems integration and operational software",
       "Software and application development",
       "Software testing and quality assurance"
+    ],
+    "last_reviewed": "2026-12-03",
+    "development_timeline": [
+      {
+        "date": "2026-12-03",
+        "title": "Review the engineering evidence",
+        "problem": "Make the implemented work and its limits inspectable.",
+        "challenge": "Separate private implementation, recorded tests and published examples.",
+        "decision": "Retain only scoped public evidence and label synthetic demonstrations.",
+        "implemented": "The existing case study and its safe work samples remain available.",
+        "verification": "Review of the already published portfolio evidence; no new private-app test run.",
+        "limitations": "Source and project-specific verification boundaries remain in the case study."
+      }
     ]
   },
   {
@@ -898,7 +946,8 @@
     "categories": [
       "Data analytics and business intelligence",
       "Front-end development and UI/UX"
-    ]
+    ],
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "what-the-readmissions-program-cannot-see",
@@ -965,7 +1014,8 @@
     "categories": [
       "Healthcare analytics",
       "Data analytics and business intelligence"
-    ]
+    ],
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "hospital-readmission-analysis-in-six-tools",
@@ -1057,7 +1107,8 @@
       "Healthcare analytics",
       "Academic and foundational projects",
       "Data analytics and business intelligence"
-    ]
+    ],
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "employee-attrition-risk-dashboard",
@@ -1115,7 +1166,8 @@
     "categories": [
       "Data analytics and business intelligence",
       "Academic and foundational projects"
-    ]
+    ],
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "google-places-lead-sourcing-pipeline",
@@ -1184,7 +1236,8 @@
       "Systems integration and operational software",
       "Artificial intelligence and automation",
       "Data analytics and business intelligence"
-    ]
+    ],
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "sql-analytics",
@@ -1247,7 +1300,8 @@
     "categories": [
       "Academic and foundational projects",
       "Data analytics and business intelligence"
-    ]
+    ],
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "global-happiness-dashboard",
@@ -1299,7 +1353,8 @@
       "Data analytics and business intelligence",
       "Front-end development and UI/UX",
       "Academic and foundational projects"
-    ]
+    ],
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "grammy-website-analytics",
@@ -1348,7 +1403,8 @@
     "categories": [
       "Academic and foundational projects",
       "Data analytics and business intelligence"
-    ]
+    ],
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "python-livelab-exercises",
@@ -1403,7 +1459,8 @@
       "The Recording Academy",
       "Tic-tac-toe",
       "Wordle"
-    ]
+    ],
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "skillbuilder-series",
@@ -1463,20 +1520,37 @@
       "Filtering and sorting",
       "Group comparisons and aggregation",
       "Joins and world happiness"
-    ]
+    ],
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "omega",
-    "title": "Omega: Engineering Workflow Framework",
-    "summary": "A local Python framework separating planning, task state, routing and resource policy.",
+    "title": "Omega: Governed AI Engineering Workflows",
+    "summary": "Omega is a private Python engineering framework for coordinating objectives, context, execution adapters, resource policy and attributable review. Source and dated experiment records show implemented control-plane components and bounded candidate demonstrations. Broader unsupervised operation, unrestricted model execution and autonomous production release remain unqualified.",
     "skills": [
       "Python",
       "SQLite",
-      "Workflow Design",
-      "AI-Assisted Development",
       "Software Architecture",
-      "Validation Gates",
-      "Failure Recovery"
+      "AI Agent Orchestration",
+      "Multi-Provider Integration",
+      "Local Model Integration",
+      "Memory Engineering",
+      "Context Management",
+      "Task Scheduling",
+      "Resource Governance",
+      "Workflow Design",
+      "Checkpoint Management",
+      "Failure Recovery",
+      "Execution Isolation",
+      "Permission Boundaries",
+      "Approval Workflows",
+      "Git Worktrees",
+      "Automated Testing",
+      "Evidence Verification",
+      "Research Methodology",
+      "Browser Interfaces",
+      "Technical Documentation",
+      "AI-Assisted Development"
     ],
     "tags": [
       "python"
@@ -1484,6 +1558,7 @@
     "pathways": [
       "ai-automation",
       "software-engineering",
+      "software-qa",
       "business-operations"
     ],
     "file": "case-study-omega.html",
@@ -1500,10 +1575,10 @@
     "presentation": {
       "name": "Omega",
       "industry": "Developer tools",
-      "kind": "Software product",
-      "status": "Private development",
-      "question": "How can planning, resource limits and task state work together on one machine?",
-      "result": "I directed development of a local Python framework that separates policy, routing and execution.",
+      "kind": "AI-assisted engineering systems",
+      "status": "Private / bounded candidates",
+      "question": "How do you coordinate useful AI work without confusing activity, permission and verified completion?",
+      "result": "I specified objective, context, resource and review boundaries, and used recorded experiments to distinguish bounded capability from broad autonomy.",
       "skill_links": [
         {
           "name": "Python",
@@ -1514,18 +1589,52 @@
           "href": "skills.html#sqlite"
         },
         {
-          "name": "Workflow Design",
-          "href": "skills.html#workflow-design"
+          "name": "Resource Governance",
+          "href": "skills.html#resource-governance"
         },
         {
-          "name": "AI-Assisted Development",
-          "href": "skills.html#ai-assisted-development"
+          "name": "Evidence Verification",
+          "href": "skills.html#evidence-verification"
         }
       ]
     },
     "categories": [
       "Artificial intelligence and automation",
       "Systems integration and operational software"
+    ],
+    "contribution": "I defined the product objectives, engineering requirements and acceptance boundaries, and directed AI-assisted development and review. I distinguish agent-authored work, supervisor interventions, historical reports and newly checked portfolio examples. This is not a claim that every module was coded unaided.",
+    "last_reviewed": "2026-12-03",
+    "development_timeline": [
+      {
+        "date": "2026-11–12",
+        "title": "Separate execution from authority",
+        "problem": "Coordinate engineering tasks on one machine.",
+        "challenge": "Multiple adapters, shared records and consequential actions.",
+        "decision": "Separate task state, policy, resource decisions and workspaces.",
+        "implemented": "Source-inspected Python control-plane and memory modules.",
+        "verification": "Module and contract inspection; no complete new Omega suite run in this portfolio review.",
+        "limitations": "Implementation is not a complete isolation or production-readiness proof."
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Measure useful work and report the limits",
+        "problem": "Evaluate an extended engineering experiment.",
+        "challenge": "Distinguish real artifacts from uptime and intervention.",
+        "decision": "Record outcomes, reviewer decisions and intervention separately.",
+        "implemented": "A dated experiment report with attributable outcomes and an explicit unmet acceptance verdict.",
+        "verification": "Historical report reviewed; its test/release counts are not added to new portfolio checks.",
+        "limitations": "The recorded run did not satisfy genuine unsupervised acceptance."
+      },
+      {
+        "date": "2026-12-03",
+        "title": "Qualify a narrow candidate before expanding scope",
+        "problem": "Accept a bounded engineering objective safely.",
+        "challenge": "Supported intents do not establish unrestricted general-purpose generation.",
+        "decision": "Use isolated fixtures, scoped review and clear handoffs.",
+        "implemented": "Newer supervised candidate evidence and bounded acceptance materials were inspected.",
+        "verification": "Recorded focused checks and artifact comparisons have explicit fixture boundaries.",
+        "limitations": "Broader dispatch, unrestricted local generation and production authority remain held."
+      }
     ]
   },
   {
@@ -1589,6 +1698,19 @@
     "categories": [
       "Software and application development",
       "Software testing and quality assurance"
+    ],
+    "last_reviewed": "2026-12-03",
+    "development_timeline": [
+      {
+        "date": "2026-12-03",
+        "title": "Review the engineering evidence",
+        "problem": "Make the implemented work and its limits inspectable.",
+        "challenge": "Separate private implementation, recorded tests and published examples.",
+        "decision": "Retain only scoped public evidence and label synthetic demonstrations.",
+        "implemented": "The existing case study and its safe work samples remain available.",
+        "verification": "Existing private README records Android 14/15/16 CI/emulator acceptance for source/signing, upgrade and recovery. The separate reminder engineering record reports nine browser preference/validation/accessibility cases and eleven native phase executions, with native delivery, pause/remove, reboot/time-zone behavior and unchanged administration history checked. These are dated project records, not checks rerun for this portfolio. Physical Samsung/OEM and overnight behavior, real external services, beta users and independent professional certification remain unperformed.",
+        "limitations": "Implemented private-beta recording and reminder workflows. No laboratory interpretation, dose recommendation, organ-rejection prediction, medical decision-making or clinical validation is claimed."
+      }
     ]
   },
   {
@@ -1653,6 +1775,19 @@
     "categories": [
       "Game development and simulation",
       "Software testing and quality assurance"
+    ],
+    "last_reviewed": "2026-12-03",
+    "development_timeline": [
+      {
+        "date": "2026-12-03",
+        "title": "Review the engineering evidence",
+        "problem": "Make the implemented work and its limits inspectable.",
+        "challenge": "Separate private implementation, recorded tests and published examples.",
+        "decision": "Retain only scoped public evidence and label synthetic demonstrations.",
+        "implemented": "The existing case study and its safe work samples remain available.",
+        "verification": "Recorded validation report dated December2:301 original-suite tests and3918 configuration tests, plus7976 subtests; real-game tests0. These are existing report values, not tests rerun by this portfolio task.",
+        "limitations": "Private unofficial fan research. Code checks do not establish game parity or a level-cap clear."
+      }
     ]
   },
   {
@@ -1717,6 +1852,19 @@
       "Software testing and quality assurance",
       "Software and application development",
       "Systems integration and operational software"
+    ],
+    "last_reviewed": "2026-12-03",
+    "development_timeline": [
+      {
+        "date": "2026-12-03",
+        "title": "Review the engineering evidence",
+        "problem": "Make the implemented work and its limits inspectable.",
+        "challenge": "Separate private implementation, recorded tests and published examples.",
+        "decision": "Retain only scoped public evidence and label synthetic demonstrations.",
+        "implemented": "The existing case study and its safe work samples remain available.",
+        "verification": "README records365 passing tests for the November30 baseline. Physical hardware behavior and measured hardware latency are explicitly unverified; in-memory benchmarks are not device latency.",
+        "limitations": "Private Founder Edition, software-only development. Hardware work suspended; no game-policy approval or universal compatibility claimed."
+      }
     ]
   },
   {
@@ -1777,7 +1925,8 @@
     "categories": [
       "Systems integration and operational software",
       "Artificial intelligence and automation"
-    ]
+    ],
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "funding-workflows",
@@ -1836,7 +1985,8 @@
     "categories": [
       "Systems integration and operational software",
       "Data analytics and business intelligence"
-    ]
+    ],
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "financial-tracking",
@@ -1885,7 +2035,8 @@
     "categories": [
       "Systems integration and operational software",
       "Data analytics and business intelligence"
-    ]
+    ],
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "fame",
@@ -1939,7 +2090,8 @@
     "categories": [
       "Artificial intelligence and automation",
       "Systems integration and operational software"
-    ]
+    ],
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "field-atlas",
@@ -1981,7 +2133,8 @@
         }
       ]
     },
-    "study_record": true
+    "study_record": true,
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "prompt-kit",
@@ -2029,7 +2182,8 @@
         }
       ]
     },
-    "study_record": true
+    "study_record": true,
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "aniimo-planner",
@@ -2069,7 +2223,8 @@
         }
       ]
     },
-    "study_record": true
+    "study_record": true,
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "career-ops-contribution",
@@ -2110,7 +2265,8 @@
         }
       ]
     },
-    "study_record": true
+    "study_record": true,
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "fisheries-imagery",
@@ -2153,7 +2309,8 @@
         }
       ]
     },
-    "study_record": true
+    "study_record": true,
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "configuration-comparison",
@@ -2202,7 +2359,8 @@
         }
       ]
     },
-    "study_record": true
+    "study_record": true,
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "aging-clock-dashboard",
@@ -2252,7 +2410,8 @@
       ]
     },
     "study_record": true,
-    "companion_to": "dna-methylation"
+    "companion_to": "dna-methylation",
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "readmission-r",
@@ -2296,7 +2455,8 @@
       ]
     },
     "study_record": true,
-    "companion_to": "hospital-readmission-analysis-in-six-tools"
+    "companion_to": "hospital-readmission-analysis-in-six-tools",
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "readmission-python",
@@ -2340,7 +2500,8 @@
       ]
     },
     "study_record": true,
-    "companion_to": "hospital-readmission-analysis-in-six-tools"
+    "companion_to": "hospital-readmission-analysis-in-six-tools",
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "readmission-power-bi",
@@ -2384,7 +2545,8 @@
       ]
     },
     "study_record": true,
-    "companion_to": "hospital-readmission-analysis-in-six-tools"
+    "companion_to": "hospital-readmission-analysis-in-six-tools",
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "readmission-excel",
@@ -2428,7 +2590,8 @@
       ]
     },
     "study_record": true,
-    "companion_to": "hospital-readmission-analysis-in-six-tools"
+    "companion_to": "hospital-readmission-analysis-in-six-tools",
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "readmission-snowflake",
@@ -2473,7 +2636,8 @@
       ]
     },
     "study_record": true,
-    "companion_to": "hospital-readmission-analysis-in-six-tools"
+    "companion_to": "hospital-readmission-analysis-in-six-tools",
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "readmission-looker",
@@ -2515,7 +2679,8 @@
       ]
     },
     "study_record": true,
-    "companion_to": "hospital-readmission-analysis-in-six-tools"
+    "companion_to": "hospital-readmission-analysis-in-six-tools",
+    "last_reviewed": "2026-12-03"
   },
   {
     "id": "readmission-sheets",
@@ -2553,6 +2718,89 @@
       ]
     },
     "study_record": true,
-    "companion_to": "hospital-readmission-analysis-in-six-tools"
+    "companion_to": "hospital-readmission-analysis-in-six-tools",
+    "last_reviewed": "2026-12-03"
+  },
+  {
+    "id": "portfolio-intelligence",
+    "title": "Portfolio Intelligence: Private Evidence, Reviewed Updates",
+    "summary": "A local Python/SQLite service reconciles approved repository changes, retains private source evidence, deduplicates events and prepares founder-reviewed public manifest updates. It runs without Omega or paid model calls.",
+    "skills": [
+      "Python",
+      "SQLite",
+      "Data Engineering",
+      "Event Processing",
+      "Evidence Verification",
+      "Data Validation",
+      "Workflow Design",
+      "Technical Documentation",
+      "GitHub API",
+      "Automated Testing",
+      "Approval Workflows",
+      "AI-Assisted Development"
+    ],
+    "tags": [
+      "python",
+      "pipelines",
+      "operational"
+    ],
+    "pathways": [
+      "software-engineering",
+      "software-qa",
+      "ai-automation",
+      "data-analytics",
+      "business-operations"
+    ],
+    "file": "case-study-portfolio-intelligence.html",
+    "source": "",
+    "problem": "Technical accomplishments become difficult to document accurately across many projects.",
+    "implementation": "Deterministic Python collectors, a private SQLite ledger, a provider-neutral agent contract and a publication gate.",
+    "architecture": [
+      "Registered sources and bounded reconciliation",
+      "Private ledger and fingerprint verification",
+      "Human-reviewed sanitized manifest proposals"
+    ],
+    "validation": "21 controlled tests passed before showcase preparation; initial reconciliation of five authorized repositories succeeded. These results concern Portfolio Intelligence, not Omega.",
+    "status": "Local implementation; automatic publication disabled.",
+    "presentation": {
+      "name": "Portfolio Intelligence",
+      "industry": "Developer tools",
+      "kind": "Evidence and automation system",
+      "status": "Local / review-gated",
+      "question": "How can a portfolio stay current without automatically exposing private work?",
+      "result": "I directed a deterministic evidence pipeline that retains private records and prepares only reviewed public updates.",
+      "skill_links": [
+        {
+          "name": "Python",
+          "href": "skills.html#python"
+        },
+        {
+          "name": "SQLite",
+          "href": "skills.html#sqlite"
+        },
+        {
+          "name": "Evidence Verification",
+          "href": "skills.html#evidence-verification"
+        }
+      ]
+    },
+    "categories": [
+      "Artificial intelligence and automation",
+      "Systems integration and operational software"
+    ],
+    "contribution": "I defined the product objectives, engineering requirements and acceptance boundaries, and directed AI-assisted development and review. I distinguish agent-authored work, supervisor interventions, historical reports and newly checked portfolio examples. This is not a claim that every module was coded unaided.",
+    "last_reviewed": "2026-12-03",
+    "development_timeline": [
+      {
+        "date": "2026-12-03",
+        "title": "Make evidence durable before writing claims",
+        "problem": "Avoid repeatedly reconstructing development history.",
+        "challenge": "Private reports cannot be copied into public documentation.",
+        "decision": "Separate collection, verification, human approval and public generation.",
+        "implemented": "A private ledger, bounded collectors, an offline report contract and sanitized manifest proposals.",
+        "verification": "21 controlled tests passed; five real approved repositories reconciled without access errors.",
+        "limitations": "Source fingerprints establish attribution; they do not independently prove every reported result."
+      }
+    ]
   }
 ]

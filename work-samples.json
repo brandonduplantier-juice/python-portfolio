@@ -655,5 +655,69 @@
       "ai-automation"
     ],
     "download": "samples/portfolio-test-plan.pdf"
+  },
+  {
+    "id": "resource-gate",
+    "title": "Permission first. Then capacity.",
+    "url": "sample-resource-gate.html",
+    "projects": [
+      "omega"
+    ],
+    "skills": [
+      "Resource Governance",
+      "Permission Boundaries",
+      "Software QA"
+    ],
+    "technologies": [
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "type": "Interactive example",
+    "description": "Change synthetic prerequisites and inspect the explicit decision boundary. No external task is launched and nothing is published.",
+    "source": "New independent December 2026 portfolio example; standard fail-closed decision rules.",
+    "limitation": "Not a private project engine, live permission system or automatic sanitization proof.",
+    "body": "",
+    "safety": "Safe as a simplified demonstration",
+    "sanitization": "Fictional local state; independent implementation; no private records or algorithms.",
+    "contribution": "Requirements, boundary review and AI-assisted implementation.",
+    "pathways": [
+      "software-engineering",
+      "software-qa",
+      "ai-automation",
+      "business-operations"
+    ]
+  },
+  {
+    "id": "evidence-gate",
+    "title": "Evidence is not publication permission.",
+    "url": "sample-evidence-gate.html",
+    "projects": [
+      "portfolio-intelligence"
+    ],
+    "skills": [
+      "Evidence Verification",
+      "Approval Workflows",
+      "Data validation"
+    ],
+    "technologies": [
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "type": "Interactive example",
+    "description": "Change synthetic prerequisites and inspect the explicit decision boundary. No external task is launched and nothing is published.",
+    "source": "New independent December 2026 portfolio example; standard fail-closed decision rules.",
+    "limitation": "Not a private project engine, live permission system or automatic sanitization proof.",
+    "body": "",
+    "safety": "Safe as a simplified demonstration",
+    "sanitization": "Fictional local state; independent implementation; no private records or algorithms.",
+    "contribution": "Requirements, boundary review and AI-assisted implementation.",
+    "pathways": [
+      "software-engineering",
+      "software-qa",
+      "ai-automation",
+      "business-operations"
+    ]
   }
 ]

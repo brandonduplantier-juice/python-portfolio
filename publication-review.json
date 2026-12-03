@@ -1016,6 +1016,35 @@
       "sample_review": "Requires owner approval",
       "decision": "No additional private code, screenshots or operational data published; retain the verified public case study.",
       "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "portfolio-intelligence",
+      "name": "Portfolio Intelligence",
+      "case_study": "case-study-portfolio-intelligence.html",
+      "demonstrated_skills": [
+        "Python",
+        "SQLite",
+        "Data Engineering",
+        "Event Processing",
+        "Evidence Verification",
+        "Data Validation",
+        "Workflow Design",
+        "Technical Documentation",
+        "GitHub API",
+        "Automated Testing",
+        "Approval Workflows",
+        "AI-Assisted Development"
+      ],
+      "career_pathways": [
+        "software-engineering",
+        "software-qa",
+        "ai-automation",
+        "data-analytics",
+        "business-operations"
+      ],
+      "classification": "Safe as a simplified demonstration",
+      "decision": "Generic system description and independent sample only; private ledger, raw evidence and repository details withheld.",
+      "sample_review": "Independent publication-gate example; private ledger withheld"
     }
   ],
   "withheld": [
