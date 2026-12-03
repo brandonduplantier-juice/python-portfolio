@@ -68,7 +68,7 @@ jobs:
         run: |
           mkdir -p refinement-lighthouse
           npx --yes lighthouse@13.0.1 http://127.0.0.1:8766 --chrome-flags="--headless --no-sandbox" --only-categories=performance,accessibility --output=json --output=html --output-path=refinement-lighthouse/before --quiet
-          npx --yes lighthouse@13.0.1 http://127.0.0.1:8765 --chrome-flags="--headless --no-sandbox" --only-categories=performance,accessibility --output=json --output=html --output-path=refinement-lighthouse/after --quiet
+          npx --yes lighthouse@13.0.1 "${PORTFOLIO_TEST_URL:-http://127.0.0.1:8765}" --chrome-flags="--headless --no-sandbox" --only-categories=performance,accessibility --output=json --output=html --output-path=refinement-lighthouse/after --quiet
       - uses: actions/upload-artifact@v4
         if: always()
         with:

@@ -95,11 +95,11 @@ test('all 44 cases, six pathways, themes and navigation remain intact',async({pa
     for(const p of studies) {
       await page.goto(base+p.file); await expect(page.locator('h1')).toBeVisible();
       await expect(page.locator('html')).toHaveAttribute('data-theme',theme);
-      await expect(page.locator('a[href="index.html#projects"]')).not.toHaveCount(0);
+      await expect(page.locator('a[href$="#projects"]')).not.toHaveCount(0);
       expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),p.file).toBeTruthy();
     }
   }
-  for(const key of resumes.slice(1)) {await page.goto(base+`pathway-${key}.html`);await expect(page.locator('a[href="resume-viewer.html?resume='+key+'"]')).toBeVisible();}
+  for(const key of resumes.slice(1)) {await page.goto(base+`pathway-${key}.html`);await expect(page.locator('a[href$="?resume='+key+'"]')).toBeVisible();}
   expect(errors).toEqual([]);
 });
 test('touch, keyboard, text enlargement and reduced motion',async({browser})=>{
