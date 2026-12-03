@@ -20,8 +20,9 @@ jobs:
         with:
           node-version: '22'
       - run: python3 write_index.py --check
+      - run: python3 tools/build_work_samples.py --check
       - run: python3 tools/build_public.py
-      - run: node --test tests/portfolio.test.mjs
+      - run: node --test tests/portfolio.test.mjs tests/sample-models.test.mjs
   browser:
     runs-on: ubuntu-24.04
     steps:

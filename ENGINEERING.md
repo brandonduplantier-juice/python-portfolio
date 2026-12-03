@@ -28,3 +28,15 @@ Never commit secrets, personal data or local credentials. Use existing dependenc
 - [ ] Security, privacy and compatibility considered.
 - [ ] Documentation updated when needed.
 - [ ] Deployment and rollback implications recorded.
+
+## December 3 — flagship and work-sample expansion
+
+UNPHUCKED is promoted with eight intact original synthetic Android captures, 13 scoped module records, 40 linked skills and five career pathways. The source audit inventories 3,483 files and inspects selected implementation contracts and release/test reports; it is not a claim that every source line was independently certified. Captures (8e18ca9), recorded app checks (e6aa802) and later source (83748c0) are deliberately distinguished.
+
+Work Samples & Lab provides 22 curated entries, five shareable filter facets, nine new interactive/calculation examples and a simplified commerce-boundary explanation, public source links, two downloadable engineering documents, and a 44-project publication inventory. Three targeted resumes now include scoped UNPHUCKED work. Existing case-study URLs, six pathways, seven resume variants and Portfolio 3.2 interactions remain.
+
+Publication excludes private engines, repositories/APKs, merchant/operational/personal records, credentials, internal security findings and novel implementation details. New interactive examples use fictional local state and independent standard models. AI-assisted contribution is explicit. Invalid newer screenshot files were excluded; the eight published originals retain SHA-256 provenance.
+
+Regenerate with `python write_index.py`, `python tools/build_work_samples.py`, and (when documents change) `python tools/build_professional_artifacts.py`. Build the allowlisted public directory using `python tools/build_public.py`. Model/publication tests and Chrome/Firefox browser checks cover calculations, stale approvals, retry deduplication, filter facets, 320–2560px layouts, gallery stability and PDF rendering/downloads.
+
+Release acceptance requires passing CI, preview inspection and production verification. Rollback: revert this feature merge to the preceding production commit 35f4f6c365ce55523c3cf423819fb157798244f3 and let Netlify deploy the restored main tree. Private application source and historical application materials are untouched.

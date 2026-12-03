@@ -6,7 +6,7 @@ Use --check to detect stale content without modifying pages.
 import argparse
 import json
 import re
-from html import escape
+from html import escape, unescape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -105,6 +105,21 @@ def refresh(check):
         if page.name == "work.html" and set(ids) != set(catalog):
             raise ValueError("Archive and evidence manifest differ")
         rendered = REGION.sub(lambda match: card_copy(catalog[match[1]]), original)
+        def card_metadata(match):
+            tag = match[1]
+            project = catalog[match[2]]
+            if 'data-facets=' not in tag:
+                return tag
+            facets_match = re.search(r'data-facets="([^"]*)"', tag)
+            facets = json.loads(unescape(facets_match[1]))
+            role_names = {'software-engineering': 'Software engineering', 'software-qa': 'Software quality assurance',
+                          'ai-automation': 'AI and automation', 'data-analytics': 'Data analytics',
+                          'business-operations': 'Business and data operations', 'bioinformatics': 'Bioinformatics and computational biology'}
+            facets.update(role=[role_names[v] for v in project['pathways']], skill=project['skills'],
+                          kind=[project['presentation']['kind']], status=[project['presentation']['status']])
+            tag = re.sub(r'data-facets="[^"]*"', lambda _: 'data-facets="'+escape(json.dumps(facets, ensure_ascii=False))+'"', tag)
+            return re.sub(r'data-tags="[^"]*"', lambda _: 'data-tags="'+' '.join(project['tags'])+'"', tag)
+        rendered = re.sub(r'(<article\b[^>]*>\s*)(?=<!-- project-copy: ([a-z0-9-]+) -->)', card_metadata, rendered)
         if page.name == "index.html":
             rendered = re.sub(r'<div id="map-detail".*?(?=<a class="atlas-index")',
                               lambda _: capability_panels(), rendered, flags=re.DOTALL)

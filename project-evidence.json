@@ -140,7 +140,12 @@
       "PostgreSQL",
       "JavaScript",
       "pytest",
-      "Playwright"
+      "Playwright",
+      "API Development",
+      "Database Architecture",
+      "Authentication",
+      "Data Validation",
+      "Regression Testing"
     ],
     "tags": [
       "flask",
@@ -199,32 +204,70 @@
   {
     "id": "unphucked-money-body-and-life-app",
     "title": "UNPHUCKED: Money, Body, and Life App",
-    "summary": "A phone app that takes the mental load out of money, health, and daily routines: one place for bills and budgets, workouts and food, and recurring chores, with a short list of what to do next. Built for people who are not comfortable with technology. Phone app in React Native (Expo) and TypeScript, server in Python with PostgreSQL. The design rule is that private financial and health records are encrypted on the user's phone so that the operator cannot read them. Moving every feature to that model is the current work, and it has not yet had an independent security review. Private Android beta builds exist with a built-in updater. On-phone verification is in progress and there is no iPhone build yet. As of Nov 19, 2026: 484 server tests and 281 phone tests passing, plus 20 tests of the phone talking to a live test server. Every status report separates built, tested, and verified on a device. I directed product, privacy requirements, and release approval, with AI coding assistants writing the code. Unlaunched. Code is private.",
+    "summary": "UNPHUCKED is a private Android application spanning money, nutrition, training and daily routines. I defined product requirements, privacy boundaries, review/undo behavior and acceptance criteria, and directed AI-assisted implementation. A December 3 source audit examined integration checkpoint 83748c0 and separated it from earlier frozen Android candidates. React Native/Expo and TypeScript provide the mobile interface; Python/Django/DRF and PostgreSQL support server workflows, while local-first modules remain gated where verification is incomplete. Actual synthetic-data emulator captures from source 8e18ca9 are presented separately from later source features. The e6aa802 candidate report records 3,094 mobile tests passing with 37 skipped and 1,476 SQLite backend tests OK with 48 skipped; those dated records were inspected, not rerun for this portfolio. No public launch, complete physical-device acceptance, iOS acceptance or independent security certification is claimed.",
     "skills": [
       "React Native",
+      "Expo",
       "TypeScript",
       "Python",
+      "Django",
+      "Django REST Framework",
       "PostgreSQL",
-      "Privacy by Design",
-      "Automated Testing"
+      "REST APIs",
+      "Mobile UI/UX",
+      "Component Architecture",
+      "Design Tokens",
+      "State Management",
+      "Authentication",
+      "Authorization",
+      "Account Isolation",
+      "Local-First Architecture",
+      "Offline Synchronization",
+      "Transactional Consistency",
+      "Idempotency",
+      "Data Validation",
+      "Error Handling",
+      "Database Migrations",
+      "Financial Calculations",
+      "Financial Forecasting",
+      "CSV and PDF Processing",
+      "Nutrition Calculations",
+      "Workout Planning",
+      "Rule-Based Automation",
+      "Approval Workflows",
+      "Conflict Detection",
+      "Undo and Recovery",
+      "Accessibility",
+      "Automated Testing",
+      "Integration Testing",
+      "Regression Testing",
+      "CI/CD",
+      "Android Builds",
+      "Release Management",
+      "Product Management",
+      "AI-Assisted Development"
     ],
     "tags": [
-      "python"
+      "python",
+      "pipelines",
+      "operational"
     ],
     "pathways": [
-      "ai-automation",
+      "software-engineering",
       "software-qa",
-      "software-engineering"
+      "ai-automation",
+      "data-analytics",
+      "business-operations"
     ],
     "file": "case-study-unphucked.html",
     "source": "",
     "presentation": {
       "name": "UNPHUCKED",
       "industry": "Personal productivity",
-      "kind": "Mobile application",
-      "status": "Private Android beta",
-      "question": "Bills, workouts and chores compete for attention across separate tools.",
-      "result": "I set the privacy requirements for a mobile planner that brings bills, workouts and chores into one place.",
+      "kind": "Mobile systems / AI-assisted development",
+      "status": "Private Android candidates",
+      "question": "How do you make planning changes reviewable, recoverable and explicit about missing data?",
+      "result": "I specified cross-domain workflows, review and undo boundaries, and source-to-build verification for a React Native application.",
       "skill_links": [
         {
           "name": "React Native",
@@ -235,20 +278,20 @@
           "href": "skills.html#typescript"
         },
         {
-          "name": "Python",
-          "href": "skills.html#python"
+          "name": "Django",
+          "href": "skills.html#django"
         },
         {
           "name": "PostgreSQL",
           "href": "skills.html#postgresql"
         },
         {
-          "name": "Privacy by Design",
-          "href": "skills.html#privacy-by-design"
+          "name": "Idempotency",
+          "href": "skills.html#idempotency"
         },
         {
-          "name": "Automated Testing",
-          "href": "skills.html#automated-testing"
+          "name": "Software Testing",
+          "href": "skills.html#software-testing"
         }
       ]
     },
@@ -256,7 +299,14 @@
       "Software and application development",
       "Front-end development and UI/UX",
       "Software testing and quality assurance"
-    ]
+    ],
+    "architecture": [
+      "React Native / Expo mobile UI and typed service interfaces",
+      "Owner-scoped Django/DRF APIs with PostgreSQL and separately gated local-first modules",
+      "Encrypted local record boundary, reviewed proposals and recoverable state"
+    ],
+    "validation": "Source-inspected at 83748c0. Recorded e6aa802 candidate: 3,094 mobile tests passed / 37 skipped; SQLite 1,476 OK / 48 skipped. Intact emulator captures are from earlier source 8e18ca9. Current app test suites were not rerun by the portfolio audit.",
+    "status": "Unlaunched private Android development. Later local-first, device, AI and external-integration capabilities carry separate verification/activation gates."
   },
   {
     "id": "night-shift-working-title-co-op-physics-comedy-game",
@@ -327,7 +377,11 @@
       "PyTorch",
       "Evo 2",
       "Bioinformatics",
-      "Research Methods"
+      "Research Methods",
+      "Model Evaluation",
+      "Statistical Analysis",
+      "Reproducibility",
+      "Experimental Design"
     ],
     "tags": [
       "bioinformatics",
@@ -718,7 +772,10 @@
       "Small Samples",
       "Systems Integration",
       "Testing",
-      "Search and Rescue"
+      "Search and Rescue",
+      "Idempotency",
+      "Data Validation",
+      "Privacy-Aware Reporting"
     ],
     "tags": [
       "operational",
@@ -1416,7 +1473,10 @@
       "Python",
       "SQLite",
       "Workflow Design",
-      "AI-Assisted Development"
+      "AI-Assisted Development",
+      "Software Architecture",
+      "Validation Gates",
+      "Failure Recovery"
     ],
     "tags": [
       "python"
@@ -1476,7 +1536,10 @@
       "Android",
       "Data Validation",
       "Software Testing",
-      "Documentation"
+      "Documentation",
+      "Record Preservation",
+      "Nutrition Calculations",
+      "Regression Testing"
     ],
     "tags": [
       "operational"
@@ -1536,7 +1599,10 @@
       "Python",
       "Simulation",
       "Automated Testing",
-      "Data Provenance"
+      "Data Provenance",
+      "Mathematical Modeling",
+      "Probability",
+      "Model Validation"
     ],
     "tags": [
       "python"
@@ -1597,7 +1663,11 @@
       ".NET / WPF",
       "Requirements",
       "Software Testing",
-      "Documentation"
+      "Documentation",
+      "C#",
+      "Input Processing",
+      "Software Architecture",
+      "Regression Testing"
     ],
     "tags": [
       "operational"

@@ -14,6 +14,10 @@
       {
         "name": "Left-handed controller",
         "href": "case-study-controller-software.html"
+      },
+      {
+        "href": "case-study-unphucked.html",
+        "name": "UNPHUCKED mobile systems"
       }
     ]
   },
@@ -50,6 +54,10 @@
       {
         "name": "Community workflow automation",
         "href": "case-study-fame.html"
+      },
+      {
+        "href": "case-study-unphucked.html",
+        "name": "UNPHUCKED mobile systems"
       }
     ]
   },
@@ -68,6 +76,10 @@
       {
         "name": "Hospital readmissions policy",
         "href": "case-study-hrrp.html"
+      },
+      {
+        "href": "case-study-unphucked.html",
+        "name": "UNPHUCKED mobile systems"
       }
     ]
   },
@@ -122,6 +134,10 @@
       {
         "name": "New Normal",
         "href": "case-study-new-normal.html"
+      },
+      {
+        "href": "case-study-unphucked.html",
+        "name": "UNPHUCKED mobile systems"
       }
     ]
   },
@@ -140,6 +156,10 @@
       {
         "name": "Loadout Oracle",
         "href": "case-study-loadout-oracle.html"
+      },
+      {
+        "href": "case-study-unphucked.html",
+        "name": "UNPHUCKED mobile systems"
       }
     ]
   }
