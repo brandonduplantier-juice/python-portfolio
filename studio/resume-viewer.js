@@ -38,7 +38,8 @@ try {
   document.getElementById("pdf-text").hidden = false;
   status.textContent = `${pdf.numPages} readable PDF ${pdf.numPages === 1 ? "page" : "pages"}. Download the original for printing or sharing.`;
   document.documentElement.dataset.pdfReady = "true";
-} catch {
+} catch (error) {
+  console.warn("Resume renderer unavailable:", error.message);
   status.textContent = "Inline viewing is unavailable in this browser. Use Download PDF above, or Open original PDF in your browser’s viewer.";
   document.documentElement.dataset.pdfReady = "error";
 }

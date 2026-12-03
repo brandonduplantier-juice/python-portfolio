@@ -1,6 +1,6 @@
 try {
-  if (localStorage.getItem("portfolio-theme") === "light")
-    document.documentElement.dataset.theme = "light";
+  document.documentElement.dataset.theme =
+    localStorage.getItem("portfolio-theme") === "light" ? "light" : "dark";
 } catch {
-  /* Storage can be unavailable in a private browsing context. */
+  document.documentElement.dataset.theme = "dark";
 }

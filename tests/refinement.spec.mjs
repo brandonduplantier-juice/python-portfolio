@@ -49,6 +49,7 @@ for(const width of widths) test(`Atlas stable through every hover, focus and sel
 });
 for(const key of resumes) test(`PDF visibly renders and downloads: ${key}`,async({page},info)=>{
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
+  page.on('console',msg=>{if(msg.type()==='warning') console.log(msg.text());});
   await page.goto(`${base}resume-viewer.html?resume=${key}`);
   await expect(page.locator('html')).toHaveAttribute('data-pdf-ready','true');
   const canvases=page.locator('canvas[data-rendered="true"]');
@@ -76,7 +77,8 @@ for(const key of resumes) test(`PDF visibly renders and downloads: ${key}`,async
 test('all 44 cases, six pathways, themes and navigation remain intact',async({page})=>{
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
   const studies=JSON.parse(readFileSync(new URL('../project-evidence.json',import.meta.url)));
-  for(const theme of ['dark','light']) {
+  for(const width of [390,1440]) for(const theme of ['dark','light']) {
+    await page.setViewportSize({width,height:900});
     await page.goto(base);
     if(await page.locator('html').getAttribute('data-theme')!==theme) await page.locator('.theme').click();
     for(const p of studies) {

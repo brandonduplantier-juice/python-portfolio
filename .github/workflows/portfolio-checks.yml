@@ -1,6 +1,12 @@
 name: Portfolio checks
 on:
   pull_request:
+  workflow_dispatch:
+    inputs:
+      public_url:
+        description: Optional deployed URL for browser verification
+        required: false
+        type: string
   push:
     branches: [main]
 permissions:
@@ -35,6 +41,8 @@ jobs:
           PORTFOLIO_BROWSER_CHANNEL=chrome npx playwright test tests/portfolio.browser.spec.mjs --workers=1
   refinement:
     runs-on: ubuntu-24.04
+    env:
+      PORTFOLIO_TEST_URL: ${{ inputs.public_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -43,7 +51,7 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-save --package-lock=false @playwright/test@1.56.1
-      - run: npx playwright install --with-deps firefox
+      - run: npx playwright install --with-deps firefox ffmpeg
       - name: Build candidate and immutable production baseline
         run: |
           python3 tools/build_public.py
