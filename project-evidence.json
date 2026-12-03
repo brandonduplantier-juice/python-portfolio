@@ -626,7 +626,7 @@
   {
     "id": "new-normal",
     "title": "New Normal: Private Android Health App",
-    "summary": "Local-first recording, reviewable nutrition workflows and recovery boundaries.",
+    "summary": "Private Android health recording: food and training logs, supplement/protocol records, laboratory history and optional user-configured routine reminders.",
     "skills": [
       "Android",
       "Data Validation",
@@ -644,14 +644,14 @@
     "file": "case-study-new-normal.html",
     "source": "",
     "problem": "Health and routine records need understandable workflows, local storage and reliable recovery.",
-    "implementation": "An Android app supports food, training, progress and health recording. Documented release8.3.3 separates recipe ingredients, yield and nutrition and retains compatible record storage.",
+    "implementation": "The 8.3.3 private-beta README documents food diary, recipes, training history, measurements, supplement/protocol records and laboratory history. Optional local routine reminders are implemented, off by default, and require an explicit time, days and permission. Notifications do not mark an administration taken or missed. Recipe changes separate ingredients, yield and nutrition while retaining existing record meaning.",
     "architecture": [
       "User-entered records",
       "Local Android workflows and protected storage",
       "Reviewable history and backup"
     ],
-    "validation": "Private README records emulator/CI acceptance for8.3.3, including source/signing/upgrade recovery checks. Physical Samsung verification, real external services and clinical certification remain unperformed.",
-    "status": "Private beta. Records inputs; no treatment, dose recommendation, rejection-risk model or clinical clearance claimed."
+    "validation": "Existing private README records Android 14/15/16 CI/emulator acceptance for source/signing, upgrade and recovery. The separate reminder engineering record reports nine browser preference/validation/accessibility cases and eleven native phase executions, with native delivery, pause/remove, reboot/time-zone behavior and unchanged administration history checked. These are dated project records, not checks rerun for this portfolio. Physical Samsung/OEM and overnight behavior, real external services, beta users and independent professional certification remain unperformed.",
+    "status": "Implemented private-beta recording and reminder workflows. No laboratory interpretation, dose recommendation, organ-rejection prediction, medical decision-making or clinical validation is claimed."
   },
   {
     "id": "warframe-research",
