@@ -4,23 +4,32 @@ const base = process.env.PORTFOLIO_TEST_URL || 'http://127.0.0.1:8765/';
 const baseline = process.env.PORTFOLIO_BASELINE_URL || 'http://127.0.0.1:8766/';
 const widths = [320,390,480,760,768,1024,1280,1440,1920,2560,3440];
 const resumes = ['general','data-analytics','software-engineering','software-qa','ai-automation','business-operations','bioinformatics'];
+const observeShifts = page => page.addInitScript(() => {
+  window.atlasShifts = [];
+  if (PerformanceObserver.supportedEntryTypes?.includes('layout-shift'))
+    new PerformanceObserver(list => window.atlasShifts.push(...list.getEntries().map(e => ({value:e.value,recentInput:e.hadRecentInput})))).observe({type:'layout-shift',buffered:true});
+});
 const layout = page => page.evaluate(() => Object.fromEntries(['.atlas','.hero','[aria-labelledby="selected-heading"]'].map(s=>{
   const b=document.querySelector(s).getBoundingClientRect(); return [s,{height:b.height,top:b.top+scrollY}];
 })));
 test('record production baseline interactions', async ({page}, info) => {
   await page.setViewportSize({width:1280,height:900});
+  await observeShifts(page);
   await page.goto(baseline); await page.evaluate(()=>document.fonts.ready);
+  await page.evaluate(()=>{window.atlasShifts=[];});
   const samples=[];
   for(let i=0;i<8;i++) {
     await page.locator('[data-cap]').nth(i).hover();
     samples.push(await layout(page));
     await page.screenshot({path:info.outputPath(`before-atlas-${i}.png`)});
   }
-  await info.attach('before-layout.json',{body:JSON.stringify(samples,null,2),contentType:'application/json'});
+  await info.attach('before-layout.json',{body:JSON.stringify({samples,shifts:await page.evaluate(()=>window.atlasShifts)},null,2),contentType:'application/json'});
 });
 for(const width of widths) test(`Atlas stable through every hover, focus and selection at ${width}`,async({page},info)=>{
   await page.setViewportSize({width,height:1000});
+  await observeShifts(page);
   await page.goto(base); await page.evaluate(()=>document.fonts.ready);
+  await page.evaluate(()=>{window.atlasShifts=[];});
   await expect(page.locator('.map-panel')).toHaveCount(8);
   const samples=[];
   for(const input of ['hover','focus','click']) {
@@ -45,7 +54,9 @@ for(const width of widths) test(`Atlas stable through every hover, focus and sel
   }
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBeTruthy();
   await page.screenshot({path:info.outputPath(`after-atlas-${width}.png`)});
-  await info.attach('interaction-layout.json',{body:JSON.stringify(samples,null,2),contentType:'application/json'});
+  const shifts=await page.evaluate(()=>window.atlasShifts);
+  expect(shifts.reduce((n,s)=>n+s.value,0)).toBe(0);
+  await info.attach('interaction-layout.json',{body:JSON.stringify({samples,shifts},null,2),contentType:'application/json'});
 });
 for(const key of resumes) test(`PDF visibly renders and downloads: ${key}`,async({page},info)=>{
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
