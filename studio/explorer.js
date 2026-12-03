@@ -1,3 +1,19 @@
+const skillDescriptions = {
+  "all": "Explore paid work, independent development, research and coursework. The skill index explains scope and links supporting evidence.",
+  "longevity": "Research on aging measurements and interventions, with population and evidence limitations.",
+  "bioinformatics": "Computational analysis of biological data with documented methods and nonclinical boundaries.",
+  "python": "Python data processing and current integration work. Professional Python integration work began in May 2026.",
+  "sql": "Relational queries using joins, aggregation, CTEs and window functions.",
+  "r": "Statistical programming represented in portfolio analysis.",
+  "ml": "Model fitting and held-out evaluation in independent analytical research.",
+  "power-bi": "Dashboard/reporting artifacts, without claiming production administration.",
+  "tableau": "Interactive analytical dashboards and visual exploration.",
+  "flask": "Python web applications and integration projects.",
+  "pipelines": "Connecting systems while validating identifiers, inputs and failures.",
+  "digital": "Website and campaign measurement with attribution limits.",
+  "operational": "Record accuracy, workflow design, privacy and operational reporting.",
+  "healthcare": "Public-data healthcare analysis and documented integration work, not clinical decision-making."
+};
 const form = document.getElementById("explorer");
 const query = form.elements.q;
 const facets = Array.from(form.querySelectorAll("select"));
@@ -43,13 +59,7 @@ function render() {
   statusText.textContent =
     "Showing " + count + " of " + projects.length + " projects";
   document.getElementById("empty").hidden = count !== 0;
-  const chosen = quickFilters.find(
-    (button) => button.dataset.filter === technology,
-  );
-  document.getElementById("skill-description").textContent =
-    technology === "all"
-      ? ""
-      : "Showing project evidence for " + chosen.textContent + ".";
+  document.getElementById("skill-description").textContent = skillDescriptions[technology];
 }
 function saveFilters(replace = false) {
   const url = new URL(location.href);

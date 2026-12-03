@@ -36,6 +36,7 @@ for (const width of [320, 390, 768, 1024, 1440, 1920]) {
         await filter.focus();
         await page.keyboard.press("Enter");
         await expect(filter).toHaveAttribute("aria-pressed", "true");
+        await expect(page.locator("#skill-description")).toContainText(/.{26,}/);
         await expect(page.locator(".card:visible")).toHaveCount(n);
         await expect(page.locator("#filter-status")).toHaveText(
           "Showing " + n + " of 30 projects",
