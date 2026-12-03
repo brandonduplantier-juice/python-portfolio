@@ -43,76 +43,44 @@ document.addEventListener("keydown", (event) => {
 navigation.addEventListener("click", () => toggleMenu(false));
 
 const pins = Array.from(document.querySelectorAll("[data-cap]"));
-async function enableAtlas() {
-  const response = await fetch("studio/capabilities.json");
-  if (!response.ok) throw new Error("Atlas unavailable");
-  const capabilities = await response.json();
-  const detail = document.getElementById("map-detail");
+function enableAtlas() {
+  const panels = [...document.querySelectorAll(".map-panel")];
+  const connections = [...document.querySelectorAll(".connections path")];
   let current = 0;
-  let pinned = false;
   function select(index) {
     if (index === current) return;
     current = index;
-    const item = capabilities[index];
-    detail.querySelector("strong").textContent = item.title;
-    detail.querySelector("p").textContent = item.description;
-    detail.querySelector(".map-links").replaceChildren(
-      ...[
-        ...item.projects,
-        { href: item.role.href, name: item.role.name + " pathway →" },
-      ].map((project) => {
-        const anchor = document.createElement("a");
-        anchor.href = project.href;
-        anchor.textContent = project.name;
-        return anchor;
-      }),
-    );
+    panels.forEach((panel, i) => {
+      panel.inert = i !== index;
+      panel.setAttribute("aria-hidden", String(i !== index));
+    });
     pins.forEach((pin, i) => {
       pin.setAttribute("aria-pressed", String(i === index));
       pin.tabIndex = i === index ? 0 : -1;
+      connections[i]?.classList.toggle("selected", i === index);
     });
   }
+  connections[0]?.classList.add("selected");
   pins.forEach((pin, i) => {
     pin.tabIndex = i === 0 ? 0 : -1;
-    pin.addEventListener("click", () => {
-      select(i);
-      pinned = true;
+    pin.addEventListener("click", () => select(i));
+    pin.addEventListener("focus", () => select(i));
+    pin.addEventListener("pointerenter", (event) => {
+      // Never let a passing pointer replace the links a keyboard user is reading.
+      if (event.pointerType === "mouse" && !document.querySelector(".atlas :focus")) select(i);
     });
     pin.addEventListener("keydown", (event) => {
-      const offsets = {
-        ArrowRight: 1,
-        ArrowDown: 1,
-        ArrowLeft: -1,
-        ArrowUp: -1,
-      };
-      if (!(event.key in offsets) && !["Home", "End"].includes(event.key))
-        return;
+      const offsets = {ArrowRight:1, ArrowDown:1, ArrowLeft:-1, ArrowUp:-1};
+      if (!(event.key in offsets) && !["Home", "End"].includes(event.key)) return;
       event.preventDefault();
       let next = (i + (offsets[event.key] || 0) + pins.length) % pins.length;
       if (event.key === "Home") next = 0;
       if (event.key === "End") next = pins.length - 1;
-      pinned = true;
       pins[next].focus();
-    });
-    pin.addEventListener("focus", () => select(i));
-    pin.addEventListener("pointerenter", (event) => {
-      if (
-        !pinned &&
-        event.pointerType === "mouse" &&
-        !document.querySelector(".atlas :focus")
-      )
-        select(i);
     });
   });
 }
-if (pins.length)
-  enableAtlas().catch(() => {
-    document.querySelector(".atlas-bar span:last-child").textContent =
-      "Use the skills index below";
-    pins.forEach((pin) => {
-      pin.disabled = true;
-    });
-  });
+if (pins.length) enableAtlas();
 function revealFragment() {
   const hash = location.hash.slice(1);
   if (!hash) return;

@@ -20,7 +20,7 @@ for (const width of [320, 390, 768, 1024, 1440, 1920]) {
         name: /Testing, Software quality assurance/i,
       });
       await pin.focus();
-      await expect(page.locator("#map-detail strong")).toHaveText(
+      await expect(page.locator("#map-detail .map-panel:not([inert]) strong")).toHaveText(
         "Software quality assurance",
       );
       await page.getByRole("button", { name: "Switch to light theme" }).click();

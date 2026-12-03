@@ -10,3 +10,8 @@ __pycache__/
 .DS_Store
 Thumbs.db
 .portfolio-public/
+node_modules/
+test-results/
+refinement-results/
+refinement-report/
+refinement-lighthouse/
