@@ -40,6 +40,11 @@ for (const viewport of [{width:1440,height:900},{width:390,height:844}]) {
     await expect(page.locator('#data-validation')).toBeVisible();
     await expect(page.locator('#data-validation a')).not.toHaveCount(0);
     expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1)).toBeTruthy();
+    for(const file of ['case-study-hrrp.html','case-study-beauty-platform.html']){
+      await page.goto('http://127.0.0.1:8765/'+file);
+      await expect(page.locator('h1')).toHaveCount(1);
+      expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1)).toBeTruthy();
+    }
     expect(errors).toEqual([]);
   });
 }

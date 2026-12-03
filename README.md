@@ -72,4 +72,4 @@ The landing page routes to six hiring pathways and six public, one-page PDF resu
 
 Local validation: `node --test tests/portfolio.test.mjs`. Browser navigation, filters and responsive checks run in the existing GitHub Actions workflow. This is a static site: the deployable build is the repository's root HTML/CSS/assets, with no package compilation step. Serve locally with `python -m http.server 8765`.
 
-The separate, unmerged recruiter redesign PR remains untouched. This expansion builds from the current production branch and preserves its five project sections and original filter behavior.
+The recruiter visual redesign is now integrated on main (c41545d). Subsequent evidence and accessibility changes preserve its landing page, five project sections and original filter behavior.
