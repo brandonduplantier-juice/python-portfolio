@@ -49,7 +49,7 @@
   },
   {
     "title": "Validation",
-    "text": "The initial implementation passed 21 controlled tests and reconciled five real approved repositories without access errors. Fixtures cover duplicates, missed polling, offline records, fingerprint mismatches, corrections, private export and bounded spending."
+    "text": "The initial implementation passed 25 controlled tests and reconciled five real approved repositories without access errors. Fixtures cover duplicates, missed polling, offline records, fingerprint mismatches, corrections, private export and bounded spending."
   },
   {
     "title": "Cost and scheduling",
