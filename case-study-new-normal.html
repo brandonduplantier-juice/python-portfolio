@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>New Normal: Private Android Health App | Brandon Duplantier</title>
-<meta name="description" content="Keeping food, training, lab history and routine reminders together takes careful record handling. The private Android beta has recorded emulator checks for upgrades and recovery.">
+<meta name="description" content="Keeping food, training, lab history and routine reminders together takes careful record handling. I defined how the app should preserve existing records through upgrades, recipe edits and reminder changes.">
 <meta name="theme-color" content="#141719">
 <link rel="icon" href="studio/mark.svg">
 <script src="studio/theme.js"></script>
@@ -24,52 +24,18 @@
 <figure class="project-art record-art">
 <div><span>Food log</span><span>Training</span><span>Lab history</span></div><figcaption>Record types · conceptual diagram</figcaption></figure>
 <div class="outcome">
-<p class="eyeline">PROJECT OUTCOME</p>
-<h2>The private Android beta has recorded emulator checks for upgrades and recovery.</h2>
-<p>Private Android beta</p></div></div>
+<p class="eyeline">AT A GLANCE</p>
+<h2>I defined how the app should preserve existing records through upgrades, recipe edits and reminder changes.</h2></div></div>
 <div class="frame case-layout">
 <aside>
-<nav class="chapter-links" aria-label="Case study contents"><a href="#section-0">Overview</a><a href="#section-3">My contribution</a><a href="#section-8">Validation</a><a href="#technical">Engineering details</a></nav></aside>
+<nav class="chapter-links" aria-label="Case study contents"><a href="#section-0">Overview</a><a href="#section-3">My contribution</a><a href="#section-8">A closer look</a><a href="#technical">Engineering details</a></nav></aside>
 <div class="reading">
-<section id="section-0">
-<h2>
-     Executive summary
-    </h2>
-<p>
-     Private Android health recording: food and training logs, supplement/protocol records, laboratory history and optional user-configured routine reminders.
-    </p>
-</section>
-<section id="section-3">
-<h2>
-     My responsibilities and contributions
-    </h2>
-<p>
-     Owner-directed independent project: defined recording, privacy, review and recovery requirements, directed AI-assisted implementation and reviewed the documented acceptance evidence. Repository languages are not claims of unaided proficiency.
-    </p>
-</section>
-<section id="section-8">
-<h2>
-     Verified testing and validation
-    </h2>
-<p>
-     Existing private README records Android 14/15/16 CI/emulator acceptance for source/signing, upgrade and recovery. The separate reminder engineering record reports nine browser preference/validation/accessibility cases and eleven native phase executions, with native delivery, pause/remove, reboot/time-zone behavior and unchanged administration history checked. These are dated project records, not checks rerun for this portfolio. Physical Samsung/OEM and overnight behavior, real external services, beta users and independent professional certification remain unperformed.
-    </p>
-</section>
-<details class="appendix" id="technical"><summary>Engineering details and sources</summary>
-<section id="section-1">
-<h2>
-     Problem being solved
-    </h2>
-<p>Keeping food, training, lab history and routine reminders together takes careful record handling.</p>
-</section>
-<section id="section-2">
-<h2>
-     Project objectives
-    </h2>
-<p>
-     Maintain local records and historical meaning, let the user review changes before applying them, and support optional reminders without silently recording adherence.
-    </p>
-</section>
+<section id="section-0"><h2>My work</h2><p>In a personal health log, changing a recipe today shouldn’t rewrite yesterday’s entry. I set requirements for preserving food and training history, keeping lab records together and letting the user decide whether to turn on reminders.</p></section>
+<section id="section-3"><h2>My role</h2><p>I set the recording and privacy requirements, directed AI-assisted implementation and reviewed upgrade and recovery tests.</p></section>
+<section id="section-8"><h2>A closer look</h2><p>The Android 14–16 emulator checks covered upgrades and recovery. Reminder checks covered permission, pause, removal and time changes. A notification never marks an item as taken. Physical-device behavior still needs separate testing.</p></section>
+<details class="appendix" id="technical"><summary>Tools, methods and sources</summary>
+<span class="legacy-anchor" id="section-1" aria-hidden="true"></span>
+<span class="legacy-anchor" id="section-2" aria-hidden="true"></span>
 <section id="section-4">
 <h2>
      Technologies used
@@ -120,12 +86,7 @@
      </text>
 </svg>
 </section>
-<section id="section-6">
-<h2>
-     Implementation approach
-    </h2>
-<p>The 8.3.3 private-beta README documents food diary, recipes, training history, measurements, supplement/protocol records and laboratory history. Optional local routine reminders are implemented, off by default, and require an explicit time, days and permission. Notifications do not mark an administration taken or missed. Recipe changes separate ingredients, yield and nutrition while retaining existing record meaning.</p>
-</section>
+<section id="section-6"><h2>Keeping a reliable history</h2><p>Reminders are off until the user chooses a time, days and notification permission. Recipe edits keep ingredients, yield and nutrition separate so old entries retain their original meaning.</p></section>
 <section id="section-7">
 <h2>
      Challenges and solutions
@@ -134,54 +95,14 @@
      Unknown recipe yield or weight is left unknown. Imported plan changes require a readable preview and explicit Apply. Reminders use generic notification text by default; Android may delay inexact alarms, so these are routine check-ins rather than minute-perfect medication alarms.
     </p>
 </section>
-<section id="section-10">
-<h2>
-     Demonstration and diagrams
-    </h2>
-<p>
-     The diagram describes local user-entered records and reviewable history. Private screenshots containing health data are excluded. No medication-risk model is part of this case study.
-    </p>
-</section>
-<section id="section-11">
-<h2>
-     Relevant professional skills
-    </h2>
-<p>
-     Software engineering · Software quality assurance · Bioinformatics and computational biology
-    </p>
-</section>
-<section id="section-12">
-<h2>
-     Source and demonstration links
-    </h2>
-<p>
-     Private source remains private. This sanitized case study is based on the project README and local-reminder implementation/test-scope record; no personal health records, private repository URLs or signing material are published.
-    </p>
-</section></details>
-<details class="appendix" id="scope"><summary>Scope, limitations and AI assistance</summary>
-<section id="section-9">
-<h2>
-     Performance metrics and evidence limits
-    </h2>
-<p>
-     The evidence supports recorded software behavior only. No adherence improvement, health benefit, risk-prediction accuracy, patient count or clinical outcome is claimed.
-    </p>
-</section>
-<section id="section-13">
-<h2>
-     Current project status
-    </h2>
-<p>Implemented private-beta recording and reminder workflows. No laboratory interpretation, dose recommendation, organ-rejection prediction, medical decision-making or clinical validation is claimed.</p>
-</section>
-<section id="section-14">
-<h2>
-     Proposed future development
-    </h2>
-<p>
-     Proposed work includes physical-device/OEM checks, voluntary private-beta usability review and explicit documentation of any remaining external-service limits. Those checks have not been completed; no future clinical prediction feature is asserted.
-    </p>
-</section>
-<section id="section-15"><h2>Development credit</h2><p><a href="about.html">How I work with AI coding assistants</a></p></section></details>
+<span class="legacy-anchor" id="section-10" aria-hidden="true"></span>
+<span class="legacy-anchor" id="section-11" aria-hidden="true"></span>
+<span class="legacy-anchor" id="section-12" aria-hidden="true"></span></details>
+<details class="appendix" id="scope"><summary>Project scope</summary>
+<span class="legacy-anchor" id="section-9" aria-hidden="true"></span>
+<section id="section-13"><h2>Project status</h2><p>Private Android beta for keeping records. It does not interpret laboratory results or recommend doses.</p></section>
+<span class="legacy-anchor" id="section-14" aria-hidden="true"></span>
+<span class="legacy-anchor" id="section-15" aria-hidden="true"></span></details>
 <section>
 <p class="eyeline">RELATED WORK</p>
 <div class="related"><a href="case-study-controller-software.html">Left-handed controller</a><a href="case-study-genomic-ai.html">Genomic AI vs. baselines</a></div></section></div></div><div class="frame return-directory"><a class="textlink" href="index.html#projects">← Back to all projects</a></div></main>
@@ -189,4 +110,4 @@
 <div class="frame">
 <div><span class="eyeline">CONTACT</span>
 <h2>Let’s talk <em>work.</em></h2><a class="textlink" href="mailto:brandon.duplantier@gmail.com">brandon.duplantier@gmail.com ↗</a></div>
-<nav aria-label="Professional links"><a href="resume.pdf">Résumé (PDF)</a><a href="https://www.linkedin.com/in/charles-brandon-duplantier/">LinkedIn ↗</a><a href="https://github.com/brandonduplantier-juice">GitHub ↗</a><a href="qualifications.html">Education and training</a></nav></div></footer></body></html>
+<nav aria-label="Professional links"><a href="skills.html">Skills and projects</a><a href="resume.pdf">Résumé (PDF)</a><a href="https://www.linkedin.com/in/charles-brandon-duplantier/">LinkedIn ↗</a><a href="https://github.com/brandonduplantier-juice">GitHub ↗</a><a href="qualifications.html">Education and training</a></nav></div></footer></body></html>

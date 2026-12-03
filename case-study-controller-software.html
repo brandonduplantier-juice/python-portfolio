@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Left-Handed Controller Software | Brandon Duplantier</title>
-<meta name="description" content="Left-handed input needs a predictable path from calibration to remapping. The Windows software baseline recorded 365 passing tests. Physical hardware remains unverified.">
+<meta name="description" content="Left-handed input needs a predictable path from calibration to remapping. I specified how the Windows controller should handle calibration and remapping before testing it on hardware.">
 <meta name="theme-color" content="#141719">
 <link rel="icon" href="studio/mark.svg">
 <script src="studio/theme.js"></script>
@@ -24,37 +24,17 @@
 <figure class="project-art flow-art">
 <div><span>Input</span> → <span>Calibrate</span> → <span>Remap</span></div><figcaption>Windows input pipeline · schematic</figcaption></figure>
 <div class="outcome">
-<p class="eyeline">PROJECT OUTCOME</p>
-<h2>The Windows software baseline recorded 365 passing tests. Physical hardware remains unverified.</h2>
-<p>Software-only development</p></div></div>
+<p class="eyeline">AT A GLANCE</p>
+<h2>I specified how the Windows controller should handle calibration and remapping before testing it on hardware.</h2></div></div>
 <div class="frame case-layout">
 <aside>
-<nav class="chapter-links" aria-label="Case study contents"><a href="#section-0">Overview</a><a href="#section-8">Validation</a><a href="#technical">Engineering details</a></nav></aside>
+<nav class="chapter-links" aria-label="Case study contents"><a href="#section-0">Overview</a><a href="#section-8">A closer look</a><a href="#technical">Engineering details</a></nav></aside>
 <div class="reading">
-<section id="section-0">
-<h2>
-     Executive summary
-    </h2>
-<p>
-     Input parsing, calibration, remapping and safety validation in a private Windows application.
-    </p>
-</section>
+<section id="section-0"><h2>My work</h2><p>A left-handed player may need to remap several controls at once. I wanted each change to be testable on its own, so the Windows application separates reading input, calibrating it and sending the remapped output. A simulator lets me check the software before using a physical controller.</p></section>
 <span class="legacy-anchor" id="section-3" aria-hidden="true"></span>
-<section id="section-8">
-<h2>
-     Verified testing and validation
-    </h2>
-<p>
-     README records 365 passing tests for the November 30 baseline. Physical hardware behavior and measured hardware latency are explicitly unverified; in-memory benchmarks are not device latency.
-    </p>
-</section>
-<details class="appendix" id="technical"><summary>Engineering details and sources</summary>
-<section id="section-1">
-<h2>
-     Problem being solved
-    </h2>
-<p>Left-handed input needs a predictable path from calibration to remapping.</p>
-</section>
+<section id="section-8"><h2>A closer look</h2><p>The November 30 software build passed 365 tests. Those checks cover parsing, calibration and remapping. Device compatibility, fatigue and end-to-end hardware latency still need physical testing.</p></section>
+<details class="appendix" id="technical"><summary>Tools, methods and sources</summary>
+<span class="legacy-anchor" id="section-1" aria-hidden="true"></span>
 <span class="legacy-anchor" id="section-2" aria-hidden="true"></span>
 <section id="section-4">
 <h2>
@@ -108,38 +88,24 @@
 </section>
 <section id="section-6">
 <h2>
-     Implementation approach
+     How it works
     </h2>
 <p>The private Windows .NET/WPF project separates device parsing, device-independent models, mapping, Windows output and a simulator.</p>
 </section>
 <span class="legacy-anchor" id="section-7" aria-hidden="true"></span>
 <span class="legacy-anchor" id="section-10" aria-hidden="true"></span>
-<section id="section-11">
-<h2>
-     Relevant professional skills
-    </h2>
-<p>
-     Software engineering · Software quality assurance
-    </p>
-</section>
-<section id="section-12">
-<h2>
-     Source and demonstration links
-    </h2>
-<p>
-     Private source is withheld. The sanitized summary and preserved project write-up provide the public evidence.
-    </p>
-</section></details>
-<details class="appendix" id="scope"><summary>Scope, limitations and AI assistance</summary>
+<span class="legacy-anchor" id="section-11" aria-hidden="true"></span>
+<span class="legacy-anchor" id="section-12" aria-hidden="true"></span></details>
+<details class="appendix" id="scope"><summary>Project scope</summary>
 <span class="legacy-anchor" id="section-9" aria-hidden="true"></span>
 <section id="section-13">
 <h2>
      Current project status
     </h2>
-<p>Private Founder Edition, software-only development. Hardware work suspended; no game-policy approval or universal compatibility claimed.</p>
+<p>This is a software prototype for Windows. Physical hardware work is on hold.</p>
 </section>
 <span class="legacy-anchor" id="section-14" aria-hidden="true"></span>
-<section id="section-15"><h2>Development credit</h2><p><a href="about.html">How I work with AI coding assistants</a></p></section></details>
+<span class="legacy-anchor" id="section-15" aria-hidden="true"></span></details>
 <section>
 <p class="eyeline">RELATED WORK</p>
 <div class="related"><a href="case-study-new-normal.html">New Normal</a><a href="case-study-beauty-platform.html">Beauty merchant platform</a></div></section></div></div><div class="frame return-directory"><a class="textlink" href="index.html#projects">← Back to all projects</a></div></main>
@@ -147,4 +113,4 @@
 <div class="frame">
 <div><span class="eyeline">CONTACT</span>
 <h2>Let’s talk <em>work.</em></h2><a class="textlink" href="mailto:brandon.duplantier@gmail.com">brandon.duplantier@gmail.com ↗</a></div>
-<nav aria-label="Professional links"><a href="resume.pdf">Résumé (PDF)</a><a href="https://www.linkedin.com/in/charles-brandon-duplantier/">LinkedIn ↗</a><a href="https://github.com/brandonduplantier-juice">GitHub ↗</a><a href="qualifications.html">Education and training</a></nav></div></footer></body></html>
+<nav aria-label="Professional links"><a href="skills.html">Skills and projects</a><a href="resume.pdf">Résumé (PDF)</a><a href="https://www.linkedin.com/in/charles-brandon-duplantier/">LinkedIn ↗</a><a href="https://github.com/brandonduplantier-juice">GitHub ↗</a><a href="qualifications.html">Education and training</a></nav></div></footer></body></html>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>DNA Methylation Aging Clock | Brandon Duplantier</title>
-<meta name="description" content="Can a model estimate age from methylation patterns in a separate cohort? The 176-marker model recorded 6.36 years mean absolute error in 689 independent samples.">
+<meta name="description" content="Can a model estimate age from methylation patterns in a separate cohort? On a separate cohort of 689 people, the model’s age estimates were off by 6.36 years on average.">
 <meta name="theme-color" content="#141719">
 <link rel="icon" href="studio/mark.svg">
 <script src="studio/theme.js"></script>
@@ -24,37 +24,24 @@
 <figure class="project-art biology-art">
 <div><strong>6.36</strong><span>years MAE</span></div><figcaption>External evaluation · 689 people</figcaption></figure>
 <div class="outcome">
-<p class="eyeline">PROJECT OUTCOME</p>
-<h2>The 176-marker model recorded 6.36 years mean absolute error in 689 independent samples.</h2>
-<p>Published analysis</p></div></div>
+<p class="eyeline">AT A GLANCE</p>
+<h2>On a separate cohort of 689 people, the model’s age estimates were off by 6.36 years on average.</h2></div></div>
 <div class="frame case-layout">
 <aside>
-<nav class="chapter-links" aria-label="Case study contents"><a href="#section-0">Overview</a><a href="#section-8">Validation</a><a href="#technical">Engineering details</a></nav></aside>
+<nav class="chapter-links" aria-label="Case study contents"><a href="#section-0">Overview</a><a href="#section-8">A closer look</a><a href="#technical">Engineering details</a></nav></aside>
 <div class="reading"><section><h2>Companion studies</h2><div class="related"><a href="case-study-aging-clock-dashboard.html">Interactive DNA aging-clock dashboard</a></div></section>
 <section id="section-0">
 <h2>
-     Executive summary
+     About the project
     </h2>
 <p>
      This is the modeling work behind the interactive aging clock. The project starts with roughly 450,000 chemical markers measured along the DNA of 656 people. The model narrows those markers down to 176 that are most useful for predicting age. On a completely separate group of 689 people, the average error was 6.4 years; on the held out portion of the training data it was 5.7 years. The separate group is the result that matters, because that data played no role in building the model. As an additional check, many of the markers selected by the model overlap with markers used by an established published aging clock. That overlap suggests the model identified a meaningful biological signal instead of only fitting patterns that were unique to its training data.
     </p>
 </section>
 <span class="legacy-anchor" id="section-3" aria-hidden="true"></span>
-<section id="section-8">
-<h2>
-     Verified testing and validation
-    </h2>
-<p>
-     Repository-recorded MAE: 5.65 years held out and 6.36 years in an independent 689-person cohort. These are reported research artifacts, not results from retraining in this audit.
-    </p>
-</section>
-<details class="appendix" id="technical"><summary>Engineering details and sources</summary>
-<section id="section-1">
-<h2>
-     Problem being solved
-    </h2>
-<p>Can a model estimate age from methylation patterns in a separate cohort?</p>
-</section>
+<section id="section-8"><h2>A closer look</h2><p>Mean absolute error was 5.65 years on the held-out sample and 6.36 on an independent cohort of 689. Testing a second cohort let me see how much accuracy carried over.</p></section>
+<details class="appendix" id="technical"><summary>Tools, methods and sources</summary>
+<span class="legacy-anchor" id="section-1" aria-hidden="true"></span>
 <span class="legacy-anchor" id="section-2" aria-hidden="true"></span>
 <section id="section-4">
 <h2>
@@ -111,29 +98,15 @@
 </section>
 <section id="section-6">
 <h2>
-     Implementation approach
+     How it works
     </h2>
 <p>Public methylation cohorts, training-fold scaling and ElasticNetCV lead to a sparse CpG signature, followed by held-out and independent-cohort evaluation.</p>
 </section>
 <span class="legacy-anchor" id="section-7" aria-hidden="true"></span>
 <span class="legacy-anchor" id="section-10" aria-hidden="true"></span>
-<section id="section-11">
-<h2>
-     Relevant professional skills
-    </h2>
-<p>
-     AI and automation · Bioinformatics and computational biology
-    </p>
-</section>
-<section id="section-12">
-<h2>
-     Source and demonstration links
-    </h2>
-<a href="https://github.com/brandonduplantier-juice/aging-clock" rel="noopener noreferrer">
-     Previously published project source or demonstration
-    </a>
-</section></details>
-<details class="appendix" id="scope"><summary>Scope, limitations and AI assistance</summary>
+<span class="legacy-anchor" id="section-11" aria-hidden="true"></span>
+<section id="section-12"><h2>Explore the project</h2><ul><li><a href="https://github.com/brandonduplantier-juice/aging-clock">View the project on GitHub ↗</a></li></ul></section></details>
+<details class="appendix" id="scope"><summary>Project scope</summary>
 <span class="legacy-anchor" id="section-9" aria-hidden="true"></span>
 <section id="section-13">
 <h2>
@@ -142,7 +115,7 @@
 <p>Independent public-data research and demonstration; not a clinical diagnostic.</p>
 </section>
 <span class="legacy-anchor" id="section-14" aria-hidden="true"></span>
-<section id="section-15"><h2>Development credit</h2><p><a href="about.html">How I work with AI coding assistants</a></p></section></details>
+<span class="legacy-anchor" id="section-15" aria-hidden="true"></span></details>
 <section>
 <p class="eyeline">RELATED WORK</p>
 <div class="related"><a href="case-study-genomic-ai.html">Genomic AI vs. baselines</a><a href="case-study-single-cell.html">Single-cell aging pathways</a></div></section></div></div><div class="frame return-directory"><a class="textlink" href="index.html#projects">← Back to all projects</a></div></main>
@@ -150,4 +123,4 @@
 <div class="frame">
 <div><span class="eyeline">CONTACT</span>
 <h2>Let’s talk <em>work.</em></h2><a class="textlink" href="mailto:brandon.duplantier@gmail.com">brandon.duplantier@gmail.com ↗</a></div>
-<nav aria-label="Professional links"><a href="resume.pdf">Résumé (PDF)</a><a href="https://www.linkedin.com/in/charles-brandon-duplantier/">LinkedIn ↗</a><a href="https://github.com/brandonduplantier-juice">GitHub ↗</a><a href="qualifications.html">Education and training</a></nav></div></footer></body></html>
+<nav aria-label="Professional links"><a href="skills.html">Skills and projects</a><a href="resume.pdf">Résumé (PDF)</a><a href="https://www.linkedin.com/in/charles-brandon-duplantier/">LinkedIn ↗</a><a href="https://github.com/brandonduplantier-juice">GitHub ↗</a><a href="qualifications.html">Education and training</a></nav></div></footer></body></html>

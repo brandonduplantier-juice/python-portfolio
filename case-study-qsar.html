@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Building for a Search and Rescue Team in Western Alaska | Brandon Duplantier</title>
-<meta name="description" content="A missing iPhone feature left search teams with a gap in casualty reporting. I built a two-service bridge using map markers, with safeguards for blank forms and incomplete reports.">
+<meta name="description" content="A missing iPhone feature left search teams with a gap in casualty reporting. I built two services that let iPhone users send casualty reports through ordinary map markers.">
 <meta name="theme-color" content="#141719">
 <link rel="icon" href="studio/mark.svg">
 <script src="studio/theme.js"></script>
@@ -23,42 +23,17 @@
 <div class="frame case-lead">
 <figure class="project-art survey"><img src="studio/survey.svg" width="620" height="340" alt=""><svg viewBox="0 0 620 340" aria-hidden="true"><path d="M55 256 120 204 169 215 223 157 287 167 352 124 422 137 510 65" fill="none" stroke="#9c361a" stroke-width="4" stroke-dasharray="6 4"/><g fill="#a03920" stroke="#f8e0ad" stroke-width="3"><circle cx="55" cy="256" r="8"/><circle cx="223" cy="157" r="8"/><circle cx="510" cy="65" r="8"/></g></svg><figcaption>Conceptual route · illustrative terrain</figcaption></figure>
 <div class="outcome">
-<p class="eyeline">PROJECT OUTCOME</p>
-<h2>I built a two-service bridge using map markers, with safeguards for blank forms and incomplete reports.</h2>
-<p>Integration work</p></div></div>
+<p class="eyeline">AT A GLANCE</p>
+<h2>I built two services that let iPhone users send casualty reports through ordinary map markers.</h2></div></div>
 <div class="frame case-layout">
 <aside>
-<nav class="chapter-links" aria-label="Case study contents"><a href="#section-0">Overview</a><a href="#section-3">My contribution</a><a href="#section-8">Validation</a><a href="#field-notes">Field notes</a><a href="#technical">Engineering details</a></nav></aside>
+<nav class="chapter-links" aria-label="Case study contents"><a href="#section-0">Overview</a><a href="#section-3">My contribution</a><a href="#section-8">A closer look</a><a href="#field-notes">Field notes</a><a href="#technical">Engineering details</a></nav></aside>
 <div class="reading">
-<section id="section-0">
-<h2>
-     Executive summary
-    </h2>
-<p>
-     My current work, for a search and rescue organization covering a remote part of western Alaska with no roads in. Six tools, each answering one question a search leader actually asks. The one I am most pleased with closed a gap that left iPhone users unable to either see or file a casualty request, because their version of the mapping app does not have that feature and cannot be modified. Rather than wait for a vendor, two small services use plain map markers as the transport, and the parser can tell the difference between a blank template and someone typing in a hurry, so it neither files an empty casualty nor throws away a real one. The rest covers a coverage model that reports a probability and refuses to declare an area searched, a callout report that will not claim a pattern until enough data supports it and hides counts small enough to identify a person in a small village, a vitals framework that raises attention but never calls an emergency on its own, and a crew board whose login fails closed because the alternative to a broken feature is a location leak. Published with the organization’s approval.
-    </p>
-</section>
-<section id="section-3">
-<h2>
-     My responsibilities and contributions
-    </h2>
-<p>
-     Paid part-time Data Analyst and Integration Developer at Nalaquq since May 2026. Builds and tests integrations; the project lead handles integration/adoption. Simulated demos are distinct from deployed features.
-    </p>
-</section>
-<section id="section-8">
-<h2>
-     Verified testing and validation
-    </h2>
-<p>I built a two-service bridge using map markers, with safeguards for blank forms and incomplete reports.</p>
-</section>
-<details class="appendix" id="technical"><summary>Engineering details and sources</summary>
-<section id="section-1">
-<h2>
-     Problem being solved
-    </h2>
-<p>A missing iPhone feature left search teams with a gap in casualty reporting.</p>
-</section>
+<section id="section-0"><h2>My work</h2><p>At Nalaquq, I build and test tools for a search and rescue organization in western Alaska. Responders using iPhones couldn’t file casualty requests in their mapping app. They could still place a marker. I used that feature to carry a report without asking the team to change apps.</p></section>
+<section id="section-3"><h2>My role</h2><p>I work part-time as a Data Analyst and Integration Developer at Nalaquq. I build and test integrations. The project lead coordinates adoption with the search team.</p></section>
+<section id="section-8"><h2>A closer look</h2><p>The parser distinguishes an untouched template from a report someone has started filling in. A blank marker should never create a casualty record. A partially filled one must keep the information the responder supplied.</p></section>
+<details class="appendix" id="technical"><summary>Tools, methods and sources</summary>
+<span class="legacy-anchor" id="section-1" aria-hidden="true"></span>
 <span class="legacy-anchor" id="section-2" aria-hidden="true"></span>
 <section id="section-4">
 <h2>
@@ -93,32 +68,9 @@
 <span class="legacy-anchor" id="section-6" aria-hidden="true"></span>
 <span class="legacy-anchor" id="section-7" aria-hidden="true"></span>
 <span class="legacy-anchor" id="section-10" aria-hidden="true"></span>
-<section id="section-11">
-<h2>
-     Relevant professional skills
-    </h2>
-<p>
-     Data analytics · AI and automation · Software quality assurance · Software engineering · Business and data operations
-    </p>
-</section>
-<section id="section-12">
-<h2>
-     Source and demonstration links
-    </h2>
-<p>
-     Private source is withheld. The sanitized summary and preserved project write-up provide the public evidence.
-    </p>
-</section></details>
-<details class="appendix" id="scope"><summary>Scope, limitations and AI assistance</summary>
-<span class="legacy-anchor" id="section-9" aria-hidden="true"></span>
-<section id="section-13">
-<h2>
-     Current project status
-    </h2>
-<p>Integration work.</p>
-</section>
-<span class="legacy-anchor" id="section-14" aria-hidden="true"></span>
-<section id="section-15"><h2>Development credit</h2><p><a href="about.html">How I work with AI coding assistants</a></p></section></details>
+<span class="legacy-anchor" id="section-11" aria-hidden="true"></span>
+<span class="legacy-anchor" id="section-12" aria-hidden="true"></span></details>
+<span aria-hidden="true" class="legacy-anchor" id="scope"></span><span aria-hidden="true" class="legacy-anchor" id="section-9"></span><span aria-hidden="true" class="legacy-anchor" id="section-13"></span><span aria-hidden="true" class="legacy-anchor" id="section-14"></span><span aria-hidden="true" class="legacy-anchor" id="section-15"></span>
 <section class="preserved-writeup" id="field-notes">
 
 
@@ -213,7 +165,7 @@
      The iPhone client is closed source. I cannot fix it and neither can anyone else outside its vendor.
     </p>
 <h3>
-     So do not fix the client
+     Working with the existing client
     </h3>
 <p>
      The client already handles one thing perfectly well: plain map markers. That is the whole solution. I wrote two small server-side services that use markers as the transport, both modeled on an existing bridge already running in the system, so they fit the patterns the lead developer had already established rather than introducing my own.
@@ -306,7 +258,7 @@ NOTES: leg fracture, conscious</pre>
      The rest of the parser is built for the same conditions. It accepts either a colon or an equals sign as a separator. It accepts abbreviations alongside full words, so AMB works as well as AMBULATORY and VENT as well as VENTILATOR. Anything it cannot interpret is skipped for the structured fields, and the author's entire note is preserved verbatim regardless.
     </p>
 <h3>
-     What is honestly still unfinished
+     What still needs field testing
     </h3>
 <ul>
 <li>
@@ -345,7 +297,7 @@ NOTES: leg fracture, conscious</pre>
      The data cannot support most of those questions yet, and the obvious failure is to build the dashboard anyway and let someone make a real decision from eight records.
     </p>
 <h3>
-     A three tier sample size gate
+     A three-tier sample size gate
     </h3>
 <p>
      The module says why in its own docstring, which matters more than the code beneath it:
@@ -439,7 +391,7 @@ outcomes = Counter(_outcome(r) for r in rows) if outcome_available else Counter(
      It has no binary output, because the binary is the judgment a search leader makes, not one a model should make on their behalf.
     </p>
 <h3>
-     Where this model is not yet valid, stated plainly
+     Where the model needs more testing
     </h3>
 <p>
      The methodology assumes ground search. Applying it to drone or boat search is not a matter of changing a constant. The detection curve is wrong for an aircraft flying a programmed grid, drone coverage credits detection to the flight when detection actually happens later during footage review, and on open water the subject drifts while the searched area does not. I raised these with the project lead rather than presenting the model as ready for all three.
@@ -571,4 +523,4 @@ outcomes = Counter(_outcome(r) for r in rows) if outcome_available else Counter(
 <div class="frame">
 <div><span class="eyeline">CONTACT</span>
 <h2>Let’s talk <em>work.</em></h2><a class="textlink" href="mailto:brandon.duplantier@gmail.com">brandon.duplantier@gmail.com ↗</a></div>
-<nav aria-label="Professional links"><a href="resume.pdf">Résumé (PDF)</a><a href="https://www.linkedin.com/in/charles-brandon-duplantier/">LinkedIn ↗</a><a href="https://github.com/brandonduplantier-juice">GitHub ↗</a><a href="qualifications.html">Education and training</a></nav></div></footer></body></html>
+<nav aria-label="Professional links"><a href="skills.html">Skills and projects</a><a href="resume.pdf">Résumé (PDF)</a><a href="https://www.linkedin.com/in/charles-brandon-duplantier/">LinkedIn ↗</a><a href="https://github.com/brandonduplantier-juice">GitHub ↗</a><a href="qualifications.html">Education and training</a></nav></div></footer></body></html>

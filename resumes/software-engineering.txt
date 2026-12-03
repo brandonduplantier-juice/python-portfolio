@@ -6,7 +6,7 @@ brandonpython.netlify.app | github.com/brandonduplantier-juice | linkedin.com/in
 
 SOFTWARE DEVELOPMENT AND INTEGRATION
 
-Build and test integrations and analytical applications. Current paid Python integration work alongside independent, AI-assisted software projects. Define requirements, inspect behavior and document integration constraints; distinguish implementation assistance from unaided language proficiency.
+I build Python integrations for a search and rescue team in western Alaska. I also direct AI-assisted software projects, define their requirements and test how they handle incomplete or conflicting input.
 
 RELEVANT SKILLS
 
@@ -18,15 +18,15 @@ Data Analyst and Integration Developer | Nalaquq, LLC
 
 Paid part-time internship | May 2026-present | Remote
 
-Build and test casualty-report interoperability for Quinhagak Search and Rescue, including duplicate and loop guards. Document simulated acceptance evidence and integration requirements.
+Build and test a bridge that carries casualty reports between mapping tools. Check simulated submissions for duplicate reports, feedback loops and incomplete forms.
 
-Develop GPS coverage modeling and privacy-aware operational reporting with minimum-sample thresholds and small-count protections. Real-data reporting remains blocked pending schema confirmation.
+Develop GPS coverage models and reporting rules that suppress small counts. Testing with operational records depends on confirmation of the source data format.
 
 Data Analyst and Consultant | Duplantier Advertising
 
 2018-present | Intermittent paid client projects
 
-Use Google Analytics and campaign records to assess website activity and seasonal campaign timing. Organize leads and reporting records in a Google Sheets CRM; document attribution limitations.
+Built the client website and set up Google Analytics. Annual visits rose from 927 in 2018 to 3,020 in 2025. Use campaign and traffic records to help the owner time advertising.
 
 Pathologist Assistant | Montgomery County Coroner's Office
 
@@ -36,16 +36,14 @@ Technical Support Specialist | Geek Squad
 
 January 2013-December 2014 | Diagnosed and resolved computer hardware and software problems.
 
-SELECTED PROJECT EVIDENCE
+SELECTED PROJECT
 
-CASEVAC interoperability: independent naming and identity guards prevent duplicate records and feedback loops in simulated acceptance demonstrations.
-
-Independent projects use AI assistance where documented; portfolio case studies distinguish ownership, implementation, recorded tests and deployment status.
+Casualty reporting | Used ordinary map markers to carry iPhone reports. Tested how the parser handles empty forms, partial reports and duplicate inputs.
 
 EDUCATION AND TRAINING
 
 B.S. Bioinformatics | University of Arizona Online | IN PROGRESS | Expected December 2027 | Cumulative GPA 3.483
 
-Google Data Analytics Professional Certificate, 2024; Global Career Accelerator Python and Data training, 2025. Credential history is documented in existing approved materials.
+Google Data Analytics Professional Certificate (2024) and Global Career Accelerator Python and Data training (2025).
 
-Available immediately for fully home-based work. Occasional internal meetings acceptable.
+Available immediately for fully remote work, with occasional internal meetings.

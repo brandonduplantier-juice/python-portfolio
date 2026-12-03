@@ -162,7 +162,7 @@
       "kind": "Software product",
       "status": "Private development",
       "question": "A merchant needs to manage stock and orders from a phone.",
-      "result": "I directed development of separate shopper and merchant applications and a documented recovery drill.",
+      "result": "I separated the shopping experience from the tools the merchant uses to manage orders on a phone.",
       "skill_links": [
         {
           "name": "Python",
@@ -224,7 +224,7 @@
       "kind": "Mobile application",
       "status": "Private Android beta",
       "question": "Bills, workouts and chores compete for attention across separate tools.",
-      "result": "I directed product and privacy requirements for a mobile planner with private Android builds.",
+      "result": "I set the privacy requirements for a mobile planner that brings bills, workouts and chores into one place.",
       "skill_links": [
         {
           "name": "React Native",
@@ -285,7 +285,7 @@
       "kind": "Software product",
       "status": "Playable prototype",
       "question": "Two players grabbing the same exhibit need one consistent outcome.",
-      "result": "A playable co-op museum game tested host authority under simulated network delay.",
+      "result": "I directed a two-player test of what happens when both players grab the same museum exhibit.",
       "skill_links": [
         {
           "name": "Unity 6",
@@ -348,7 +348,7 @@
       "kind": "Research",
       "status": "Published analysis",
       "question": "Can a large frozen model outperform established scores on the same variants?",
-      "result": "Established scores won the held-out comparison. I documented the negative result.",
+      "result": "The established scores beat the larger model on held-out data. I reported that result and stopped.",
       "skill_links": [
         {
           "name": "Python",
@@ -612,7 +612,7 @@
       "kind": "Research",
       "status": "Published analysis",
       "question": "Can a model estimate age from methylation patterns in a separate cohort?",
-      "result": "The 176-marker model recorded 6.36 years mean absolute error in 689 independent samples.",
+      "result": "On a separate cohort of 689 people, the model’s age estimates were off by 6.36 years on average.",
       "skill_links": [
         {
           "name": "Python",
@@ -741,7 +741,7 @@
       "kind": "Client work",
       "status": "Integration work",
       "question": "A missing iPhone feature left search teams with a gap in casualty reporting.",
-      "result": "I built a two-service bridge using map markers, with safeguards for blank forms and incomplete reports.",
+      "result": "I built two services that let iPhone users send casualty reports through ordinary map markers.",
       "skill_links": [
         {
           "name": "Python",
@@ -810,7 +810,7 @@
       "kind": "Client work",
       "status": "Client reporting",
       "question": "A tailoring shop needed to know when to advertise and what brought people back.",
-      "result": "I built its website and measurement program. Annual visits rose from 927 in 2018 to 3,020 in 2025.",
+      "result": "I built the shop’s website and tracking. Annual visits went from 927 in 2018 to 3,020 in 2025.",
       "skill_links": [
         {
           "name": "Google Analytics",
@@ -1031,7 +1031,7 @@
       "kind": "Data analysis",
       "status": "Portfolio analysis",
       "question": "How can an analyst explore potential attrition indicators?",
-      "result": "I engineered a risk score in Python and presented it in Power BI.",
+      "result": "I combined eight factors in a Python score, then built a Power BI report to explore turnover by department.",
       "skill_links": [
         {
           "name": "Python",
@@ -1091,7 +1091,7 @@
       "kind": "Data analysis",
       "status": "Portfolio analysis",
       "question": "Collecting leads repeatedly creates duplicates and inconsistent records.",
-      "result": "A Python pipeline organizes and checks business listings for review.",
+      "result": "I built a Python tool to find prospects for my consulting practice and flag repeat listings.",
       "skill_links": [
         {
           "name": "Python",
@@ -1316,7 +1316,7 @@
       "kind": "Coursework",
       "status": "Coursework",
       "question": "How can everyday data problems build repeatable analysis skills?",
-      "result": "Practice notebooks document data cleaning and transformations.",
+      "result": "I practiced cleaning and comparing data across nine notebooks, from national parks to Wordle.",
       "skill_links": [
         {
           "name": "Python",
@@ -1372,7 +1372,7 @@
       "kind": "Coursework",
       "status": "Coursework",
       "question": "Which skills connect basic cleaning to statistical analysis?",
-      "result": "Nine coursework units trace a progression through sales, retail and mobility data.",
+      "result": "I worked through nine modules, from Python basics to joins and grouped comparisons in pandas.",
       "skill_links": [
         {
           "name": "Python",
@@ -1503,7 +1503,7 @@
       "kind": "Mobile application",
       "status": "Private Android beta",
       "question": "Keeping food, training, lab history and routine reminders together takes careful record handling.",
-      "result": "The private Android beta has recorded emulator checks for upgrades and recovery.",
+      "result": "I defined how the app should preserve existing records through upgrades, recipe edits and reminder changes.",
       "skill_links": [
         {
           "name": "Android",
@@ -1564,7 +1564,7 @@
       "kind": "Research",
       "status": "Simulation",
       "question": "Build choices need comparisons under explicit model assumptions.",
-      "result": "Simulation outputs are documented separately from observed in-game behavior.",
+      "result": "I compared builds under the same simulated conditions and kept track of where each input came from.",
       "skill_links": [
         {
           "name": "Python",
@@ -1623,7 +1623,7 @@
       "kind": "Software product",
       "status": "Software-only development",
       "question": "Left-handed input needs a predictable path from calibration to remapping.",
-      "result": "The Windows software baseline recorded 365 passing tests. Physical hardware remains unverified.",
+      "result": "I specified how the Windows controller should handle calibration and remapping before testing it on hardware.",
       "skill_links": [
         {
           "name": ".NET / WPF",
@@ -1684,7 +1684,7 @@
       "kind": "Software product",
       "status": "Private prototype",
       "question": "Sourcing decisions need a consistent way to review candidate products.",
-      "result": "The MVP documents a review workflow and the limits of its data.",
+      "result": "I designed a review step between a product match and a purchase decision.",
       "skill_links": [
         {
           "name": "Python",
@@ -1743,7 +1743,7 @@
       "kind": "Operations",
       "status": "Documented workflow",
       "question": "Which opportunities are actionable and which need a decision?",
-      "result": "A documented workflow tracks evidence, eligibility and handoffs.",
+      "result": "I track eligibility, supporting sources and outstanding decisions for each funding opportunity.",
       "skill_links": [
         {
           "name": "Research",
@@ -1800,7 +1800,7 @@
       "kind": "Software product",
       "status": "Private development",
       "question": "Imported records need duplicate checks before they enter reports.",
-      "result": "A Django and PostgreSQL workflow has recorded local and synthetic journey tests.",
+      "result": "I designed an import workflow that flags possible duplicates before they reach the household accounts.",
       "skill_links": [
         {
           "name": "Data Quality",
@@ -1850,7 +1850,7 @@
       "kind": "Software product",
       "status": "Private release candidate",
       "question": "Community tasks need repeatable commands and reviewable records.",
-      "result": "A private Python project separates module scope, persistence and audit records.",
+      "result": "I organized opt-in community commands, temporary voice features and a fictional points ledger into separate modules.",
       "skill_links": [
         {
           "name": "Python",
@@ -1899,7 +1899,7 @@
       "industry": "Front-end engineering",
       "status": "Published website",
       "question": "How can an employer find the work behind a skill?",
-      "result": "I designed the portfolio around project evidence, a keyboard-operated capability map and a browser-based Interface Lab.",
+      "result": "I designed this portfolio so an employer can go from a skill to a project, read my contribution and inspect the work.",
       "skill_links": [
         {
           "name": "JavaScript",
@@ -2071,7 +2071,7 @@
       "industry": "Environmental monitoring",
       "status": "Public team repository",
       "question": "How do fisheries teams turn field imagery into a consistent labeling dataset?",
-      "result": "My public professional profile lists fisheries computer-vision work with Nalaquq. Its public team project documents video preparation and fish labeling.",
+      "result": "My fisheries work at Nalaquq involved computer vision. The team’s public repository shows how field video becomes labeled images.",
       "skill_links": [
         {
           "name": "Python",
@@ -2432,7 +2432,7 @@
       "industry": "Healthcare",
       "status": "Coursework",
       "question": "How can someone explore the same data in a browser report?",
-      "result": "The historical portfolio records a Looker Studio report with scorecards and breakdowns by diagnosis, coverage and discharge group.",
+      "result": "I used scorecards and filters to show how readmission counts vary by diagnosis, insurance and discharge destination.",
       "skill_links": [
         {
           "name": "Looker Studio",
