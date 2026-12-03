@@ -42,6 +42,41 @@ def card_copy(project):
     ])
 
 
+def directory_html(projects):
+    categories = list(dict.fromkeys(c for p in projects for c in p["categories"]))
+    families = sum(not p.get("companion_to") for p in projects)
+    companions = len(projects) - families
+    lines = [
+        '<section class="frame band project-directory" id="projects" aria-labelledby="directory-title">',
+        '<div class="directory-heading"><div><p class="eyeline">PROJECT DIRECTORY</p>',
+        '<h2 id="directory-title">All <em>projects.</em></h2></div>',
+        f'<p>{families} projects · {companions} companion studies</p></div>',
+        '<form class="directory-tools" role="search" aria-label="Project directory" hidden>',
+        '<label>Search projects<input name="search" type="search" placeholder="Try Python, fisheries or readmissions"></label>',
+        '<label>Category<select name="category"><option value="">All categories</option>',
+    ]
+    for category in sorted(categories):
+        lines.append(f'<option>{escape(category)}</option>')
+    lines.extend(['</select></label><button class="clear" type="reset">Clear filters</button></form>',
+                  f'<p role="status" class="directory-total">Showing all {len(projects)} case studies</p>',
+                  '<p class="no-results" hidden>No matching projects. Try a shorter search or clear the filters.</p>',
+                  '<div class="directory-groups">'])
+    for category in categories:
+        members = sorted((p for p in projects if p["categories"][0] == category),
+                         key=lambda p: p["presentation"]["name"].casefold())
+        if not members:
+            continue
+        lines.extend(['<details open>', f'<summary>{escape(category)} <span class="category-count">{len(members)}</span></summary>', '<ul>'])
+        for p in members:
+            d = p["presentation"]
+            words = " ".join([p["title"], d["question"], d["result"], *p["skills"], *p["tags"], *p["categories"], *p.get("aliases", [])])
+            label = "Companion study" if p.get("companion_to") else d["status"]
+            lines.append(f'<li data-categories="{escape(json.dumps(p["categories"], ensure_ascii=False))}" data-search="{escape(words)}">'
+                         f'<a href="{escape(p["file"])}"><span>{escape(d["name"])}</span><small>{escape(label)}</small>'
+                         '<span aria-hidden="true">→</span></a></li>')
+        lines.extend(['</ul>', '</details>'])
+    lines.extend(['</div><a class="textlink" href="work.html">Advanced project filters →</a></section>'])
+    return "\n".join(lines)
 def refresh(check):
     projects = json.loads((ROOT / "project-evidence.json").read_bytes())
     catalog = {project["id"]: project for project in projects}
@@ -54,6 +89,19 @@ def refresh(check):
         if page.name == "work.html" and set(ids) != set(catalog):
             raise ValueError("Archive and evidence manifest differ")
         rendered = REGION.sub(lambda match: card_copy(catalog[match[1]]), original)
+        if page.name == "index.html":
+            start, end = "<!-- directory -->", "<!-- end directory -->"
+            before, remaining = rendered.split(start)
+            _, after = remaining.split(end)
+            rendered = before + start + "\n" + directory_html(projects) + "\n" + end + after
+        families = sum(not p.get("companion_to") for p in projects)
+        companions = len(projects) - families
+        if page.name == "index.html":
+            rendered = re.sub(r'(<p class="index-size">).*?(</p>)',
+                              rf'\g<1>{families} projects · {companions} companion studies\g<2>', rendered)
+        if page.name == "work.html":
+            rendered = re.sub(r"Browse \d+ projects and \d+ companion studies",
+                              f"Browse {families} projects and {companions} companion studies", rendered)
         if original != rendered:
             stale.append(page.name)
             if not check:

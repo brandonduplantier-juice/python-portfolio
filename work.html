@@ -12,35 +12,111 @@
 <script defer src="studio/explorer.js"></script></head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="mast">
-<div class="frame mast-inner"><a class="brand" href="index.html" aria-label="Brandon Duplantier home"><img class="brand-symbol" src="studio/mark.svg" width="35" height="35" alt=""><span>Brandon Duplantier</span></a><button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" hidden>Menu</button>
-<nav id="main-nav" aria-label="Main navigation"><a href="work.html" aria-current="page">Work</a><a href="index.html#capabilities">Capabilities</a><a href="lab.html">Interface Lab</a><a href="about.html">About</a></nav>
+<div class="frame mast-inner"><a class="brand" href="index.html" aria-label="Brandon Duplantier home"><img class="brand-symbol" src="studio/mark.svg" width="35" height="35" alt=""><span>Brandon Duplantier</span></a><a class="mobile-projects" href="index.html#projects">Projects</a><button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" hidden>Menu</button>
+<nav id="main-nav" aria-label="Main navigation"><a class="desktop-projects" href="index.html#projects">Projects</a><a href="index.html#capabilities">Capabilities</a><a href="lab.html">Interface Lab</a><a href="about.html">About</a></nav>
 <div class="mast-end"><button class="theme" type="button" aria-label="Switch to light theme" title="Switch theme" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg></button><a class="contact-nav" href="mailto:brandon.duplantier@gmail.com">Contact <span aria-hidden="true">↗</span></a></div></div></header>
 <main id="main" tabindex="-1">
 <header class="frame page-head">
-<p class="eyeline">PROJECT ARCHIVE</p>
+<p class="eyeline">ADVANCED PROJECT FILTERS</p>
 <h1>Explore the <em>work.</em></h1>
-<p>Browse all 30 projects by technology, role or the question you want to answer.</p></header>
+<p>Browse 36 projects and 8 companion studies by technology, role or topic.</p></header>
 <div class="frame">
 <form class="filters" id="explorer">
 <label class="search">Search projects<input type="search" name="q" placeholder="Search projects, skills or evidence…" autocomplete="off"></label>
 <details><summary>Filter by role, skill and more</summary>
 <div class="facets">
 <label>Professional role<select name="role"><option value="">All</option><option>AI and automation</option><option>Bioinformatics and computational biology</option><option>Business and data operations</option><option>Data analytics</option><option>Software engineering</option><option>Software quality assurance</option></select></label>
-<label>Industry<select name="industry"><option value="">All</option><option>Accessibility</option><option>Business operations</option><option>Community</option><option>Developer tools</option><option>Education</option><option>Games</option><option>Healthcare</option><option>Life sciences</option><option>Media</option><option>People analytics</option><option>Personal health</option><option>Personal productivity</option><option>Public data</option><option>Public safety</option><option>Retail</option></select></label>
-<label>Project type<select name="kind"><option value="">All</option><option>Client work</option><option>Coursework</option><option>Data analysis</option><option>Mobile application</option><option>Operations</option><option>Research</option><option>Software product</option><option>Web application</option></select></label>
-<label>Project status<select name="status"><option value="">All</option><option>Client reporting</option><option>Coursework</option><option>Documented workflow</option><option>Integration work</option><option>Playable prototype</option><option>Portfolio analysis</option><option>Private Android beta</option><option>Private development</option><option>Private prototype</option><option>Private release candidate</option><option>Public source</option><option>Published analysis</option><option>Simulation</option><option>Software-only development</option></select></label>
-<label>Skill or technology<select name="skill"><option value="">All</option><option>.NET / WPF</option><option>AI-Assisted Development</option><option>Android</option><option>AnnData</option><option>Apps Script</option><option>Automated Testing</option><option>Bioinformatics</option><option>Blender</option><option>Bungie API</option><option>C#</option><option>CASE</option><option>CMS HRRP</option><option>CTEs</option><option>Campaign Attribution</option><option>Choropleth Map</option><option>Client Reporting</option><option>Cox PH</option><option>DATE_TRUNC</option><option>DAX</option><option>DESeq2</option><option>Data Privacy</option><option>Data Provenance</option><option>Data Quality</option><option>Data Validation</option><option>Data Wrangling</option><option>Deduplication</option><option>Documentation</option><option>DuckDB</option><option>Elastic Net</option><option>Evidence grading</option><option>Evo 2</option><option>Excel</option><option>Flask</option><option>Funnel Analysis</option><option>GitHub CLI</option><option>Google Analytics</option><option>Google Places API</option><option>HR Analytics</option><option>Health Policy</option><option>JavaScript</option><option>Jupyter</option><option>Kaplan-Meier</option><option>Logistic Regression</option><option>Looker Studio</option><option>Matplotlib</option><option>Missing Data</option><option>Netcode</option><option>NumPy</option><option>OAuth 2.0</option><option>Odds Ratios</option><option>Pandas</option><option>Playwright</option><option>Plotly</option><option>PostgreSQL</option><option>Power BI</option><option>Privacy by Design</option><option>Pseudobulk</option><option>PubMed API</option><option>PyTorch</option><option>Python</option><option>Python Prep</option><option>R</option><option>RANKX</option><option>REST API</option><option>REST APIs</option><option>ROC / AUC</option><option>React Native</option><option>Render</option><option>Requirements</option><option>Research</option><option>Research Methods</option><option>SQL</option><option>SQLite</option><option>Scheduled Jobs</option><option>Seaborn</option><option>Search and Rescue</option><option>Seasonality</option><option>Simulation</option><option>Small Samples</option><option>Software Testing</option><option>Streamlit</option><option>Systems Integration</option><option>Tableau</option><option>Testing</option><option>Trend Line</option><option>TypeScript</option><option>Unity 6</option><option>Window Functions</option><option>Workflow Design</option><option>lifelines</option><option>pandas</option><option>pydeseq2</option><option>pytest</option><option>scikit-learn</option></select></label>
+<label>Industry<select name="industry"><option value="">All</option><option>Accessibility</option><option>Business operations</option><option>Community</option><option>Developer tools</option><option>Education</option><option>Environmental monitoring</option><option>Front-end engineering</option><option>Games</option><option>Healthcare</option><option>Life sciences</option><option>Media</option><option>People analytics</option><option>Personal health</option><option>Personal productivity</option><option>Public data</option><option>Public safety</option><option>Retail</option></select></label>
+<label>Project type<select name="kind"><option value="">All</option><option>Client work</option><option>Coursework</option><option>Data analysis</option><option>Mobile application</option><option>Open-source contribution</option><option>Operations</option><option>Research</option><option>Software product</option><option>Team project</option><option>Web application</option></select></label>
+<label>Project status<select name="status"><option value="">All</option><option>Archived artifact</option><option>Client reporting</option><option>Coursework</option><option>Documented workflow</option><option>Integration work</option><option>Playable prototype</option><option>Portfolio analysis</option><option>Private Android beta</option><option>Private development</option><option>Private prototype</option><option>Private release candidate</option><option>Public contribution</option><option>Public source</option><option>Public team repository</option><option>Published analysis</option><option>Published website</option><option>Simulation</option><option>Software-only development</option></select></label>
+<label>Skill or technology<select name="skill"><option value="">All</option><option>.NET / WPF</option><option>AI-Assisted Development</option><option>Android</option><option>AnnData</option><option>Apps Script</option><option>Automated Testing</option><option>Bioinformatics</option><option>Blender</option><option>Bungie API</option><option>C#</option><option>CASE</option><option>CMS HRRP</option><option>CTEs</option><option>Campaign Attribution</option><option>Choropleth Map</option><option>Client Reporting</option><option>Cox PH</option><option>DATE_TRUNC</option><option>DAX</option><option>DESeq2</option><option>Data Privacy</option><option>Data Provenance</option><option>Data Quality</option><option>Data Validation</option><option>Data Wrangling</option><option>Deduplication</option><option>Documentation</option><option>DuckDB</option><option>Elastic Net</option><option>Evidence grading</option><option>Evo 2</option><option>Excel</option><option>Flask</option><option>Funnel Analysis</option><option>GitHub CLI</option><option>Google Analytics</option><option>Google Places API</option><option>Google Sheets</option><option>HR Analytics</option><option>Health Policy</option><option>JavaScript</option><option>Jupyter</option><option>Kaplan-Meier</option><option>Logistic Regression</option><option>Looker Studio</option><option>Matplotlib</option><option>Missing Data</option><option>Netcode</option><option>NumPy</option><option>OAuth 2.0</option><option>Odds Ratios</option><option>Pandas</option><option>Playwright</option><option>Plotly</option><option>PostgreSQL</option><option>Power BI</option><option>Privacy by Design</option><option>Pseudobulk</option><option>PubMed API</option><option>PyTorch</option><option>Python</option><option>Python Prep</option><option>R</option><option>RANKX</option><option>REST API</option><option>REST APIs</option><option>ROC / AUC</option><option>React Native</option><option>Render</option><option>Requirements</option><option>Research</option><option>Research Methods</option><option>SQL</option><option>SQLite</option><option>Scheduled Jobs</option><option>Seaborn</option><option>Search and Rescue</option><option>Seasonality</option><option>Simulation</option><option>Small Samples</option><option>Software Testing</option><option>Streamlit</option><option>Systems Integration</option><option>Tableau</option><option>Testing</option><option>Trend Line</option><option>TypeScript</option><option>Unity 6</option><option>Window Functions</option><option>Workflow Design</option><option>lifelines</option><option>pandas</option><option>pydeseq2</option><option>pytest</option><option>scikit-learn</option></select></label>
 <label>Research area<select name="area"><option value="">All</option><option>Epigenetics</option><option>Evidence grading</option><option>Gene expression</option><option>Health policy</option><option>Model evaluation</option><option>Population health</option><option>Simulation</option><option>Single-cell analysis</option></select></label>
-<label>Demonstrated capability<select name="capability"><option value="">All</option><option>Artificial intelligence</option><option>Automation</option><option>Computational biology</option><option>Data science</option><option>Research</option><option>Software engineering</option><option>Software quality assurance</option><option>Systems integration</option></select></label></div></details>
+<label>Demonstrated capability<select name="capability"><option value="">All</option><option>Academic and foundational projects</option><option>Artificial intelligence</option><option>Artificial intelligence and automation</option><option>Automation</option><option>Computational biology</option><option>Computational biology and bioinformatics</option><option>Data analytics and business intelligence</option><option>Data science</option><option>Front-end development and UI/UX</option><option>Game development and simulation</option><option>Healthcare analytics</option><option>Research</option><option>Software and application development</option><option>Software engineering</option><option>Software quality assurance</option><option>Software testing and quality assurance</option><option>Systems integration</option><option>Systems integration and operational software</option></select></label></div></details>
 <div class="quick" aria-label="Technology filters"><button class="tag" data-filter="all" type="button" aria-pressed="true">All Projects</button><button class="tag" data-filter="longevity" type="button" aria-pressed="false">Longevity</button><button class="tag" data-filter="bioinformatics" type="button" aria-pressed="false">Bioinformatics</button><button class="tag" data-filter="python" type="button" aria-pressed="false">Python</button><button class="tag" data-filter="sql" type="button" aria-pressed="false">SQL</button><button class="tag" data-filter="r" type="button" aria-pressed="false">R</button><button class="tag" data-filter="ml" type="button" aria-pressed="false">Machine Learning</button><button class="tag" data-filter="power-bi" type="button" aria-pressed="false">Power BI</button><button class="tag" data-filter="tableau" type="button" aria-pressed="false">Tableau</button><button class="tag" data-filter="flask" type="button" aria-pressed="false">Flask</button><button class="tag" data-filter="pipelines" type="button" aria-pressed="false">APIs &amp; Pipelines</button><button class="tag" data-filter="digital" type="button" aria-pressed="false">Digital Analytics</button><button class="tag" data-filter="operational" type="button" aria-pressed="false">Operational Systems</button><button class="tag" data-filter="healthcare" type="button" aria-pressed="false">Healthcare</button></div>
 <div class="filter-foot">
-<p id="filter-status" role="status">Showing 30 of 30 projects</p><button class="clear" type="reset">Clear filters</button></div></form>
+<p id="filter-status" role="status">Showing 44 of 44 projects</p><button class="clear" type="reset">Clear filters</button></div></form>
 <p id="skill-description" class="scope"></p>
 <p id="empty" hidden>No projects match these filters. Clear filters or try a broader term.</p>
 <nav class="portfolio-nav" aria-label="Project categories"><a href="#engineering">Software Engineering</a><a href="#development">In Development</a><a href="#research">Longevity and Aging Analytics</a><a href="#client-work">Client Analytics, Business Intelligence and Healthcare</a><a href="#foundations">Data, Business Intelligence and Foundations</a></nav>
 <div class="zone" id="engineering">
 <h2>Software Engineering</h2>
 <div class="archive-grid">
+<article class="card project" data-tags="python" data-facets="{&quot;role&quot;: [&quot;Data analytics&quot;, &quot;AI and automation&quot;], &quot;skill&quot;: [&quot;Python&quot;, &quot;Data Validation&quot;], &quot;industry&quot;: [&quot;Environmental monitoring&quot;], &quot;kind&quot;: [&quot;Team project&quot;], &quot;status&quot;: [&quot;Public team repository&quot;], &quot;area&quot;: [], &quot;capability&quot;: [&quot;Systems integration and operational software&quot;, &quot;Artificial intelligence and automation&quot;]}"><!-- project-copy: fisheries-imagery -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Environmental monitoring</span>
+    <span>Public team repository</span>
+  </div>
+  <h3><a class="stretch" href="case-study-fisheries-imagery.html">Fisheries imagery and labeling <span aria-hidden="true">↗</span></a></h3>
+  <p>How do fisheries teams turn field imagery into a consistent labeling dataset?</p>
+  <p class="result">My public professional profile lists fisheries computer-vision work with Nalaquq. Its public team project documents video preparation and fish labeling.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#python">Python</a>
+    <a class="skill" href="skills.html#data-validation">Data Validation</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="card project" data-tags="" data-facets="{&quot;role&quot;: [&quot;Software quality assurance&quot;, &quot;AI and automation&quot;], &quot;skill&quot;: [&quot;Automated Testing&quot;, &quot;Documentation&quot;], &quot;industry&quot;: [&quot;Developer tools&quot;], &quot;kind&quot;: [&quot;Open-source contribution&quot;], &quot;status&quot;: [&quot;Public contribution&quot;], &quot;area&quot;: [], &quot;capability&quot;: [&quot;Software testing and quality assurance&quot;, &quot;Artificial intelligence and automation&quot;]}"><!-- project-copy: career-ops-contribution -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Developer tools</span>
+    <span>Public contribution</span>
+  </div>
+  <h3><a class="stretch" href="case-study-career-ops-contribution.html">Career-Ops configuration import checks <span aria-hidden="true">↗</span></a></h3>
+  <p>How can a configuration import be checked without publishing personal settings?</p>
+  <p class="result">I contributed regression coverage for private configuration imports and conflict handling, and made the checks part of the project’s CI.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#automated-testing">Automated Testing</a>
+    <a class="skill" href="skills.html#documentation">Documentation</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="card project" data-tags="" data-facets="{&quot;role&quot;: [&quot;Software engineering&quot;], &quot;skill&quot;: [&quot;JavaScript&quot;, &quot;Data Validation&quot;], &quot;industry&quot;: [&quot;Games&quot;], &quot;kind&quot;: [&quot;Web application&quot;], &quot;status&quot;: [&quot;Public source&quot;], &quot;area&quot;: [], &quot;capability&quot;: [&quot;Game development and simulation&quot;, &quot;Front-end development and UI/UX&quot;]}"><!-- project-copy: aniimo-planner -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Games</span>
+    <span>Public source</span>
+  </div>
+  <h3><a class="stretch" href="case-study-aniimo-planner.html">Aniimo Potential Planner <span aria-hidden="true">↗</span></a></h3>
+  <p>Where should a player allocate a limited number of Awakening points?</p>
+  <p class="result">This fan-made planner compares choices for a selected goal, fight and set of items.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#javascript">JavaScript</a>
+    <a class="skill" href="skills.html#data-validation">Data Validation</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="card project" data-tags="python" data-facets="{&quot;role&quot;: [&quot;AI and automation&quot;, &quot;Software engineering&quot;], &quot;skill&quot;: [&quot;Python&quot;, &quot;Documentation&quot;, &quot;Data Validation&quot;], &quot;industry&quot;: [&quot;Developer tools&quot;], &quot;kind&quot;: [&quot;Software product&quot;], &quot;status&quot;: [&quot;Public source&quot;], &quot;area&quot;: [], &quot;capability&quot;: [&quot;Artificial intelligence and automation&quot;, &quot;Software and application development&quot;]}"><!-- project-copy: prompt-kit -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Developer tools</span>
+    <span>Public source</span>
+  </div>
+  <h3><a class="stretch" href="case-study-prompt-kit.html">Prompt Kit <span aria-hidden="true">↗</span></a></h3>
+  <p>How do I keep recurring engineering instructions and checks consistent?</p>
+  <p class="result">I collected project-tested prompts, starter templates and a Python checker in one versioned toolkit.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#python">Python</a>
+    <a class="skill" href="skills.html#documentation">Documentation</a>
+    <a class="skill" href="skills.html#data-validation">Data Validation</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="card project" data-tags="" data-facets="{&quot;role&quot;: [&quot;Software engineering&quot;, &quot;Software quality assurance&quot;], &quot;skill&quot;: [&quot;JavaScript&quot;, &quot;Data Validation&quot;], &quot;industry&quot;: [&quot;Front-end engineering&quot;], &quot;kind&quot;: [&quot;Web application&quot;], &quot;status&quot;: [&quot;Published website&quot;], &quot;area&quot;: [], &quot;capability&quot;: [&quot;Front-end development and UI/UX&quot;, &quot;Software and application development&quot;, &quot;Software testing and quality assurance&quot;]}"><!-- project-copy: field-atlas -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Front-end engineering</span>
+    <span>Published website</span>
+  </div>
+  <h3><a class="stretch" href="case-study-field-atlas.html">Field Atlas portfolio <span aria-hidden="true">↗</span></a></h3>
+  <p>How can an employer find the work behind a skill?</p>
+  <p class="result">I designed the portfolio around project evidence, a keyboard-operated capability map and a browser-based Interface Lab.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#javascript">JavaScript</a>
+    <a class="skill" href="skills.html#data-validation">Data Validation</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
 <article class="card project" data-tags="flask python" data-facets="{&quot;role&quot;: [&quot;Software engineering&quot;, &quot;AI and automation&quot;], &quot;industry&quot;: [&quot;Games&quot;], &quot;kind&quot;: [&quot;Web application&quot;], &quot;status&quot;: [&quot;Public source&quot;], &quot;skill&quot;: [&quot;Flask&quot;, &quot;Python&quot;, &quot;OAuth 2.0&quot;, &quot;Bungie API&quot;, &quot;Render&quot;], &quot;area&quot;: [], &quot;capability&quot;: [&quot;Systems integration&quot;, &quot;Software engineering&quot;]}">
 <!-- project-copy: loadout-oracle -->
 <div class="project-copy">
@@ -289,6 +365,38 @@
 <div class="zone" id="research">
 <h2>Longevity and Aging Analytics</h2>
 <div class="archive-grid">
+<article class="card project" data-tags="python bioinformatics" data-facets="{&quot;role&quot;: [&quot;Bioinformatics and computational biology&quot;, &quot;Data analytics&quot;], &quot;skill&quot;: [&quot;Streamlit&quot;, &quot;Python&quot;, &quot;Bioinformatics&quot;], &quot;industry&quot;: [&quot;Life sciences&quot;], &quot;kind&quot;: [&quot;Web application&quot;], &quot;status&quot;: [&quot;Public source&quot;], &quot;area&quot;: [&quot;Epigenetics&quot;], &quot;capability&quot;: [&quot;Front-end development and UI/UX&quot;, &quot;Computational biology and bioinformatics&quot;]}"><!-- project-copy: aging-clock-dashboard -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Life sciences</span>
+    <span>Public source</span>
+  </div>
+  <h3><a class="stretch" href="case-study-aging-clock-dashboard.html">Interactive DNA aging-clock dashboard <span aria-hidden="true">↗</span></a></h3>
+  <p>How can a reader explore which methylation sites affect an age estimate?</p>
+  <p class="result">The dashboard exposes the aging-clock model through an interactive Streamlit interface.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#streamlit">Streamlit</a>
+    <a class="skill" href="skills.html#python">Python</a>
+    <a class="skill" href="skills.html#bioinformatics">Bioinformatics</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="card project" data-tags="python" data-facets="{&quot;role&quot;: [&quot;Software quality assurance&quot;, &quot;Data analytics&quot;], &quot;skill&quot;: [&quot;Python&quot;, &quot;SQLite&quot;, &quot;Data Quality&quot;], &quot;industry&quot;: [&quot;Games&quot;], &quot;kind&quot;: [&quot;Research&quot;], &quot;status&quot;: [&quot;Private development&quot;], &quot;area&quot;: [], &quot;capability&quot;: [&quot;Game development and simulation&quot;, &quot;Software testing and quality assurance&quot;, &quot;Data analytics and business intelligence&quot;]}"><!-- project-copy: configuration-comparison -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Games</span>
+    <span>Private development</span>
+  </div>
+  <h3><a class="stretch" href="case-study-configuration-comparison.html">Game configuration comparison lab <span aria-hidden="true">↗</span></a></h3>
+  <p>What makes two build configurations comparable?</p>
+  <p class="result">I organized reviewed reference metadata and imported configurations around shared evaluation scenarios.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#python">Python</a>
+    <a class="skill" href="skills.html#sqlite">SQLite</a>
+    <a class="skill" href="skills.html#data-quality">Data Quality</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
 <article class="card project" data-tags="longevity python ml bioinformatics healthcare" data-facets="{&quot;role&quot;: [&quot;AI and automation&quot;, &quot;Bioinformatics and computational biology&quot;], &quot;industry&quot;: [&quot;Life sciences&quot;], &quot;kind&quot;: [&quot;Research&quot;], &quot;status&quot;: [&quot;Published analysis&quot;], &quot;skill&quot;: [&quot;Streamlit&quot;, &quot;lifelines&quot;, &quot;Cox PH&quot;, &quot;Kaplan-Meier&quot;, &quot;Bioinformatics&quot;], &quot;area&quot;: [&quot;Population health&quot;], &quot;capability&quot;: []}">
 <!-- project-copy: biological-age-mortality -->
 <div class="project-copy">
@@ -487,6 +595,110 @@
 <div class="zone" id="foundations">
 <h2>Data, Business Intelligence and Foundations</h2>
 <div class="archive-grid">
+<article class="card project" data-tags="" data-facets="{&quot;role&quot;: [&quot;Data analytics&quot;], &quot;skill&quot;: [&quot;Google Sheets&quot;, &quot;Data Validation&quot;], &quot;industry&quot;: [&quot;Healthcare&quot;], &quot;kind&quot;: [&quot;Coursework&quot;], &quot;status&quot;: [&quot;Coursework&quot;], &quot;area&quot;: [], &quot;capability&quot;: [&quot;Healthcare analytics&quot;, &quot;Academic and foundational projects&quot;, &quot;Data analytics and business intelligence&quot;]}"><!-- project-copy: readmission-sheets -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Healthcare</span>
+    <span>Coursework</span>
+  </div>
+  <h3><a class="stretch" href="case-study-readmission-sheets.html">Google Sheets readmission analysis <span aria-hidden="true">↗</span></a></h3>
+  <p>How do the group totals and calculated rates fit together in a shared sheet?</p>
+  <p class="result">The historical workbook used pivot tables, conditional counts and lookups to summarize the synthetic records.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#data-validation">Data Validation</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="card project" data-tags="" data-facets="{&quot;role&quot;: [&quot;Data analytics&quot;], &quot;skill&quot;: [&quot;Looker Studio&quot;, &quot;Data Validation&quot;], &quot;industry&quot;: [&quot;Healthcare&quot;], &quot;kind&quot;: [&quot;Coursework&quot;], &quot;status&quot;: [&quot;Coursework&quot;], &quot;area&quot;: [], &quot;capability&quot;: [&quot;Healthcare analytics&quot;, &quot;Academic and foundational projects&quot;, &quot;Data analytics and business intelligence&quot;]}"><!-- project-copy: readmission-looker -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Healthcare</span>
+    <span>Coursework</span>
+  </div>
+  <h3><a class="stretch" href="case-study-readmission-looker.html">Looker Studio readmission report <span aria-hidden="true">↗</span></a></h3>
+  <p>How can someone explore the same data in a browser report?</p>
+  <p class="result">The historical portfolio records a Looker Studio report with scorecards and breakdowns by diagnosis, coverage and discharge group.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#looker-studio">Looker Studio</a>
+    <a class="skill" href="skills.html#data-validation">Data Validation</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="card project" data-tags="python sql" data-facets="{&quot;role&quot;: [&quot;Data analytics&quot;], &quot;skill&quot;: [&quot;SQL&quot;, &quot;Python&quot;], &quot;industry&quot;: [&quot;Healthcare&quot;], &quot;kind&quot;: [&quot;Coursework&quot;], &quot;status&quot;: [&quot;Archived artifact&quot;], &quot;area&quot;: [], &quot;capability&quot;: [&quot;Healthcare analytics&quot;, &quot;Academic and foundational projects&quot;, &quot;Data analytics and business intelligence&quot;]}"><!-- project-copy: readmission-snowflake -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Healthcare</span>
+    <span>Archived artifact</span>
+  </div>
+  <h3><a class="stretch" href="case-study-readmission-snowflake.html">Snowflake readmission SQL study <span aria-hidden="true">↗</span></a></h3>
+  <p>How would a warehouse express the readmission comparisons?</p>
+  <p class="result">This archived implementation illustrates loading the coursework data and comparing groups with Snowflake SQL.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#sql">SQL</a>
+    <a class="skill" href="skills.html#python">Python</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="card project" data-tags="excel" data-facets="{&quot;role&quot;: [&quot;Data analytics&quot;], &quot;skill&quot;: [&quot;Excel&quot;, &quot;Data Validation&quot;], &quot;industry&quot;: [&quot;Healthcare&quot;], &quot;kind&quot;: [&quot;Coursework&quot;], &quot;status&quot;: [&quot;Coursework&quot;], &quot;area&quot;: [], &quot;capability&quot;: [&quot;Healthcare analytics&quot;, &quot;Academic and foundational projects&quot;, &quot;Data analytics and business intelligence&quot;]}"><!-- project-copy: readmission-excel -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Healthcare</span>
+    <span>Coursework</span>
+  </div>
+  <h3><a class="stretch" href="case-study-readmission-excel.html">Hospital readmission Excel workbook <span aria-hidden="true">↗</span></a></h3>
+  <p>Can a stakeholder inspect the analysis in a familiar spreadsheet?</p>
+  <p class="result">I organized the same synthetic records into an Excel workbook with summaries by diagnosis, insurance and discharge disposition.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#excel">Excel</a>
+    <a class="skill" href="skills.html#data-validation">Data Validation</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="card project" data-tags="power-bi" data-facets="{&quot;role&quot;: [&quot;Data analytics&quot;], &quot;skill&quot;: [&quot;Power BI&quot;, &quot;DAX&quot;], &quot;industry&quot;: [&quot;Healthcare&quot;], &quot;kind&quot;: [&quot;Coursework&quot;], &quot;status&quot;: [&quot;Coursework&quot;], &quot;area&quot;: [], &quot;capability&quot;: [&quot;Healthcare analytics&quot;, &quot;Academic and foundational projects&quot;, &quot;Data analytics and business intelligence&quot;]}"><!-- project-copy: readmission-power-bi -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Healthcare</span>
+    <span>Coursework</span>
+  </div>
+  <h3><a class="stretch" href="case-study-readmission-power-bi.html">Hospital readmission Power BI dashboard <span aria-hidden="true">↗</span></a></h3>
+  <p>Which diagnoses and discharge groups have different readmission patterns?</p>
+  <p class="result">The Power BI report lets a reader filter synthetic patient records by insurance, department and gender.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#power-bi">Power BI</a>
+    <a class="skill" href="skills.html#dax">DAX</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="card project" data-tags="python" data-facets="{&quot;role&quot;: [&quot;Data analytics&quot;], &quot;skill&quot;: [&quot;Python&quot;, &quot;scikit-learn&quot;], &quot;industry&quot;: [&quot;Healthcare&quot;], &quot;kind&quot;: [&quot;Coursework&quot;], &quot;status&quot;: [&quot;Coursework&quot;], &quot;area&quot;: [], &quot;capability&quot;: [&quot;Healthcare analytics&quot;, &quot;Academic and foundational projects&quot;, &quot;Data analytics and business intelligence&quot;]}"><!-- project-copy: readmission-python -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Healthcare</span>
+    <span>Coursework</span>
+  </div>
+  <h3><a class="stretch" href="case-study-readmission-python.html">Readmission classification in Python <span aria-hidden="true">↗</span></a></h3>
+  <p>Can a classifier recognize readmissions in a held-out sample?</p>
+  <p class="result">I used a random forest to examine predictions on the synthetic readmission dataset.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#python">Python</a>
+    <a class="skill" href="skills.html#scikit-learn">scikit-learn</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
+<article class="card project" data-tags="r" data-facets="{&quot;role&quot;: [&quot;Data analytics&quot;], &quot;skill&quot;: [&quot;R&quot;, &quot;Data Validation&quot;], &quot;industry&quot;: [&quot;Healthcare&quot;], &quot;kind&quot;: [&quot;Coursework&quot;], &quot;status&quot;: [&quot;Coursework&quot;], &quot;area&quot;: [], &quot;capability&quot;: [&quot;Healthcare analytics&quot;, &quot;Academic and foundational projects&quot;, &quot;Data analytics and business intelligence&quot;]}"><!-- project-copy: readmission-r -->
+<div class="project-copy">
+  <div class="project-meta">
+    <span>Healthcare</span>
+    <span>Coursework</span>
+  </div>
+  <h3><a class="stretch" href="case-study-readmission-r.html">Readmission odds in R <span aria-hidden="true">↗</span></a></h3>
+  <p>How do individual factors relate to the odds of readmission?</p>
+  <p class="result">I used logistic regression to express associations as odds ratios with confidence intervals.</p>
+  <div class="skills">
+    <a class="skill" href="skills.html#r">R</a>
+    <a class="skill" href="skills.html#data-validation">Data Validation</a>
+  </div>
+</div>
+<!-- end project-copy --></article>
 <article class="card project" data-tags="sql" data-facets="{&quot;role&quot;: [&quot;Data analytics&quot;], &quot;industry&quot;: [&quot;Business operations&quot;], &quot;kind&quot;: [&quot;Coursework&quot;], &quot;status&quot;: [&quot;Coursework&quot;], &quot;skill&quot;: [&quot;PostgreSQL&quot;, &quot;CTEs&quot;, &quot;Window Functions&quot;, &quot;CASE&quot;, &quot;DATE_TRUNC&quot;], &quot;area&quot;: [], &quot;capability&quot;: [&quot;Data science&quot;]}">
 <!-- project-copy: sql-analytics -->
 <div class="project-copy">
@@ -529,8 +741,8 @@
     <span>Coursework</span>
   </div>
   <h3><a class="stretch" href="case-study-grammy-website-analytics.html">Grammy website analytics <span aria-hidden="true">↗</span></a></h3>
-  <p>How do patterns in a music-industry dataset translate into a readable chart?</p>
-  <p class="result">An exploratory notebook documents cleaning, plotting and interpretation.</p>
+  <p>What happens to website traffic around awards night?</p>
+  <p class="result">I compared traffic, device use and audience demographics in two music-industry web datasets.</p>
   <div class="skills">
     <a class="skill" href="skills.html#python">Python</a>
     <a class="skill" href="skills.html#pandas">Pandas</a>

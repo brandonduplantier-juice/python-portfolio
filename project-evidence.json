@@ -58,7 +58,12 @@
           "href": "skills.html#render"
         }
       ]
-    }
+    },
+    "categories": [
+      "Software and application development",
+      "Game development and simulation",
+      "Systems integration and operational software"
+    ]
   },
   {
     "id": "craftpath",
@@ -119,7 +124,11 @@
           "href": "skills.html#github-cli"
         }
       ]
-    }
+    },
+    "categories": [
+      "Game development and simulation",
+      "Software and application development"
+    ]
   },
   {
     "id": "beauty-storefront-and-merchant-platform",
@@ -180,7 +189,12 @@
           "href": "skills.html#playwright"
         }
       ]
-    }
+    },
+    "categories": [
+      "Software and application development",
+      "Front-end development and UI/UX",
+      "Software testing and quality assurance"
+    ]
   },
   {
     "id": "unphucked-money-body-and-life-app",
@@ -237,7 +251,12 @@
           "href": "skills.html#automated-testing"
         }
       ]
-    }
+    },
+    "categories": [
+      "Software and application development",
+      "Front-end development and UI/UX",
+      "Software testing and quality assurance"
+    ]
   },
   {
     "id": "night-shift-working-title-co-op-physics-comedy-game",
@@ -293,7 +312,11 @@
           "href": "skills.html#automated-testing"
         }
       ]
-    }
+    },
+    "categories": [
+      "Game development and simulation",
+      "Software testing and quality assurance"
+    ]
   },
   {
     "id": "does-genomic-ai-beat-the-cheap-baselines",
@@ -348,7 +371,11 @@
           "href": "skills.html#research-methods"
         }
       ]
-    }
+    },
+    "categories": [
+      "Computational biology and bioinformatics",
+      "Artificial intelligence and automation"
+    ]
   },
   {
     "id": "biological-age-mortality",
@@ -412,7 +439,12 @@
           "href": "skills.html#bioinformatics"
         }
       ]
-    }
+    },
+    "categories": [
+      "Computational biology and bioinformatics",
+      "Healthcare analytics",
+      "Data analytics and business intelligence"
+    ]
   },
   {
     "id": "rna-sequencing",
@@ -474,7 +506,11 @@
           "href": "skills.html#bioinformatics"
         }
       ]
-    }
+    },
+    "categories": [
+      "Computational biology and bioinformatics",
+      "Data analytics and business intelligence"
+    ]
   },
   {
     "id": "longevity-evidence",
@@ -531,7 +567,12 @@
           "href": "skills.html#pubmed-api"
         }
       ]
-    }
+    },
+    "categories": [
+      "Computational biology and bioinformatics",
+      "Data analytics and business intelligence",
+      "Front-end development and UI/UX"
+    ]
   },
   {
     "id": "dna-methylation",
@@ -594,7 +635,11 @@
           "href": "skills.html#bioinformatics"
         }
       ]
-    }
+    },
+    "categories": [
+      "Computational biology and bioinformatics",
+      "Artificial intelligence and automation"
+    ]
   },
   {
     "id": "single-cell",
@@ -656,7 +701,11 @@
           "href": "skills.html#bioinformatics"
         }
       ]
-    }
+    },
+    "categories": [
+      "Computational biology and bioinformatics",
+      "Data analytics and business intelligence"
+    ]
   },
   {
     "id": "building-for-a-search-and-rescue-team-in-western-alaska",
@@ -723,7 +772,12 @@
           "href": "skills.html#search-and-rescue"
         }
       ]
-    }
+    },
+    "categories": [
+      "Systems integration and operational software",
+      "Software and application development",
+      "Software testing and quality assurance"
+    ]
   },
   {
     "id": "alterations-client-analytics",
@@ -783,12 +837,16 @@
           "href": "skills.html#client-reporting"
         }
       ]
-    }
+    },
+    "categories": [
+      "Data analytics and business intelligence",
+      "Front-end development and UI/UX"
+    ]
   },
   {
     "id": "what-the-readmissions-program-cannot-see",
     "title": "What the Readmissions Program Cannot See",
-    "summary": "Medicare penalizes hospitals when too many patients return within 30 days of being discharged. I analyzed the government's results file for 3,055 hospitals to see what the scoring system measures and what it leaves out. More than one third of the records have no score because a hospital needs at least 25 qualifying patients before Medicare will grade it. That rule removes many small and rural hospitals from the program's view. The system also compares hospitals with one another instead of using a fixed standard, which means roughly half of graded hospitals will remain on the wrong side of the line even if care improves across the country. Finally, a hospital that performs badly for one condition is only slightly more likely to perform badly for another. That raises questions about treating six loosely related conditions as one measure of overall hospital quality. The analysis was built with SQL and Python, and the full code is published with the project.",
+    "summary": "I used SQL and Python to examine 18,330 hospital–measure records from 3,055 hospitals in the FY 2026 CMS file. Of those records, 6,610 had no published ratio. I examined the footnotes before interpreting differences between hospitals. A ratio above one is a measure-level observation; the file alone does not determine an individual payment adjustment.",
     "skills": [
       "SQL",
       "DuckDB",
@@ -846,7 +904,11 @@
           "href": "skills.html#cms-hrrp"
         }
       ]
-    }
+    },
+    "categories": [
+      "Healthcare analytics",
+      "Data analytics and business intelligence"
+    ]
   },
   {
     "id": "hospital-readmission-analysis-in-six-tools",
@@ -933,7 +995,12 @@
           "href": "skills.html#roc-auc"
         }
       ]
-    }
+    },
+    "categories": [
+      "Healthcare analytics",
+      "Academic and foundational projects",
+      "Data analytics and business intelligence"
+    ]
   },
   {
     "id": "employee-attrition-risk-dashboard",
@@ -987,7 +1054,11 @@
           "href": "skills.html#hr-analytics"
         }
       ]
-    }
+    },
+    "categories": [
+      "Data analytics and business intelligence",
+      "Academic and foundational projects"
+    ]
   },
   {
     "id": "google-places-lead-sourcing-pipeline",
@@ -1051,7 +1122,12 @@
           "href": "skills.html#scheduled-jobs"
         }
       ]
-    }
+    },
+    "categories": [
+      "Systems integration and operational software",
+      "Artificial intelligence and automation",
+      "Data analytics and business intelligence"
+    ]
   },
   {
     "id": "sql-analytics",
@@ -1110,7 +1186,11 @@
           "href": "skills.html#date-trunc"
         }
       ]
-    }
+    },
+    "categories": [
+      "Academic and foundational projects",
+      "Data analytics and business intelligence"
+    ]
   },
   {
     "id": "global-happiness-dashboard",
@@ -1157,12 +1237,17 @@
           "href": "skills.html#python-prep"
         }
       ]
-    }
+    },
+    "categories": [
+      "Data analytics and business intelligence",
+      "Front-end development and UI/UX",
+      "Academic and foundational projects"
+    ]
   },
   {
     "id": "grammy-website-analytics",
     "title": "Grammy Website Analytics",
-    "summary": "This was one of my earlier analytics projects. It explores Grammy Awards data to look for patterns in who receives nominations and who wins. The analysis is straightforward, but the dataset gave me useful experience cleaning inconsistent information and turning it into charts that could answer a clear question. I keep it in the portfolio because it shows where I started and how my work has developed since then.",
+    "summary": "I used traffic and engagement data from the Grammys and the Recording Academy to study audience behavior around awards night. The notebook compares website visits, device use and age groups.",
     "skills": [
       "Python",
       "Pandas",
@@ -1182,8 +1267,8 @@
       "industry": "Media",
       "kind": "Coursework",
       "status": "Coursework",
-      "question": "How do patterns in a music-industry dataset translate into a readable chart?",
-      "result": "An exploratory notebook documents cleaning, plotting and interpretation.",
+      "question": "What happens to website traffic around awards night?",
+      "result": "I compared traffic, device use and audience demographics in two music-industry web datasets.",
       "skill_links": [
         {
           "name": "Python",
@@ -1202,7 +1287,11 @@
           "href": "skills.html#jupyter"
         }
       ]
-    }
+    },
+    "categories": [
+      "Academic and foundational projects",
+      "Data analytics and business intelligence"
+    ]
   },
   {
     "id": "python-livelab-exercises",
@@ -1242,7 +1331,22 @@
           "href": "skills.html#jupyter"
         }
       ]
-    }
+    },
+    "categories": [
+      "Academic and foundational projects",
+      "Data analytics and business intelligence"
+    ],
+    "aliases": [
+      "Build Up Nepal",
+      "Fresh Monster",
+      "Headspace",
+      "National Parks",
+      "Skullcapz Studios",
+      "Taylor Swift",
+      "The Recording Academy",
+      "Tic-tac-toe",
+      "Wordle"
+    ]
   },
   {
     "id": "skillbuilder-series",
@@ -1287,7 +1391,22 @@
           "href": "skills.html#seaborn"
         }
       ]
-    }
+    },
+    "categories": [
+      "Academic and foundational projects",
+      "Data analytics and business intelligence"
+    ],
+    "aliases": [
+      "Printing, strings and debugging",
+      "Functions, indexing and sales",
+      "Dictionaries and conditional logic",
+      "Functions and playlists",
+      "Exploring tables in pandas",
+      "Plotting and visual comparisons",
+      "Filtering and sorting",
+      "Group comparisons and aggregation",
+      "Joins and world happiness"
+    ]
   },
   {
     "id": "omega",
@@ -1343,7 +1462,11 @@
           "href": "skills.html#ai-assisted-development"
         }
       ]
-    }
+    },
+    "categories": [
+      "Artificial intelligence and automation",
+      "Systems integration and operational software"
+    ]
   },
   {
     "id": "new-normal",
@@ -1399,7 +1522,11 @@
           "href": "skills.html#documentation"
         }
       ]
-    }
+    },
+    "categories": [
+      "Software and application development",
+      "Software testing and quality assurance"
+    ]
   },
   {
     "id": "warframe-research",
@@ -1456,7 +1583,11 @@
           "href": "skills.html#data-provenance"
         }
       ]
-    }
+    },
+    "categories": [
+      "Game development and simulation",
+      "Software testing and quality assurance"
+    ]
   },
   {
     "id": "controller-software",
@@ -1511,7 +1642,12 @@
           "href": "skills.html#documentation"
         }
       ]
-    }
+    },
+    "categories": [
+      "Software testing and quality assurance",
+      "Software and application development",
+      "Systems integration and operational software"
+    ]
   },
   {
     "id": "amazon-sourcing",
@@ -1567,7 +1703,11 @@
           "href": "skills.html#documentation"
         }
       ]
-    }
+    },
+    "categories": [
+      "Systems integration and operational software",
+      "Artificial intelligence and automation"
+    ]
   },
   {
     "id": "funding-workflows",
@@ -1622,7 +1762,11 @@
           "href": "skills.html#data-quality"
         }
       ]
-    }
+    },
+    "categories": [
+      "Systems integration and operational software",
+      "Data analytics and business intelligence"
+    ]
   },
   {
     "id": "financial-tracking",
@@ -1667,7 +1811,11 @@
           "href": "skills.html#documentation"
         }
       ]
-    }
+    },
+    "categories": [
+      "Systems integration and operational software",
+      "Data analytics and business intelligence"
+    ]
   },
   {
     "id": "fame",
@@ -1717,6 +1865,624 @@
           "href": "skills.html#ai-assisted-development"
         }
       ]
-    }
+    },
+    "categories": [
+      "Artificial intelligence and automation",
+      "Systems integration and operational software"
+    ]
+  },
+  {
+    "id": "field-atlas",
+    "file": "case-study-field-atlas.html",
+    "title": "Field Atlas portfolio",
+    "summary": "I designed the portfolio around project evidence, a keyboard-operated capability map and a browser-based Interface Lab.",
+    "skills": [
+      "JavaScript",
+      "Data Validation"
+    ],
+    "tags": [],
+    "pathways": [
+      "software-engineering",
+      "software-qa"
+    ],
+    "source": "https://github.com/brandonduplantier-juice/python-portfolio",
+    "implementation": "The homepage and directory are static HTML. Browser controls add filtering, a traffic chart and a workflow simulation. The same project records supply reusable summaries.",
+    "validation": "The release record contains browser journeys, accessibility scans, screenshots and responsive checks. Automated evidence covers the tested paths; it does not establish how real recruiters respond.",
+    "categories": [
+      "Front-end development and UI/UX",
+      "Software and application development",
+      "Software testing and quality assurance"
+    ],
+    "presentation": {
+      "name": "Field Atlas portfolio",
+      "kind": "Web application",
+      "industry": "Front-end engineering",
+      "status": "Published website",
+      "question": "How can an employer find the work behind a skill?",
+      "result": "I designed the portfolio around project evidence, a keyboard-operated capability map and a browser-based Interface Lab.",
+      "skill_links": [
+        {
+          "name": "JavaScript",
+          "href": "skills.html#javascript"
+        },
+        {
+          "name": "Data Validation",
+          "href": "skills.html#data-validation"
+        }
+      ]
+    },
+    "study_record": true
+  },
+  {
+    "id": "prompt-kit",
+    "file": "case-study-prompt-kit.html",
+    "title": "Prompt Kit",
+    "summary": "I collected project-tested prompts, starter templates and a Python checker in one versioned toolkit.",
+    "skills": [
+      "Python",
+      "Documentation",
+      "Data Validation"
+    ],
+    "tags": [
+      "python"
+    ],
+    "pathways": [
+      "ai-automation",
+      "software-engineering"
+    ],
+    "source": "https://github.com/brandonduplantier-juice/prompt-kit",
+    "implementation": "The text templates cover analysis, dashboard and service work. A separate check.py command and a pre-commit hook enforce the rules that can be checked mechanically.",
+    "validation": "The public repository distinguishes conventions from executable checks. It provides source examples without measuring productivity gains.",
+    "categories": [
+      "Artificial intelligence and automation",
+      "Software and application development"
+    ],
+    "presentation": {
+      "name": "Prompt Kit",
+      "kind": "Software product",
+      "industry": "Developer tools",
+      "status": "Public source",
+      "question": "How do I keep recurring engineering instructions and checks consistent?",
+      "result": "I collected project-tested prompts, starter templates and a Python checker in one versioned toolkit.",
+      "skill_links": [
+        {
+          "name": "Python",
+          "href": "skills.html#python"
+        },
+        {
+          "name": "Documentation",
+          "href": "skills.html#documentation"
+        },
+        {
+          "name": "Data Validation",
+          "href": "skills.html#data-validation"
+        }
+      ]
+    },
+    "study_record": true
+  },
+  {
+    "id": "aniimo-planner",
+    "file": "case-study-aniimo-planner.html",
+    "title": "Aniimo Potential Planner",
+    "summary": "This fan-made planner compares choices for a selected goal, fight and set of items.",
+    "skills": [
+      "JavaScript",
+      "Data Validation"
+    ],
+    "tags": [],
+    "pathways": [
+      "software-engineering"
+    ],
+    "source": "https://github.com/brandonduplantier-juice/aniimo-stats",
+    "implementation": "The browser interface separates combat calculations, the planner engine and reports. Players can change level, rank and available items before comparing options.",
+    "validation": "The repository exposes the controls and model. Results depend on the assumptions in the planner, with no claim of official game endorsement or measured in-game performance.",
+    "categories": [
+      "Game development and simulation",
+      "Front-end development and UI/UX"
+    ],
+    "presentation": {
+      "name": "Aniimo Potential Planner",
+      "kind": "Web application",
+      "industry": "Games",
+      "status": "Public source",
+      "question": "Where should a player allocate a limited number of Awakening points?",
+      "result": "This fan-made planner compares choices for a selected goal, fight and set of items.",
+      "skill_links": [
+        {
+          "name": "JavaScript",
+          "href": "skills.html#javascript"
+        },
+        {
+          "name": "Data Validation",
+          "href": "skills.html#data-validation"
+        }
+      ]
+    },
+    "study_record": true
+  },
+  {
+    "id": "career-ops-contribution",
+    "file": "case-study-career-ops-contribution.html",
+    "title": "Career-Ops configuration import checks",
+    "summary": "I contributed regression coverage for private configuration imports and conflict handling, and made the checks part of the project’s CI.",
+    "skills": [
+      "Automated Testing",
+      "Documentation"
+    ],
+    "tags": [],
+    "pathways": [
+      "software-qa",
+      "ai-automation"
+    ],
+    "source": "https://github.com/brandonduplantier-juice/career-ops/commit/1fd73458fea8fbf050a1dc2a118fb4c83deab7f7",
+    "implementation": "The contribution separates local configuration from the shareable tooling. The CI change makes the import regression a repeatable repository check.",
+    "validation": "Career-Ops is an existing upstream project. The linked commit identifies my contribution; I claim only the configuration and verification work described here.",
+    "categories": [
+      "Software testing and quality assurance",
+      "Artificial intelligence and automation"
+    ],
+    "presentation": {
+      "name": "Career-Ops configuration import checks",
+      "kind": "Open-source contribution",
+      "industry": "Developer tools",
+      "status": "Public contribution",
+      "question": "How can a configuration import be checked without publishing personal settings?",
+      "result": "I contributed regression coverage for private configuration imports and conflict handling, and made the checks part of the project’s CI.",
+      "skill_links": [
+        {
+          "name": "Automated Testing",
+          "href": "skills.html#automated-testing"
+        },
+        {
+          "name": "Documentation",
+          "href": "skills.html#documentation"
+        }
+      ]
+    },
+    "study_record": true
+  },
+  {
+    "id": "fisheries-imagery",
+    "file": "case-study-fisheries-imagery.html",
+    "title": "Fisheries imagery and labeling",
+    "summary": "My public professional profile lists fisheries computer-vision work with Nalaquq. Its public team project documents video preparation and fish labeling.",
+    "skills": [
+      "Python",
+      "Data Validation"
+    ],
+    "tags": [
+      "python"
+    ],
+    "pathways": [
+      "data-analytics",
+      "ai-automation"
+    ],
+    "source": "https://github.com/Nalaquq/drone_fish_counts",
+    "implementation": "The workflow extracts frames and lets a labeler use boxes, masks or count points. These artifacts support preparation of object-detection training data.",
+    "validation": "Nalaquq credits the team. The source establishes the workflow; it does not establish personal authorship of each module, counting accuracy or field performance.",
+    "categories": [
+      "Systems integration and operational software",
+      "Artificial intelligence and automation"
+    ],
+    "presentation": {
+      "name": "Fisheries imagery and labeling",
+      "kind": "Team project",
+      "industry": "Environmental monitoring",
+      "status": "Public team repository",
+      "question": "How do fisheries teams turn field imagery into a consistent labeling dataset?",
+      "result": "My public professional profile lists fisheries computer-vision work with Nalaquq. Its public team project documents video preparation and fish labeling.",
+      "skill_links": [
+        {
+          "name": "Python",
+          "href": "skills.html#python"
+        },
+        {
+          "name": "Data Validation",
+          "href": "skills.html#data-validation"
+        }
+      ]
+    },
+    "study_record": true
+  },
+  {
+    "id": "configuration-comparison",
+    "file": "case-study-configuration-comparison.html",
+    "title": "Game configuration comparison lab",
+    "summary": "I organized reviewed reference metadata and imported configurations around shared evaluation scenarios.",
+    "skills": [
+      "Python",
+      "SQLite",
+      "Data Quality"
+    ],
+    "tags": [
+      "python"
+    ],
+    "pathways": [
+      "software-qa",
+      "data-analytics"
+    ],
+    "source": "https://github.com/brandonduplantier-juice/python-portfolio/blob/03390b19b6b20eaf92b645d57244b3e4a7da26af/index.html",
+    "implementation": "The comparison work tracks provenance and detects duplicate imports. It focuses on consistent inputs, alongside the separate mechanics simulation project.",
+    "validation": "The published November 29 record reports 245 metadata records. It supplies no independent in-game validation.",
+    "categories": [
+      "Game development and simulation",
+      "Software testing and quality assurance",
+      "Data analytics and business intelligence"
+    ],
+    "presentation": {
+      "name": "Game configuration comparison lab",
+      "kind": "Research",
+      "industry": "Games",
+      "status": "Private development",
+      "question": "What makes two build configurations comparable?",
+      "result": "I organized reviewed reference metadata and imported configurations around shared evaluation scenarios.",
+      "skill_links": [
+        {
+          "name": "Python",
+          "href": "skills.html#python"
+        },
+        {
+          "name": "SQLite",
+          "href": "skills.html#sqlite"
+        },
+        {
+          "name": "Data Quality",
+          "href": "skills.html#data-quality"
+        }
+      ]
+    },
+    "study_record": true
+  },
+  {
+    "id": "aging-clock-dashboard",
+    "file": "case-study-aging-clock-dashboard.html",
+    "title": "Interactive DNA aging-clock dashboard",
+    "summary": "The dashboard exposes the aging-clock model through an interactive Streamlit interface.",
+    "skills": [
+      "Streamlit",
+      "Python",
+      "Bioinformatics"
+    ],
+    "tags": [
+      "python",
+      "bioinformatics"
+    ],
+    "pathways": [
+      "bioinformatics",
+      "data-analytics"
+    ],
+    "source": "https://github.com/brandonduplantier-juice/aging-clock/blob/main/streamlit_app.py",
+    "implementation": "A reader can adjust DNA-site inputs and inspect predicted age, model performance and influential features. The companion model study explains sample selection and external evaluation.",
+    "validation": "The dashboard illustrates a research model. Its estimates are not a clinical test or individual medical guidance.",
+    "categories": [
+      "Front-end development and UI/UX",
+      "Computational biology and bioinformatics"
+    ],
+    "presentation": {
+      "name": "Interactive DNA aging-clock dashboard",
+      "kind": "Web application",
+      "industry": "Life sciences",
+      "status": "Public source",
+      "question": "How can a reader explore which methylation sites affect an age estimate?",
+      "result": "The dashboard exposes the aging-clock model through an interactive Streamlit interface.",
+      "skill_links": [
+        {
+          "name": "Streamlit",
+          "href": "skills.html#streamlit"
+        },
+        {
+          "name": "Python",
+          "href": "skills.html#python"
+        },
+        {
+          "name": "Bioinformatics",
+          "href": "skills.html#bioinformatics"
+        }
+      ]
+    },
+    "study_record": true,
+    "companion_to": "dna-methylation"
+  },
+  {
+    "id": "readmission-r",
+    "file": "case-study-readmission-r.html",
+    "title": "Readmission odds in R",
+    "summary": "I used logistic regression to express associations as odds ratios with confidence intervals.",
+    "skills": [
+      "R",
+      "Data Validation"
+    ],
+    "tags": [
+      "r"
+    ],
+    "pathways": [
+      "data-analytics"
+    ],
+    "source": "https://github.com/brandonduplantier-juice/python-portfolio/tree/main/R-Readmission-Logistic-Regression",
+    "implementation": "The script excludes days to readmission as a post-outcome variable and avoids duplicating diagnosis information through department.",
+    "validation": "The reported AUC of 0.714 uses the fitting data. It is an apparent-fit statistic, not a held-out evaluation.",
+    "categories": [
+      "Healthcare analytics",
+      "Academic and foundational projects",
+      "Data analytics and business intelligence"
+    ],
+    "presentation": {
+      "name": "Readmission odds in R",
+      "kind": "Coursework",
+      "industry": "Healthcare",
+      "status": "Coursework",
+      "question": "How do individual factors relate to the odds of readmission?",
+      "result": "I used logistic regression to express associations as odds ratios with confidence intervals.",
+      "skill_links": [
+        {
+          "name": "R",
+          "href": "skills.html#r"
+        },
+        {
+          "name": "Data Validation",
+          "href": "skills.html#data-validation"
+        }
+      ]
+    },
+    "study_record": true,
+    "companion_to": "hospital-readmission-analysis-in-six-tools"
+  },
+  {
+    "id": "readmission-python",
+    "file": "case-study-readmission-python.html",
+    "title": "Readmission classification in Python",
+    "summary": "I used a random forest to examine predictions on the synthetic readmission dataset.",
+    "skills": [
+      "Python",
+      "scikit-learn"
+    ],
+    "tags": [
+      "python"
+    ],
+    "pathways": [
+      "data-analytics"
+    ],
+    "source": "https://github.com/brandonduplantier-juice/python-portfolio/tree/main/Readmission-Prediction-Model",
+    "implementation": "The classifier splits the data and evaluates predictions against held-out labels. Class-specific errors matter when most cases are negative.",
+    "validation": "The outcome is a small coursework comparison on synthetic records. It provides no evidence of clinical predictive utility.",
+    "categories": [
+      "Healthcare analytics",
+      "Academic and foundational projects",
+      "Data analytics and business intelligence"
+    ],
+    "presentation": {
+      "name": "Readmission classification in Python",
+      "kind": "Coursework",
+      "industry": "Healthcare",
+      "status": "Coursework",
+      "question": "Can a classifier recognize readmissions in a held-out sample?",
+      "result": "I used a random forest to examine predictions on the synthetic readmission dataset.",
+      "skill_links": [
+        {
+          "name": "Python",
+          "href": "skills.html#python"
+        },
+        {
+          "name": "scikit-learn",
+          "href": "skills.html#scikit-learn"
+        }
+      ]
+    },
+    "study_record": true,
+    "companion_to": "hospital-readmission-analysis-in-six-tools"
+  },
+  {
+    "id": "readmission-power-bi",
+    "file": "case-study-readmission-power-bi.html",
+    "title": "Hospital readmission Power BI dashboard",
+    "summary": "The Power BI report lets a reader filter synthetic patient records by insurance, department and gender.",
+    "skills": [
+      "Power BI",
+      "DAX"
+    ],
+    "tags": [
+      "power-bi"
+    ],
+    "pathways": [
+      "data-analytics"
+    ],
+    "source": "https://github.com/brandonduplantier-juice/python-portfolio/tree/main/Hospital-Readmission-PowerBI",
+    "implementation": "The report combines rates by diagnosis with monthly volume and discharge disposition. An exported PDF accompanies the editable dashboard.",
+    "validation": "Its 300 synthetic records are an exercise dataset. Rates describe those records only.",
+    "categories": [
+      "Healthcare analytics",
+      "Academic and foundational projects",
+      "Data analytics and business intelligence"
+    ],
+    "presentation": {
+      "name": "Hospital readmission Power BI dashboard",
+      "kind": "Coursework",
+      "industry": "Healthcare",
+      "status": "Coursework",
+      "question": "Which diagnoses and discharge groups have different readmission patterns?",
+      "result": "The Power BI report lets a reader filter synthetic patient records by insurance, department and gender.",
+      "skill_links": [
+        {
+          "name": "Power BI",
+          "href": "skills.html#power-bi"
+        },
+        {
+          "name": "DAX",
+          "href": "skills.html#dax"
+        }
+      ]
+    },
+    "study_record": true,
+    "companion_to": "hospital-readmission-analysis-in-six-tools"
+  },
+  {
+    "id": "readmission-excel",
+    "file": "case-study-readmission-excel.html",
+    "title": "Hospital readmission Excel workbook",
+    "summary": "I organized the same synthetic records into an Excel workbook with summaries by diagnosis, insurance and discharge disposition.",
+    "skills": [
+      "Excel",
+      "Data Validation"
+    ],
+    "tags": [
+      "excel"
+    ],
+    "pathways": [
+      "data-analytics"
+    ],
+    "source": "https://github.com/brandonduplantier-juice/python-portfolio/tree/main/Excel-Readmission-Analysis",
+    "implementation": "The workbook keeps its source table and summaries together so someone can trace counts back to the rows.",
+    "validation": "The repository contains the workbook. This portfolio does not depend on a live Microsoft account.",
+    "categories": [
+      "Healthcare analytics",
+      "Academic and foundational projects",
+      "Data analytics and business intelligence"
+    ],
+    "presentation": {
+      "name": "Hospital readmission Excel workbook",
+      "kind": "Coursework",
+      "industry": "Healthcare",
+      "status": "Coursework",
+      "question": "Can a stakeholder inspect the analysis in a familiar spreadsheet?",
+      "result": "I organized the same synthetic records into an Excel workbook with summaries by diagnosis, insurance and discharge disposition.",
+      "skill_links": [
+        {
+          "name": "Excel",
+          "href": "skills.html#excel"
+        },
+        {
+          "name": "Data Validation",
+          "href": "skills.html#data-validation"
+        }
+      ]
+    },
+    "study_record": true,
+    "companion_to": "hospital-readmission-analysis-in-six-tools"
+  },
+  {
+    "id": "readmission-snowflake",
+    "file": "case-study-readmission-snowflake.html",
+    "title": "Snowflake readmission SQL study",
+    "summary": "This archived implementation illustrates loading the coursework data and comparing groups with Snowflake SQL.",
+    "skills": [
+      "SQL",
+      "Python"
+    ],
+    "tags": [
+      "python",
+      "sql"
+    ],
+    "pathways": [
+      "data-analytics"
+    ],
+    "source": "https://github.com/brandonduplantier-juice/python-portfolio/tree/main/Snowflake-Readmission-Analysis",
+    "implementation": "The repository includes a client-side loader and queries using window functions and QUALIFY. The SQL can be inspected without a warehouse account.",
+    "validation": "No Snowflake environment was provisioned or verified. I list this as an archived companion artifact, separate from independently demonstrated platform proficiency.",
+    "categories": [
+      "Healthcare analytics",
+      "Academic and foundational projects",
+      "Data analytics and business intelligence"
+    ],
+    "presentation": {
+      "name": "Snowflake readmission SQL study",
+      "kind": "Coursework",
+      "industry": "Healthcare",
+      "status": "Archived artifact",
+      "question": "How would a warehouse express the readmission comparisons?",
+      "result": "This archived implementation illustrates loading the coursework data and comparing groups with Snowflake SQL.",
+      "skill_links": [
+        {
+          "name": "SQL",
+          "href": "skills.html#sql"
+        },
+        {
+          "name": "Python",
+          "href": "skills.html#python"
+        }
+      ]
+    },
+    "study_record": true,
+    "companion_to": "hospital-readmission-analysis-in-six-tools"
+  },
+  {
+    "id": "readmission-looker",
+    "file": "case-study-readmission-looker.html",
+    "title": "Looker Studio readmission report",
+    "summary": "The historical portfolio records a Looker Studio report with scorecards and breakdowns by diagnosis, coverage and discharge group.",
+    "skills": [
+      "Looker Studio",
+      "Data Validation"
+    ],
+    "tags": [],
+    "pathways": [
+      "data-analytics"
+    ],
+    "source": "https://datastudio.google.com/reporting/7d8410ea-6d2c-4c91-9f24-ab16f2809e22",
+    "implementation": "This version emphasizes interactive reporting. The underlying sample is shared with the other implementations in the readmission series.",
+    "validation": "The case documents the published report design. External report availability and access can change.",
+    "categories": [
+      "Healthcare analytics",
+      "Academic and foundational projects",
+      "Data analytics and business intelligence"
+    ],
+    "presentation": {
+      "name": "Looker Studio readmission report",
+      "kind": "Coursework",
+      "industry": "Healthcare",
+      "status": "Coursework",
+      "question": "How can someone explore the same data in a browser report?",
+      "result": "The historical portfolio records a Looker Studio report with scorecards and breakdowns by diagnosis, coverage and discharge group.",
+      "skill_links": [
+        {
+          "name": "Looker Studio",
+          "href": "skills.html#looker-studio"
+        },
+        {
+          "name": "Data Validation",
+          "href": "skills.html#data-validation"
+        }
+      ]
+    },
+    "study_record": true,
+    "companion_to": "hospital-readmission-analysis-in-six-tools"
+  },
+  {
+    "id": "readmission-sheets",
+    "file": "case-study-readmission-sheets.html",
+    "title": "Google Sheets readmission analysis",
+    "summary": "The historical workbook used pivot tables, conditional counts and lookups to summarize the synthetic records.",
+    "skills": [
+      "Google Sheets",
+      "Data Validation"
+    ],
+    "tags": [],
+    "pathways": [
+      "data-analytics"
+    ],
+    "source": "https://github.com/brandonduplantier-juice/python-portfolio/blob/e3114c07b1d8b1f75cb85d5a2fb74bc78a7c4daa/index.html",
+    "implementation": "The spreadsheet study grouped records by diagnosis and insurance type. I keep its case separate from the native Excel workbook because the two are different artifacts.",
+    "validation": "A prior review observed a circular-reference error in the shared workbook. Its calculated output is unverified. The source link is the historical portfolio record.",
+    "categories": [
+      "Healthcare analytics",
+      "Academic and foundational projects",
+      "Data analytics and business intelligence"
+    ],
+    "presentation": {
+      "name": "Google Sheets readmission analysis",
+      "kind": "Coursework",
+      "industry": "Healthcare",
+      "status": "Coursework",
+      "question": "How do the group totals and calculated rates fit together in a shared sheet?",
+      "result": "The historical workbook used pivot tables, conditional counts and lookups to summarize the synthetic records.",
+      "skill_links": [
+        {
+          "name": "Data Validation",
+          "href": "skills.html#data-validation"
+        }
+      ]
+    },
+    "study_record": true,
+    "companion_to": "hospital-readmission-analysis-in-six-tools"
   }
 ]

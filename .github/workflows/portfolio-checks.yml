@@ -14,6 +14,7 @@ jobs:
         with:
           node-version: '22'
       - run: python3 write_index.py --check
+      - run: python3 tools/build_public.py
       - run: node --test tests/portfolio.test.mjs
   browser:
     runs-on: ubuntu-24.04
@@ -25,7 +26,8 @@ jobs:
       - run: npm install --no-save --package-lock=false @playwright/test@1.56.1
       - run: npx playwright install --with-deps chromium
       - run: |
-          python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/portfolio-http.log 2>&1 &
+          python3 tools/build_public.py
+          python3 -m http.server --directory .portfolio-public 8765 --bind 127.0.0.1 > /tmp/portfolio-http.log 2>&1 &
           for i in $(seq 1 20); do
             if curl --fail --silent http://127.0.0.1:8765/index.html >/dev/null; then break; fi
             sleep 1

@@ -11,11 +11,11 @@
 <script defer src="studio/site.js"></script></head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="mast">
-<div class="frame mast-inner"><a class="brand" href="index.html" aria-label="Brandon Duplantier home"><img class="brand-symbol" src="studio/mark.svg" width="35" height="35" alt=""><span>Brandon Duplantier</span></a><button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" hidden>Menu</button>
-<nav id="main-nav" aria-label="Main navigation"><a href="work.html" aria-current="page">Work</a><a href="index.html#capabilities">Capabilities</a><a href="lab.html">Interface Lab</a><a href="about.html">About</a></nav>
+<div class="frame mast-inner"><a class="brand" href="index.html" aria-label="Brandon Duplantier home"><img class="brand-symbol" src="studio/mark.svg" width="35" height="35" alt=""><span>Brandon Duplantier</span></a><a class="mobile-projects" href="index.html#projects">Projects</a><button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" hidden>Menu</button>
+<nav id="main-nav" aria-label="Main navigation"><a class="desktop-projects" href="index.html#projects">Projects</a><a href="index.html#capabilities">Capabilities</a><a href="lab.html">Interface Lab</a><a href="about.html">About</a></nav>
 <div class="mast-end"><button class="theme" type="button" aria-label="Switch to light theme" title="Switch theme" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg></button><a class="contact-nav" href="mailto:brandon.duplantier@gmail.com">Contact <span aria-hidden="true">↗</span></a></div></div></header>
 <main id="main" tabindex="-1">
-<header class="frame page-head"><a class="crumb" href="work.html">← Project archive</a>
+<header class="frame page-head"><a class="crumb" href="index.html#projects">← All projects</a>
 <p class="eyeline">Healthcare <span>/</span> Research</p>
 <h1>What the Readmissions Program Cannot See</h1>
 <p>Which hospitals disappear from public readmission scores?</p>
@@ -27,29 +27,15 @@
 <p>Published analysis</p></div></div>
 <div class="frame case-layout">
 <aside>
-<nav class="chapter-links" aria-label="Case study contents"><a href="#section-0">Overview</a><a href="#section-3">My contribution</a><a href="#section-8">Validation</a><a href="#field-notes">Field notes</a><a href="#technical">Engineering details</a></nav></aside>
+<nav class="chapter-links" aria-label="Case study contents"><a href="#section-0">Overview</a><a href="#section-8">Validation</a><a href="#field-notes">Field notes</a><a href="#technical">Engineering details</a></nav></aside>
 <div class="reading">
-<section id="section-0">
-<h2>
-     Executive summary
-    </h2>
-<p>
-     Medicare penalizes hospitals when too many patients return within 30 days of being discharged. I analyzed the government's results file for 3,055 hospitals to see what the scoring system measures and what it leaves out. More than one third of the records have no score because a hospital needs at least 25 qualifying patients before Medicare will grade it. That rule removes many small and rural hospitals from the program's view. The system also compares hospitals with one another instead of using a fixed standard, which means roughly half of graded hospitals will remain on the wrong side of the line even if care improves across the country. Finally, a hospital that performs badly for one condition is only slightly more likely to perform badly for another. That raises questions about treating six loosely related conditions as one measure of overall hospital quality. The analysis was built with SQL and Python, and the full code is published with the project.
-    </p>
-</section>
-<section id="section-3">
-<h2>
-     My responsibilities and contributions
-    </h2>
-<p>
-     Independent owner-directed work: requirements, decisions, review and validation are described in the project record. AI coding assistance is disclosed where documented; repository artifacts alone do not establish unaided proficiency in every implementation language.
-    </p>
-</section>
+<section id="section-0"><h2>The question I investigated</h2><p>I used SQL and Python to examine 18,330 hospital–measure records from 3,055 hospitals in the FY 2026 CMS file. Of those records, 6,610 had no published ratio. I examined the footnotes before interpreting differences between hospitals. A ratio above one is a measure-level observation; the file alone does not determine an individual payment adjustment.</p></section>
+<span class="legacy-anchor" id="section-3" aria-hidden="true"></span>
 <section id="section-8">
 <h2>
      Verified testing and validation
     </h2>
-<p>I analyzed 3,055 hospitals and traced how minimum sample rules affect coverage. Supporting evidence is in the detailed project record.</p>
+<p>I analyzed 3,055 hospitals and traced how minimum sample rules affect coverage.</p>
 </section>
 <details class="appendix" id="technical"><summary>Engineering details and sources</summary>
 <section id="section-1">
@@ -58,14 +44,7 @@
     </h2>
 <p>Which hospitals disappear from public readmission scores?</p>
 </section>
-<section id="section-2">
-<h2>
-     Project objectives
-    </h2>
-<p>
-     Produce reviewable outputs, preserve source traceability and document the limits of the implementation.
-    </p>
-</section>
+<span class="legacy-anchor" id="section-2" aria-hidden="true"></span>
 <section id="section-4">
 <h2>
      Technologies used
@@ -94,61 +73,10 @@
      </a>
 </div>
 </section>
-<section id="section-5">
-<h2>
-     System architecture
-    </h2>
-<svg aria-label="Documented input → Analysis or application workflow → Reviewable output" role="img" viewbox="0 0 960 170">
-<title>
-      Documented input → Analysis or application workflow → Reviewable output
-     </title>
-<rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="10" y="35">
-</rect>
-<text fill="#141c24" font-size="15" text-anchor="middle" x="157" y="70">
-      Documented input
-     </text>
-<text font-size="23" x="310" y="90">
-      →
-     </text>
-<rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="330" y="35">
-</rect>
-<text fill="#141c24" font-size="15" text-anchor="middle" x="477" y="70">
-      Analysis or application workflow
-     </text>
-<text font-size="23" x="630" y="90">
-      →
-     </text>
-<rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="650" y="35">
-</rect>
-<text fill="#141c24" font-size="15" text-anchor="middle" x="797" y="70">
-      Reviewable output
-     </text>
-</svg>
-</section>
-<section id="section-6">
-<h2>
-     Implementation approach
-    </h2>
-<p>
-     Medicare penalizes hospitals when too many patients return within 30 days of being discharged. I analyzed the government's results file for 3,055 hospitals to see what the scoring system measures and what it leaves out. More than one third of the records have no score because a hospital needs at least 25 qualifying patients before Medicare will grade it. That rule removes many small and rural hospitals from the program's view. The system also compares hospitals with one another instead of using a fixed standard, which means roughly half of graded hospitals will remain on the wrong side of the line even if care improves across the country. Finally, a hospital that performs badly for one condition is only slightly more likely to perform badly for another. That raises questions about treating six loosely related conditions as one measure of overall hospital quality. The analysis was built with SQL and Python, and the full code is published with the project. The linked artifacts show the implementation scope; missing details are not inferred.
-    </p>
-</section>
-<section id="section-7">
-<h2>
-     Challenges and solutions
-    </h2>
-<p>
-     The record emphasizes traceable inputs, reproducible decisions and honest separation of modeled or tested behavior from real-world outcomes. Project-specific examples remain in the full write-up or linked artifacts.
-    </p>
-</section>
-<section id="section-10">
-<h2>
-     Demonstration and diagrams
-    </h2>
-<p>
-     The architecture diagram above is an explanatory schematic, not proof of a deployed system. Existing demonstrations and screenshots remain in the preserved write-up or linked public artifacts.
-    </p>
-</section>
+<span class="legacy-anchor" id="section-5" aria-hidden="true"></span>
+<span class="legacy-anchor" id="section-6" aria-hidden="true"></span>
+<span class="legacy-anchor" id="section-7" aria-hidden="true"></span>
+<span class="legacy-anchor" id="section-10" aria-hidden="true"></span>
 <section id="section-11">
 <h2>
      Relevant professional skills
@@ -166,36 +94,15 @@
     </p>
 </section></details>
 <details class="appendix" id="scope"><summary>Scope, limitations and AI assistance</summary>
-<section id="section-9">
-<h2>
-     Performance metrics and evidence limits
-    </h2>
-<p>
-     Only metrics explicitly identified in the validation section or preserved dated write-up are reported. No additional performance improvement, user adoption or business outcome is claimed.
-    </p>
-</section>
+<span class="legacy-anchor" id="section-9" aria-hidden="true"></span>
 <section id="section-13">
 <h2>
      Current project status
     </h2>
 <p>Published analysis.</p>
 </section>
-<section id="section-14">
-<h2>
-     Proposed future development
-    </h2>
-<p>
-     Proposed next steps: keep validation evidence current, resolve the specific limitations in the project record and document user or runtime checks before claiming broader completion. These are proposed directions, not completed features.
-    </p>
-</section>
-<section id="section-15">
-<h2>
-     AI-assisted development disclosure
-    </h2>
-<p>
-     AI assistance is part of the documented development workflow. Requirements, review and validation work are distinguished from unaided coding proficiency. No automated test count is a substitute for independent clinical, security, hardware or real-world validation.
-    </p>
-</section></details>
+<span class="legacy-anchor" id="section-14" aria-hidden="true"></span>
+<section id="section-15"><h2>Development credit</h2><p><a href="about.html">How I work with AI coding assistants</a></p></section></details>
 <section class="preserved-writeup" id="field-notes">
 
 
@@ -628,7 +535,7 @@
      The smallest hospitals are scored on 2.51 of six conditions on average. The largest are scored on 5.70. A program built to improve care quality has, by the mechanics of its own minimum, close to no visibility into small and rural hospitals.
     </p>
 <h2>
-     Three: roughly half must lose, and that is arithmetic
+     How often did the reported ratios exceed one?
     </h2>
 <hr/>
 <p>
@@ -873,11 +780,7 @@
 </tbody>
 </table>
 <p>
-     Every one of the six conditions puts between 46.8 and 49.9 percent of scored hospitals above 1.0.
-     <strong>
-      That is not a finding about hospital quality. It is a property of the definition.
-     </strong>
-     If every hospital in the country cut readmissions by a third tomorrow, roughly half would still sit above expected, and the penalty pool would not empty.
+     Across the six conditions, 46.8% to 49.9% of scored hospitals had a ratio above one in this release. Those percentages describe this file. They do not establish a fixed share of hospitals that must receive a payment reduction.
     </p>
 <p>
      Worth being careful here: this is a criticism of what the ratio can express, not a claim that the program fails. A relative measure is a reasonable way to allocate a fixed penalty pool. But it cannot answer "did readmissions improve nationally," and it is regularly read as though it can.
@@ -1120,7 +1023,7 @@
      , roughly three times the standard deviation of most individual measures.
     </p>
 <p>
-     A hospital penalized on one condition is only slightly more likely to be penalized on another. Whatever the ratio captures, it is closer to condition-specific performance than to an institution-wide property.
+     A hospital with a high ratio on one condition can have a much lower ratio on another. Whatever the ratio captures, it is closer to condition-specific performance than to an institution-wide property.
     </p>
 <h2>
      Five: state variation, with a caveat
@@ -1330,7 +1233,7 @@ FROM hrrp
 </section>
 <section>
 <p class="eyeline">RELATED WORK</p>
-<div class="related"><a href="case-study-qsar.html">Search and rescue systems</a><a href="case-study-beauty-platform.html">Beauty merchant platform</a></div></section></div></div></main>
+<div class="related"><a href="case-study-qsar.html">Search and rescue systems</a><a href="case-study-beauty-platform.html">Beauty merchant platform</a></div></section></div></div><div class="frame return-directory"><a class="textlink" href="index.html#projects">← Back to all projects</a></div></main>
 <footer class="foot">
 <div class="frame">
 <div><span class="eyeline">CONTACT</span>
