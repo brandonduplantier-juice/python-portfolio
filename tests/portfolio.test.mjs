@@ -1,9 +1,42 @@
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { runInNewContext } from 'node:vm';
 
 const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+const root = new URL('../', import.meta.url);
+
+test('case studies and recruiter pathways retain navigable evidence and resumes',()=>{
+  const manifest=JSON.parse(readFileSync(new URL('project-evidence.json',root),'utf8'));
+  assert.equal(manifest.length,30);
+  assert.equal(new Set(manifest.map(p=>p.file)).size,30);
+  for(const project of manifest){
+    const page=readFileSync(new URL(project.file,root),'utf8');
+    assert.equal([...page.matchAll(/<section id="section-\d+"/g)].length,16,project.file);
+    assert.ok(html.includes('href="'+project.file+'"'),project.file);
+  }
+  const pathways=readdirSync(root).filter(x=>x.startsWith('pathway-')&&x.endsWith('.html'));
+  assert.equal(pathways.length,6);
+  for(const file of pathways){
+    const pdf='resumes/'+file.slice(8,-5)+'.pdf';
+    assert.ok(existsSync(new URL(pdf,root)),pdf);
+    assert.equal(readFileSync(new URL(pdf,root)).subarray(0,4).toString(),'%PDF');
+  }
+  for(const file of readdirSync(root).filter(x=>x.endsWith('.html'))){
+    const page=readFileSync(new URL(file,root),'utf8');
+    const anchors=[...page.matchAll(/\bid="([^"]+)"/g)].map(x=>x[1]);
+    assert.equal(new Set(anchors).size,anchors.length,'Duplicate anchor in '+file);
+    for(const [,href] of page.matchAll(/href="([^"]+)"/g)){
+      if(/^(https?:|mailto:)/.test(href))continue;
+      const [path,fragment]=href.split('#');
+      const target=path||file;
+      assert.ok(existsSync(new URL(target,root)),file+': '+href);
+      if(fragment&&target.endsWith('.html')){
+        assert.ok(readFileSync(new URL(target,root),'utf8').includes('id="'+fragment+'"'),file+': '+href);
+      }
+    }
+  }
+});
 const ids = [...html.matchAll(/<div class="zone" id="([^"]+)"/g)].map(m => m[1]);
 const sections = html.split(/<div class="zone" id="[^"]+">/).slice(1);
 const make = (dataset={}) => {
@@ -15,13 +48,13 @@ const zones = sections.map(section => {
   return {...make(),cards,querySelector(){return cards.find(c=>!c.classList.contains('hidden'))}};
 });
 const cards = zones.flatMap(z=>z.cards);
-const tags = [...html.matchAll(/<button type="button" class="tag[^"]*" data-filter="([^"]+)"/g)].map(m=>make({filter:m[1]}));
-const links = [...html.matchAll(/<nav class="portfolio-nav"[^>]*>(.*?)<\/nav>/gs)].flatMap(m=>[...m[1].matchAll(/href="#([^"]+)"/g)]).map(m=>make({target:m[1]}));
+const tags = [...html.matchAll(/<button[^>]*class="tag[^"]*" data-filter="([^"]+)"/g)].map(m=>make({filter:m[1]}));
+const links = [...html.matchAll(/<nav[^>]*class="portfolio-nav"[^>]*>(.*?)<\/nav>/gs)].flatMap(m=>[...m[1].matchAll(/href="#([^"]+)"/g)]).map(m=>make({target:m[1]}));
 const status = {};
 const doc = {querySelectorAll(s){return {'.tag[data-filter]':tags,'.card[data-tags]':cards,'.zone':zones,'.portfolio-nav a':links}[s]},getElementById(){return status}};
 const script = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].at(-1)[1];
 test('all project cards, sections and local links exist',()=>{
-  assert.equal(cards.length,23); assert.equal(tags.length,14);
+  assert.equal(cards.length,30); assert.equal(tags.length,14);
   assert.deepEqual(ids,['engineering','development','research','client-work','foundations']);
   assert.deepEqual(links.map(x=>x.dataset.target),ids);
   for(const [,href] of html.matchAll(/href="([^"]+)"/g)){
@@ -41,5 +74,5 @@ test('actual filter script updates cards, sections, pressed state and counts',()
     for(const z of zones)assert.equal(z.classList.contains('hidden'),!z.cards.some(c=>expected.includes(c)));
   }
   links[0].events.click();
-  assert.equal(cards.filter(c=>!c.classList.contains('hidden')).length,23);
+  assert.equal(cards.filter(c=>!c.classList.contains('hidden')).length,30);
 });

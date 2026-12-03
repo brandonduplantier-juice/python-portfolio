@@ -1,0 +1,830 @@
+[
+  {
+    "id": "loadout-oracle",
+    "title": "Loadout Oracle: Destiny 2 Loadout Sharing",
+    "summary": "Loadout Oracle is a web application that lets Destiny 2 players share complete character setups with one link. It connects securely to a player's game account, retrieves live inventory data, and scores thousands of possible equipment combinations based on what the player is trying to build. The project also gave me experience maintaining a live application after launch. When an outside bot protection service started blocking legitimate traffic, I had to identify the cause and change the application so users could access it again.",
+    "skills": [
+      "Flask",
+      "Python",
+      "OAuth 2.0",
+      "Bungie API",
+      "Render"
+    ],
+    "tags": [
+      "flask",
+      "python"
+    ],
+    "pathways": [
+      "software-engineering",
+      "ai-automation"
+    ],
+    "file": "case-study-loadout-oracle.html",
+    "source": "https://loadout-oracle.onrender.com",
+    "problem": "Players need a consistent way to find compatible loadouts and share them.",
+    "implementation": "A Flask service ranks curated builds, resolves game catalog assets and generates Destiny Item Manager links. OAuth secrets belong in environment variables.",
+    "architecture": [
+      "User selections",
+      "Flask scoring and API integration",
+      "Ranked builds and share links"
+    ],
+    "validation": "Public README documents 878 catalog-item matches, including 853 by hash and 25 by name. This is recorded matching evidence, not a fresh authentication or live-inventory test.",
+    "status": "Public source and previously published hosted application; external service availability is checked separately."
+  },
+  {
+    "id": "craftpath",
+    "title": "CraftPath: Path of Exile 2 Optimizer",
+    "summary": "CraftPath helps players make better decisions in a game where crafting an item can involve a large number of possible outcomes. The application calculates the odds of those outcomes and helps users compare their options before spending valuable resources. It is available as a browser application and as a downloadable version that uses live market prices. Building the calculation engine was only part of the work. I also had to manage releases, maintain versioned downloads, publish the repository, and make sure both versions stayed usable as the project changed.",
+    "skills": [
+      "Flask",
+      "Python",
+      "REST API",
+      "Render",
+      "GitHub CLI"
+    ],
+    "tags": [
+      "flask",
+      "python"
+    ],
+    "pathways": [
+      "software-engineering",
+      "ai-automation"
+    ],
+    "file": "case-study-craftpath.html",
+    "source": "https://craftpath.onrender.com",
+    "problem": "Crafting decisions combine uncertain outcomes, currency costs and changing market inputs.",
+    "implementation": "The project models crafting as a Markov decision process and uses value iteration to choose expected-cost paths. Market access is optional and local-only.",
+    "architecture": [
+      "Target and budget",
+      "Probability model and value iteration",
+      "Expected-cost decision support"
+    ],
+    "validation": "Repository describes a Monte Carlo comparison of expected costs. No new benchmark was run during this portfolio audit; market prices are not guaranteed.",
+    "status": "Public source; optimizer implementation documented. Live market features require the owner's local authorization and are not enabled by this portfolio."
+  },
+  {
+    "id": "beauty-storefront-and-merchant-platform",
+    "title": "Beauty Storefront and Merchant Platform",
+    "summary": "An online beauty store and the phone-friendly back office that runs it, built as two separate apps. Shoppers can browse, build routines, and try makeup shades on a photo in the browser, with photos staying on their own device. The owner manages products, stock, orders, and reports from a phone. I owned the product, the architecture decisions, the quality gates, and every release, and directed AI coding assistants to write the code. 1,408 automated tests passing locally as of Nov 23, 2026. Daily encrypted backups with a restore drill, and one full database recovery run and passed. Traced a database outage to a single background check and cut its data use from about 986 KB per call to about 12 bytes. Runs at $0 fixed monthly cost. Unlaunched. Code and preview are private.",
+    "skills": [
+      "Python",
+      "Flask",
+      "PostgreSQL",
+      "JavaScript",
+      "pytest",
+      "Playwright"
+    ],
+    "tags": [
+      "flask",
+      "python",
+      "sql"
+    ],
+    "pathways": [
+      "data-analytics",
+      "software-engineering",
+      "ai-automation",
+      "software-qa",
+      "business-operations"
+    ],
+    "file": "case-study-beauty-platform.html",
+    "source": ""
+  },
+  {
+    "id": "unphucked-money-body-and-life-app",
+    "title": "UNPHUCKED: Money, Body, and Life App",
+    "summary": "A phone app that takes the mental load out of money, health, and daily routines: one place for bills and budgets, workouts and food, and recurring chores, with a short list of what to do next. Built for people who are not comfortable with technology. Phone app in React Native (Expo) and TypeScript, server in Python with PostgreSQL. The design rule is that private financial and health records are encrypted on the user's phone so that the operator cannot read them. Moving every feature to that model is the current work, and it has not yet had an independent security review. Private Android beta builds exist with a built-in updater. On-phone verification is in progress and there is no iPhone build yet. As of Nov 19, 2026: 484 server tests and 281 phone tests passing, plus 20 tests of the phone talking to a live test server. Every status report separates built, tested, and verified on a device. I directed product, privacy requirements, and release approval, with AI coding assistants writing the code. Unlaunched. Code is private.",
+    "skills": [
+      "React Native",
+      "TypeScript",
+      "Python",
+      "PostgreSQL",
+      "Privacy by Design",
+      "Automated Testing"
+    ],
+    "tags": [
+      "python"
+    ],
+    "pathways": [
+      "ai-automation",
+      "software-qa",
+      "software-engineering"
+    ],
+    "file": "case-study-unphucked.html",
+    "source": ""
+  },
+  {
+    "id": "night-shift-working-title-co-op-physics-comedy-game",
+    "title": "Night Shift (working title): Co-op Physics Comedy Game",
+    "summary": "A cooperative 3D comedy game where players are night staff at a haunted museum, rebuilding exhibits before the morning inspection while things go wrong around them. Designed for 1 to 6 players. Built in Unity 6 with C#, with Python and PowerShell tooling and a scripted Blender pipeline for 3D assets. One full round is playable from start to finish. In multiplayer, the host decides outcomes, so when two players grab the same object at once exactly one wins. That was tested with two copies of the game running against each other under added network delay. Disruptive events come from a seeded system, so the same seed replays the same sequence and bugs can be reproduced. As of Nov 19, 2026: 145 automated tests passing locally (72 logic, 73 in-game), about 45,000 lines of C#. Newer work is still in testing. I directed design, quality gates, and releases, with an AI coding assistant writing most of the code. Windows only so far. Unlaunched. Code is private.",
+    "skills": [
+      "Unity 6",
+      "C#",
+      "Netcode",
+      "Python",
+      "Blender",
+      "Automated Testing"
+    ],
+    "tags": [
+      "unity"
+    ],
+    "pathways": [
+      "software-engineering",
+      "software-qa"
+    ],
+    "file": "case-study-night-shift.html",
+    "source": ""
+  },
+  {
+    "id": "does-genomic-ai-beat-the-cheap-baselines",
+    "title": "Does Genomic AI Beat the Cheap Baselines?",
+    "summary": "A self-funded research project testing whether a large AI model trained on DNA can predict the measured effect of DNA changes better than older, cheaper scoring methods. The first experiment used a public lab dataset of 3,893 single-letter changes in the BRCA1 gene (Findlay et al., Nature 2018). I ran a 7-billion-parameter DNA model (Evo 2) on one home graphics card, kept the big model frozen, and trained a small prediction layer on top. Scoring held out one whole region of the gene at a time across 12 regions, and every method was compared on the same 3,593 variants. Result: the established scores performed better. I reported that and stopped, with no tuning until something won. Data checks matched the published figures, with zero reference mismatches when placing variants on the genome. Computer analysis on lab data only, not clinical, not peer reviewed. AI assistants were used for engineering and review under my direction. Code is private.",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Evo 2",
+      "Bioinformatics",
+      "Research Methods"
+    ],
+    "tags": [
+      "bioinformatics",
+      "python",
+      "ml"
+    ],
+    "pathways": [
+      "ai-automation",
+      "bioinformatics",
+      "software-qa",
+      "software-engineering"
+    ],
+    "file": "case-study-genomic-ai.html",
+    "source": ""
+  },
+  {
+    "id": "biological-age-mortality",
+    "title": "Biological Age and Mortality Dashboard",
+    "summary": "This project asks whether a body that appears older than its actual age is also at greater risk of dying. I tested that question using data from 28,510 adults in the United States who were followed by the government for as long as 19 years. The biological age estimate uses nine routine blood measurements available through a standard laboratory panel. Each additional year of biological age was associated with about a 4.4 percent higher mortality hazard (hazard ratio 1.044). Biological age also predicted survival better than chronological age alone. The dashboard lets users filter the population by age and sex and compare the survival curves directly.",
+    "skills": [
+      "Streamlit",
+      "lifelines",
+      "Cox PH",
+      "Kaplan-Meier",
+      "Bioinformatics"
+    ],
+    "tags": [
+      "longevity",
+      "python",
+      "ml",
+      "bioinformatics",
+      "healthcare"
+    ],
+    "pathways": [
+      "ai-automation",
+      "bioinformatics"
+    ],
+    "file": "case-study-biological-age-mortality.html",
+    "source": "https://nhanes-phenoage-ojehtwzrwtgcich4ehcxvu.streamlit.app/",
+    "problem": "Assess whether a published biological-age score carries mortality information beyond chronological age.",
+    "implementation": "Implement the published PhenoAge formula, merge public NHANES follow-up and compare survival models with censoring.",
+    "architecture": [
+      "NHANES and mortality records",
+      "PhenoAge scoring and Cox model",
+      "Population-level survival reports"
+    ],
+    "validation": "Repository records 28,510 adults, 6,265 deaths and HR1.044 with 95% CI1.043-1.047; recorded C-index0.865 versus0.848 for age. This audit did not rerun the cohort analysis.",
+    "status": "Independent population-level research; no individual clinical prediction offered."
+  },
+  {
+    "id": "rna-sequencing",
+    "title": "RNA Sequencing Aging Explorer",
+    "summary": "This project looks at which genes behave differently in older brain tissue compared with younger brain tissue. I found 119 genes whose activity changed reliably with age. Many of the strongest changes involved the material that insulates nerve fibers and helps signals move through the brain. The interactive explorer lets users search for any gene and see how its activity changed between the two groups. It also provides a plain language explanation of the gene's function using information pulled from the national genetics database.",
+    "skills": [
+      "Streamlit",
+      "DESeq2",
+      "pydeseq2",
+      "Plotly",
+      "Bioinformatics"
+    ],
+    "tags": [
+      "longevity",
+      "python",
+      "bioinformatics"
+    ],
+    "pathways": [
+      "ai-automation",
+      "bioinformatics"
+    ],
+    "file": "case-study-rna-sequencing.html",
+    "source": "https://rnaseq-aging-de-jpkkcc38svluidpwzw3gag.streamlit.app/",
+    "problem": "Age-associated expression changes must be separated from noise across thousands of genes.",
+    "implementation": "Public human cortex counts are analyzed through pydeseq2 with multiple-testing correction and a gene-exploration dashboard.",
+    "architecture": [
+      "Public count matrix",
+      "DESeq2 and FDR correction",
+      "Tables and exploration dashboard"
+    ],
+    "validation": "Public repository records 119 genes at 5% FDR across 8 young and 10 aged donors. This small-cohort association does not establish causation.",
+    "status": "Public-data computational research; no wet-lab or clinical validation claimed."
+  },
+  {
+    "id": "longevity-evidence",
+    "title": "Longevity Intervention Evidence Explorer",
+    "summary": "Claims about supplements, diets, and fasting are everywhere, but the amount of attention an idea receives is not the same as the amount of evidence behind it. This tool grades longevity interventions using the same six criteria for every claim. It shows what has been tested in cells, animals, and humans, then compares the strength of that research with the intervention's popularity. Nothing receives the highest possible grade because that grade requires strong human research that follows people across an entire lifetime. No such study exists yet. Every score links back to the published research so users can review the evidence for themselves.",
+    "skills": [
+      "Streamlit",
+      "Plotly",
+      "Evidence grading",
+      "PubMed API"
+    ],
+    "tags": [
+      "longevity",
+      "python",
+      "bioinformatics"
+    ],
+    "pathways": [
+      "ai-automation",
+      "bioinformatics"
+    ],
+    "file": "case-study-longevity-evidence.html",
+    "source": "https://longevity-evidence-explorer-puhhzncbka5z6vyox8mhzx.streamlit.app/",
+    "problem": "Popular intervention claims need transparent evidence grading and traceable citations.",
+    "implementation": "A documented six-axis rubric grades curated interventions, while PubMed metadata queries support citation review.",
+    "architecture": [
+      "Curated evidence rows",
+      "Rubric and citation lookup",
+      "Explainable evidence dashboard"
+    ],
+    "validation": "Repository records 11 seed interventions and a rule preventing grade A without qualifying human outcome evidence. Grades reflect this project's rubric and require source review.",
+    "status": "Evidence-review demonstration; no medical advice or comprehensive literature coverage claimed."
+  },
+  {
+    "id": "dna-methylation",
+    "title": "DNA Methylation Aging Clock",
+    "summary": "This is the modeling work behind the interactive aging clock. The project starts with roughly 450,000 chemical markers measured along the DNA of 656 people. The model narrows those markers down to 176 that are most useful for predicting age. On a completely separate group of 689 people, the average error was 6.4 years; on the held out portion of the training data it was 5.7 years. The separate group is the result that matters, because that data played no role in building the model. As an additional check, many of the markers selected by the model overlap with markers used by an established published aging clock. That overlap suggests the model identified a meaningful biological signal instead of only fitting patterns that were unique to its training data.",
+    "skills": [
+      "Python",
+      "scikit-learn",
+      "Elastic Net",
+      "pandas",
+      "Bioinformatics"
+    ],
+    "tags": [
+      "longevity",
+      "python",
+      "ml",
+      "bioinformatics"
+    ],
+    "pathways": [
+      "ai-automation",
+      "bioinformatics"
+    ],
+    "file": "case-study-dna-methylation.html",
+    "source": "https://github.com/brandonduplantier-juice/aging-clock",
+    "problem": "A model must predict age beyond the training samples without presenting a research estimate as a clinical test.",
+    "implementation": "Public methylation cohorts, training-fold scaling and ElasticNetCV lead to a sparse CpG signature, followed by held-out and independent-cohort evaluation.",
+    "architecture": [
+      "Public methylation data",
+      "Training-only fitting and frozen model",
+      "Held-out and external evaluation"
+    ],
+    "validation": "Repository-recorded MAE: 5.65 years held out and 6.36 years in an independent 689-person cohort. These are reported research artifacts, not results from retraining in this audit.",
+    "status": "Independent public-data research and demonstration; not a clinical diagnostic."
+  },
+  {
+    "id": "single-cell",
+    "title": "Single Cell Aging Pathway Analysis",
+    "summary": "Aging does not affect every part of the body in the same way. It can even affect different cell types inside the same organ differently. This project examines mouse lung tissue one cell type at a time and compares age related changes across 11 cell types. The main methodological decision is just as important as the biological result. Individual cells from the same animal are not independent observations. Treating them as if they came from separate animals can make weak patterns appear statistically significant. This analysis groups the cells by animal and treats each animal as the unit of comparison, which avoids that mistake.",
+    "skills": [
+      "Python",
+      "pydeseq2",
+      "AnnData",
+      "Pseudobulk",
+      "Bioinformatics"
+    ],
+    "tags": [
+      "longevity",
+      "python",
+      "bioinformatics"
+    ],
+    "pathways": [
+      "ai-automation",
+      "bioinformatics"
+    ],
+    "file": "case-study-single-cell.html",
+    "source": "https://brandon-single-cell-aging.streamlit.app/",
+    "problem": "Treating every cell as an independent replicate can produce overconfident aging findings.",
+    "implementation": "Aggregate counts by animal and cell type before pseudobulk differential expression; retain source cell annotations.",
+    "architecture": [
+      "Public annotated cells",
+      "Pseudobulk per animal",
+      "Differential expression and summaries"
+    ],
+    "validation": "The repository documents pseudobulk methods and required input files. Numeric findings depend on an actual tissue run; no new dataset download or analysis was performed here.",
+    "status": "Research pipeline and dashboard; mouse results do not establish human outcomes."
+  },
+  {
+    "id": "building-for-a-search-and-rescue-team-in-western-alaska",
+    "title": "Building for a Search and Rescue Team in Western Alaska",
+    "summary": "My current work, for a search and rescue organization covering a remote part of western Alaska with no roads in. Six tools, each answering one question a search leader actually asks. The one I am most pleased with closed a gap that left iPhone users unable to either see or file a casualty request, because their version of the mapping app does not have that feature and cannot be modified. Rather than wait for a vendor, two small services use plain map markers as the transport, and the parser can tell the difference between a blank template and someone typing in a hurry, so it neither files an empty casualty nor throws away a real one. The rest covers a coverage model that reports a probability and refuses to declare an area searched, a callout report that will not claim a pattern until enough data supports it and hides counts small enough to identify a person in a small village, a vitals framework that raises attention but never calls an emergency on its own, and a crew board whose login fails closed because the alternative to a broken feature is a location leak. Published with the organization’s approval.",
+    "skills": [
+      "Python",
+      "SQL",
+      "Data Privacy",
+      "Small Samples",
+      "Systems Integration",
+      "Testing",
+      "Search and Rescue"
+    ],
+    "tags": [
+      "operational",
+      "python",
+      "sql",
+      "healthcare"
+    ],
+    "pathways": [
+      "data-analytics",
+      "ai-automation",
+      "software-qa",
+      "software-engineering",
+      "business-operations"
+    ],
+    "file": "case-study-qsar.html",
+    "source": ""
+  },
+  {
+    "id": "alterations-client-analytics",
+    "title": "Client Analytics for Alterations by Josetta",
+    "summary": "This is the client project I have worked on the longest. Since 2018, I have managed the analytics for a local alterations and tailoring shop. I built the website, set up the tracking, and create the reports the owner uses to decide when and where to advertise. Annual visits grew from 927 in 2018 to 3,020 in 2025, even with the shop receiving zero website visits for two straight months during the 2020 shutdown. Over time, the website also collected 399 contacts from people who had reached out to the business. We started using that list based on the business calendar, sending emails before prom and wedding season and during slower months when the shop had open capacity. Direct traffic later passed Google for the first time, which is consistent with more returning customers visiting the site. The full case study explains why that pattern matters, what it suggests, and why it cannot prove the emails caused the increase.",
+    "skills": [
+      "Google Analytics",
+      "Seasonality",
+      "Funnel Analysis",
+      "Campaign Attribution",
+      "Data Quality",
+      "Client Reporting"
+    ],
+    "tags": [
+      "digital",
+      "sql",
+      "python",
+      "healthcare"
+    ],
+    "pathways": [
+      "data-analytics",
+      "ai-automation",
+      "business-operations"
+    ],
+    "file": "case-study-alterations.html",
+    "source": ""
+  },
+  {
+    "id": "what-the-readmissions-program-cannot-see",
+    "title": "What the Readmissions Program Cannot See",
+    "summary": "Medicare penalizes hospitals when too many patients return within 30 days of being discharged. I analyzed the government's results file for 3,055 hospitals to see what the scoring system measures and what it leaves out. More than one third of the records have no score because a hospital needs at least 25 qualifying patients before Medicare will grade it. That rule removes many small and rural hospitals from the program's view. The system also compares hospitals with one another instead of using a fixed standard, which means roughly half of graded hospitals will remain on the wrong side of the line even if care improves across the country. Finally, a hospital that performs badly for one condition is only slightly more likely to perform badly for another. That raises questions about treating six loosely related conditions as one measure of overall hospital quality. The analysis was built with SQL and Python, and the full code is published with the project.",
+    "skills": [
+      "SQL",
+      "DuckDB",
+      "Python",
+      "pandas",
+      "Missing Data",
+      "Health Policy",
+      "CMS HRRP"
+    ],
+    "tags": [
+      "sql",
+      "python",
+      "healthcare"
+    ],
+    "pathways": [
+      "data-analytics",
+      "ai-automation"
+    ],
+    "file": "case-study-hrrp.html",
+    "source": ""
+  },
+  {
+    "id": "hospital-readmission-analysis-in-six-tools",
+    "title": "Hospital Readmission Analysis in Six Tools",
+    "summary": "A readmission happens when a patient returns to the hospital within 30 days of being discharged. Hospitals can be penalized when their readmission rates are too high. This project looks at which patients appear most at risk and answers the same question in six different tools. The dataset is a synthetic practice dataset containing 300 patients and was designed to resemble the structure of the Medicare program. The logistic regression compared readmission odds across diagnoses. Results come from a synthetic practice dataset and do not establish effects in real patients. Patients with a follow up appointment also appeared less likely to return, but the difference was not large enough to support a confident conclusion. I reported that uncertainty instead of presenting the pattern as a proven result.",
+    "skills": [
+      "R",
+      "Logistic Regression",
+      "Odds Ratios",
+      "scikit-learn",
+      "SQL",
+      "Power BI",
+      "DAX",
+      "Looker Studio",
+      "Excel",
+      "ROC / AUC"
+    ],
+    "tags": [
+      "r",
+      "python",
+      "sql",
+      "power-bi",
+      "tableau",
+      "ml",
+      "healthcare",
+      "excel",
+      "looker",
+      "sheets",
+      "dax"
+    ],
+    "pathways": [
+      "data-analytics",
+      "ai-automation",
+      "business-operations"
+    ],
+    "file": "case-study-hospital-readmission-analysis-in-six-tools.html",
+    "source": ""
+  },
+  {
+    "id": "employee-attrition-risk-dashboard",
+    "title": "Employee Attrition Risk Dashboard",
+    "summary": "This dashboard looks at which employees are most likely to leave and where turnover is creating the greatest risk. I scored each employee using eight factors commonly connected with attrition, including overtime, pay, job satisfaction, and time with the company. I then built an interactive dashboard so managers could filter the results by department and explore the factors behind each score. Sales and Marketing showed 28 percent turnover, which was 13 percentage points above the company's 15 percent target.",
+    "skills": [
+      "Python",
+      "Power BI",
+      "DAX",
+      "RANKX",
+      "HR Analytics"
+    ],
+    "tags": [
+      "power-bi",
+      "python",
+      "dax"
+    ],
+    "pathways": [
+      "data-analytics",
+      "ai-automation",
+      "business-operations"
+    ],
+    "file": "case-study-employee-attrition-risk-dashboard.html",
+    "source": "https://github.com/brandonduplantier-juice/python-portfolio/tree/main/HR-Attrition-PowerBI"
+  },
+  {
+    "id": "google-places-lead-sourcing-pipeline",
+    "title": "Google Places Lead Sourcing Pipeline",
+    "summary": "I built this tool to find potential clients for my own consulting practice. It runs daily, searches business listings across 1,037 cities in 38 states, and records the results in a spreadsheet that tracks outreach and follow up. The hardest part is not collecting the businesses. It is keeping the results clean. Nearby cities often return the same listings, so the pipeline has to recognize duplicate businesses and avoid counting them more than once. This is a production tool I use for my own work, not a practice exercise.",
+    "skills": [
+      "Python",
+      "REST APIs",
+      "Google Places API",
+      "Deduplication",
+      "Data Validation",
+      "Apps Script",
+      "Scheduled Jobs"
+    ],
+    "tags": [
+      "python",
+      "sql",
+      "pipelines"
+    ],
+    "pathways": [
+      "data-analytics",
+      "ai-automation",
+      "business-operations"
+    ],
+    "file": "case-study-google-places-lead-sourcing-pipeline.html",
+    "source": "https://github.com/brandonduplantier-juice/python-portfolio"
+  },
+  {
+    "id": "sql-analytics",
+    "title": "SQL Analytics Portfolio",
+    "summary": "This project answers six business questions across four databases and uses the SQL techniques an analyst works with regularly. The most useful finding came from a mobile game dataset. A group of 210 players generated 52 percent of all revenue while representing only 9 percent of the players who spent money. That level of concentration changes how a company should think about its customers, retention strategy, and the risks of relying on a small group for most of its revenue.",
+    "skills": [
+      "PostgreSQL",
+      "CTEs",
+      "Window Functions",
+      "CASE",
+      "DATE_TRUNC"
+    ],
+    "tags": [
+      "sql"
+    ],
+    "pathways": [
+      "data-analytics"
+    ],
+    "file": "case-study-sql-analytics.html",
+    "source": "https://github.com/brandonduplantier-juice/python-portfolio/tree/main/SQL-Analytics-Portfolio",
+    "problem": "Business questions require joins, clear aggregation logic and defensible grouping.",
+    "implementation": "Six analytical queries span four PostgreSQL datasets, using CTEs, window functions, conditional aggregation and date bucketing.",
+    "architecture": [
+      "Course datasets",
+      "PostgreSQL analytical queries",
+      "Segment and trend reports"
+    ],
+    "validation": "Public SQL files and README document execution in SQLPad in July2025. Query artifacts support project-level SQL evidence, not database administration tenure.",
+    "status": "Coursework and portfolio analysis."
+  },
+  {
+    "id": "global-happiness-dashboard",
+    "title": "Global Happiness Dashboard",
+    "summary": "This Tableau dashboard explores reported happiness across 156 countries and compares it with national wealth. Users can select a country, examine its individual results, and use the trend line to see how much of the difference in happiness can be explained by income. The project was built to be explored interactively rather than read as a fixed report.",
+    "skills": [
+      "Tableau",
+      "Choropleth Map",
+      "Trend Line",
+      "Python Prep"
+    ],
+    "tags": [
+      "tableau",
+      "python"
+    ],
+    "pathways": [
+      "data-analytics",
+      "ai-automation"
+    ],
+    "file": "case-study-global-happiness-dashboard.html",
+    "source": "https://public.tableau.com/views/global_happiness_dashboard/GlobalHappinessDashboard2019"
+  },
+  {
+    "id": "grammy-website-analytics",
+    "title": "Grammy Website Analytics",
+    "summary": "This was one of my earlier analytics projects. It explores Grammy Awards data to look for patterns in who receives nominations and who wins. The analysis is straightforward, but the dataset gave me useful experience cleaning inconsistent information and turning it into charts that could answer a clear question. I keep it in the portfolio because it shows where I started and how my work has developed since then.",
+    "skills": [
+      "Python",
+      "Pandas",
+      "Matplotlib",
+      "Jupyter"
+    ],
+    "tags": [
+      "python"
+    ],
+    "pathways": [
+      "ai-automation"
+    ],
+    "file": "case-study-grammy-website-analytics.html",
+    "source": "https://github.com/brandonduplantier-juice/python-portfolio/tree/main/Grammys%20-%20Website%20Analytics%20Project"
+  },
+  {
+    "id": "python-livelab-exercises",
+    "title": "Python LiveLab Exercises",
+    "summary": "These are practice exercises from my coursework covering the fundamentals of working with data in Python. They include basic cleaning, transformation, analysis, and problem solving. I include them for completeness and to show the foundation behind the larger projects, not as one of the main portfolio highlights.",
+    "skills": [
+      "Python",
+      "Data Wrangling",
+      "Jupyter"
+    ],
+    "tags": [
+      "python"
+    ],
+    "pathways": [
+      "ai-automation"
+    ],
+    "file": "case-study-python-livelab-exercises.html",
+    "source": "https://github.com/brandonduplantier-juice/python-portfolio/tree/main/LiveLab"
+  },
+  {
+    "id": "skillbuilder-series",
+    "title": "SkillBuilder Series",
+    "summary": "This nine part coursework series moves from basic data cleaning into statistical analysis and visualization. The exercises use sales, retail, and bike sharing data to build each skill in sequence. I keep the series in the portfolio to show the progression from early practice work to the larger independent and client projects above.",
+    "skills": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Seaborn"
+    ],
+    "tags": [
+      "python"
+    ],
+    "pathways": [
+      "ai-automation"
+    ],
+    "file": "case-study-skillbuilder-series.html",
+    "source": "https://github.com/brandonduplantier-juice/python-portfolio/tree/main/SkillBuilder-01"
+  },
+  {
+    "id": "omega",
+    "title": "Omega: Engineering Workflow Framework",
+    "summary": "A local Python framework separating planning, task state, routing and resource policy.",
+    "skills": [
+      "Python",
+      "SQLite",
+      "Workflow Design",
+      "AI-Assisted Development"
+    ],
+    "tags": [
+      "python"
+    ],
+    "pathways": [
+      "ai-automation",
+      "software-engineering",
+      "business-operations"
+    ],
+    "file": "case-study-omega.html",
+    "source": "",
+    "problem": "AI-assisted engineering needs explicit task state, routing and control over consequential actions.",
+    "implementation": "Local Python modules separate planning, execution adapters, resource governance, policy, workspace handling and a SQLite task store.",
+    "architecture": [
+      "Owner objective",
+      "Planner and policy/resource governor",
+      "Adapters, task store and briefing"
+    ],
+    "validation": "Module structure and version0.5.0 were inspected locally. Historical reports contain broader claims, but this case does not treat them as proof of current unattended reliability.",
+    "status": "Private development framework. No uptime, autonomous completion rate or performance advantage is asserted."
+  },
+  {
+    "id": "new-normal",
+    "title": "New Normal: Private Android Health App",
+    "summary": "Local-first recording, reviewable nutrition workflows and recovery boundaries.",
+    "skills": [
+      "Android",
+      "Data Validation",
+      "Software Testing",
+      "Documentation"
+    ],
+    "tags": [
+      "operational"
+    ],
+    "pathways": [
+      "software-engineering",
+      "software-qa",
+      "bioinformatics"
+    ],
+    "file": "case-study-new-normal.html",
+    "source": "",
+    "problem": "Health and routine records need understandable workflows, local storage and reliable recovery.",
+    "implementation": "An Android app supports food, training, progress and health recording. Documented release8.3.3 separates recipe ingredients, yield and nutrition and retains compatible record storage.",
+    "architecture": [
+      "User-entered records",
+      "Local Android workflows and protected storage",
+      "Reviewable history and backup"
+    ],
+    "validation": "Private README records emulator/CI acceptance for8.3.3, including source/signing/upgrade recovery checks. Physical Samsung verification, real external services and clinical certification remain unperformed.",
+    "status": "Private beta. Records inputs; no treatment, dose recommendation, rejection-risk model or clinical clearance claimed."
+  },
+  {
+    "id": "warframe-research",
+    "title": "Warframe Simulation and Build Research",
+    "summary": "Reproducible simulation checks with provenance and explicit real-game limits.",
+    "skills": [
+      "Python",
+      "Simulation",
+      "Automated Testing",
+      "Data Provenance"
+    ],
+    "tags": [
+      "python"
+    ],
+    "pathways": [
+      "software-engineering",
+      "software-qa",
+      "ai-automation",
+      "data-analytics"
+    ],
+    "file": "case-study-warframe-research.html",
+    "source": "",
+    "problem": "Build comparisons need reproducible assumptions and clear separation between modeled mechanics and measured game behavior.",
+    "implementation": "Python simulation and research-data modules support scenario compilation, regression checks and build comparison with provenance restrictions.",
+    "architecture": [
+      "Permitted reference inputs",
+      "Versioned simulation and constraints",
+      "Comparisons and validation report"
+    ],
+    "validation": "Recorded validation report dated December2:301 original-suite tests and3918 configuration tests, plus7976 subtests; real-game tests0. These are existing report values, not tests rerun by this portfolio task.",
+    "status": "Private unofficial fan research. Code checks do not establish game parity or a level-cap clear."
+  },
+  {
+    "id": "controller-software",
+    "title": "Left-Handed Controller Software",
+    "summary": "Input parsing, calibration, remapping and safety validation in a private Windows application.",
+    "skills": [
+      ".NET / WPF",
+      "Requirements",
+      "Software Testing",
+      "Documentation"
+    ],
+    "tags": [
+      "operational"
+    ],
+    "pathways": [
+      "software-engineering",
+      "software-qa"
+    ],
+    "file": "case-study-controller-software.html",
+    "source": "",
+    "problem": "A left-hand controller and right-hand mouse need predictable remapping, calibration and safe release behavior.",
+    "implementation": "The private Windows .NET/WPF project separates device parsing, device-independent models, mapping, Windows output and a simulator.",
+    "architecture": [
+      "HID or simulated input",
+      "Calibration, mapping and safety rules",
+      "Windows output and diagnostics"
+    ],
+    "validation": "README records365 passing tests for the November30 baseline. Physical hardware behavior and measured hardware latency are explicitly unverified; in-memory benchmarks are not device latency.",
+    "status": "Private Founder Edition, software-only development. Hardware work suspended; no game-policy approval or universal compatibility claimed."
+  },
+  {
+    "id": "amazon-sourcing",
+    "title": "Amazon Sourcing Intelligence MVP",
+    "summary": "Schema validation and human-reviewed sourcing decisions without automatic purchases.",
+    "skills": [
+      "Python",
+      "Data Validation",
+      "Workflow Design",
+      "Documentation"
+    ],
+    "tags": [
+      "python"
+    ],
+    "pathways": [
+      "business-operations",
+      "data-analytics",
+      "ai-automation"
+    ],
+    "file": "case-study-amazon-sourcing.html",
+    "source": "",
+    "problem": "Product candidates need structured comparison before a human considers a buying decision.",
+    "implementation": "Private MVP documentation defines approved CSV/API ingestion, product matching, estimated economics and human review. Airtable schema and CSV validation artifacts support workflow design.",
+    "architecture": [
+      "Approved CSV or API input",
+      "Schema checks and estimated ranking",
+      "Human decision and feedback"
+    ],
+    "validation": "README and validator/schema artifacts were inspected. No verified profit, live automation deployment, purchase execution or Make/Zapier proficiency is inferred from the proposed stack.",
+    "status": "Private research/MVP. No scraping, automatic buying or guaranteed profitability."
+  },
+  {
+    "id": "funding-workflows",
+    "title": "Funding and Business Workflow Operations",
+    "summary": "Evidence, eligibility and follow-up tracking with private business details withheld.",
+    "skills": [
+      "Research",
+      "Documentation",
+      "Workflow Design",
+      "Data Quality"
+    ],
+    "tags": [
+      "operational"
+    ],
+    "pathways": [
+      "business-operations",
+      "ai-automation"
+    ],
+    "file": "case-study-funding-workflows.html",
+    "source": "",
+    "problem": "Funding and business tasks need organized evidence, requirements and follow-up ownership.",
+    "implementation": "Owner-directed application and business workflow records separate source evidence, eligibility, drafts, approvals and outcomes.",
+    "architecture": [
+      "Public requirements",
+      "Evidence checklist and review",
+      "Owner-approved action and outcome log"
+    ],
+    "validation": "Existing dated correspondence and workflow records establish preparation and tracking activity. No funding award, investor commitment or revenue outcome is claimed.",
+    "status": "Active business operations work. Private plans, contacts, application answers and financial data are excluded."
+  },
+  {
+    "id": "financial-tracking",
+    "title": "Independent Financial Tracking",
+    "summary": "Django/PostgreSQL record import, duplicate detection and guarded financial workflow design.",
+    "skills": [
+      "Data Quality",
+      "Documentation"
+    ],
+    "tags": [
+      "operational"
+    ],
+    "pathways": [
+      "business-operations",
+      "data-analytics"
+    ],
+    "file": "case-study-financial-tracking.html",
+    "source": "",
+    "problem": "Personal money workflows need clear records and reconciliation without exposing personal financial data.",
+    "implementation": "A private Django application uses PostgreSQL, authenticated HTMX pages and database-backed charts. Documented workflows include CSV import, duplicate detection, reconciliation and reviewable record changes. No personal records or live account links are published.",
+    "architecture": [
+      "Owner-entered sample records",
+      "Tracking and validation workflow",
+      "Reviewable summaries"
+    ],
+    "validation": "The private README records local/PostgreSQL tests and a synthetic desktop/mobile journey. That is existing recorded evidence, not a test rerun in this audit. No household amounts, credentials or real records are used in the public example.",
+    "status": "Private household application with documented deployment. No public signup, automated trading, bank connection or guarantee of free-tier availability."
+  },
+  {
+    "id": "fame",
+    "title": "Community Workflow Automation",
+    "summary": "Consent-aware modular automation, documented without private community records.",
+    "skills": [
+      "Python",
+      "Workflow Design",
+      "AI-Assisted Development"
+    ],
+    "tags": [
+      "python"
+    ],
+    "pathways": [
+      "software-engineering",
+      "ai-automation"
+    ],
+    "file": "case-study-fame.html",
+    "source": "",
+    "problem": "Community automation needs explicit scope and consent boundaries across multiple modules.",
+    "implementation": "Private Python application documentation describes opt-in community features, temporary voice modules and a fictional no-stakes ledger.",
+    "architecture": [
+      "Explicit module scope",
+      "Python services and persistence",
+      "Community commands and audit records"
+    ],
+    "validation": "README describes test and migration commands. Passing local tests alone do not establish Discord deployment; no new test count or deployed user scale is claimed.",
+    "status": "Private release-candidate project; source, community identities and private records withheld."
+  }
+]

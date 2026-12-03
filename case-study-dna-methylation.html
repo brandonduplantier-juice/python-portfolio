@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   DNA Methylation Aging Clock | Brandon Duplantier
+  </title>
+  <link href="evidence.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <main>
+   <nav aria-label="Portfolio navigation">
+    <a href="index.html">
+     Portfolio
+    </a>
+    <a href="skills.html">
+     Skills and evidence
+    </a>
+    <a href="qualifications.html">
+     Education and training
+    </a>
+    <a href="mailto:brandon.duplantier@gmail.com">
+     Contact
+    </a>
+   </nav>
+   <p class="eyebrow">
+    Evidence case study
+   </p>
+   <h1>
+    DNA Methylation Aging Clock
+   </h1>
+   <p class="note">
+    Independent public-data research and demonstration; not a clinical diagnostic.
+   </p>
+   <nav aria-label="Case study contents">
+    <a href="#section-0">
+     Executive summary
+    </a>
+    <a href="#section-1">
+     Problem being solved
+    </a>
+    <a href="#section-2">
+     Project objectives
+    </a>
+    <a href="#section-3">
+     My responsibilities and contributions
+    </a>
+    <a href="#section-4">
+     Technologies used
+    </a>
+    <a href="#section-5">
+     System architecture
+    </a>
+    <a href="#section-6">
+     Implementation approach
+    </a>
+    <a href="#section-7">
+     Challenges and solutions
+    </a>
+    <a href="#section-8">
+     Verified testing and validation
+    </a>
+    <a href="#section-9">
+     Performance metrics and evidence limits
+    </a>
+    <a href="#section-10">
+     Demonstration and diagrams
+    </a>
+    <a href="#section-11">
+     Relevant professional skills
+    </a>
+    <a href="#section-12">
+     Source and demonstration links
+    </a>
+    <a href="#section-13">
+     Current project status
+    </a>
+    <a href="#section-14">
+     Proposed future development
+    </a>
+    <a href="#section-15">
+     AI-assisted development disclosure
+    </a>
+   </nav>
+   <section id="section-0">
+    <h2>
+     Executive summary
+    </h2>
+    <p>
+     This is the modeling work behind the interactive aging clock. The project starts with roughly 450,000 chemical markers measured along the DNA of 656 people. The model narrows those markers down to 176 that are most useful for predicting age. On a completely separate group of 689 people, the average error was 6.4 years; on the held out portion of the training data it was 5.7 years. The separate group is the result that matters, because that data played no role in building the model. As an additional check, many of the markers selected by the model overlap with markers used by an established published aging clock. That overlap suggests the model identified a meaningful biological signal instead of only fitting patterns that were unique to its training data.
+    </p>
+   </section>
+   <section id="section-1">
+    <h2>
+     Problem being solved
+    </h2>
+    <p>
+     A model must predict age beyond the training samples without presenting a research estimate as a clinical test.
+    </p>
+   </section>
+   <section id="section-2">
+    <h2>
+     Project objectives
+    </h2>
+    <p>
+     Produce reviewable outputs, preserve source traceability and document the limits of the implementation.
+    </p>
+   </section>
+   <section id="section-3">
+    <h2>
+     My responsibilities and contributions
+    </h2>
+    <p>
+     Independent owner-directed work: requirements, decisions, review and validation are described in the project record. AI coding assistance is disclosed where documented; repository artifacts alone do not establish unaided proficiency in every implementation language.
+    </p>
+   </section>
+   <section id="section-4">
+    <h2>
+     Technologies used
+    </h2>
+    <div class="skills">
+     <a href="skills.html#python">
+      Python
+     </a>
+     <a href="skills.html#scikit-learn">
+      scikit-learn
+     </a>
+     <a href="skills.html#elastic-net">
+      Elastic Net
+     </a>
+     <a href="skills.html#pandas">
+      pandas
+     </a>
+     <a href="skills.html#bioinformatics">
+      Bioinformatics
+     </a>
+    </div>
+   </section>
+   <section id="section-5">
+    <h2>
+     System architecture
+    </h2>
+    <svg aria-label="Public methylation data → Training-only fitting and frozen model → Held-out and external evaluation" role="img" viewbox="0 0 960 170">
+     <title>
+      Public methylation data → Training-only fitting and frozen model → Held-out and external evaluation
+     </title>
+     <rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="10" y="35">
+     </rect>
+     <text fill="#141c24" font-size="15" text-anchor="middle" x="157" y="70">
+      Public methylation data
+     </text>
+     <text font-size="23" x="310" y="90">
+      →
+     </text>
+     <rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="330" y="35">
+     </rect>
+     <text fill="#141c24" font-size="15" text-anchor="middle" x="477" y="70">
+      Training-only fitting and frozen
+     </text>
+     <text font-size="23" x="630" y="90">
+      →
+     </text>
+     <rect fill="#fff" height="90" rx="12" stroke="#17486b" width="295" x="650" y="35">
+     </rect>
+     <text fill="#141c24" font-size="15" text-anchor="middle" x="797" y="70">
+      Held-out and external evaluation
+     </text>
+    </svg>
+   </section>
+   <section id="section-6">
+    <h2>
+     Implementation approach
+    </h2>
+    <p>
+     Public methylation cohorts, training-fold scaling and ElasticNetCV lead to a sparse CpG signature, followed by held-out and independent-cohort evaluation.
+    </p>
+   </section>
+   <section id="section-7">
+    <h2>
+     Challenges and solutions
+    </h2>
+    <p>
+     The record emphasizes traceable inputs, reproducible decisions and honest separation of modeled or tested behavior from real-world outcomes. Project-specific examples remain in the full write-up or linked artifacts.
+    </p>
+   </section>
+   <section id="section-8">
+    <h2>
+     Verified testing and validation
+    </h2>
+    <p>
+     Repository-recorded MAE: 5.65 years held out and 6.36 years in an independent 689-person cohort. These are reported research artifacts, not results from retraining in this audit.
+    </p>
+   </section>
+   <section id="section-9">
+    <h2>
+     Performance metrics and evidence limits
+    </h2>
+    <p>
+     Only metrics explicitly identified in the validation section or preserved dated write-up are reported. No additional performance improvement, user adoption or business outcome is claimed.
+    </p>
+   </section>
+   <section id="section-10">
+    <h2>
+     Demonstration and diagrams
+    </h2>
+    <p>
+     The architecture diagram above is an explanatory schematic, not proof of a deployed system. Existing demonstrations and screenshots remain in the preserved write-up or linked public artifacts.
+    </p>
+   </section>
+   <section id="section-11">
+    <h2>
+     Relevant professional skills
+    </h2>
+    <p>
+     AI and automation · Bioinformatics and computational biology
+    </p>
+   </section>
+   <section id="section-12">
+    <h2>
+     Source and demonstration links
+    </h2>
+    <a href="https://github.com/brandonduplantier-juice/aging-clock" rel="noopener noreferrer">
+     Previously published project source or demonstration
+    </a>
+   </section>
+   <section id="section-13">
+    <h2>
+     Current project status
+    </h2>
+    <p>
+     Independent public-data research and demonstration; not a clinical diagnostic.
+    </p>
+   </section>
+   <section id="section-14">
+    <h2>
+     Proposed future development
+    </h2>
+    <p>
+     Proposed next steps: keep validation evidence current, resolve the specific limitations in the project record and document user or runtime checks before claiming broader completion. These are proposed directions, not completed features.
+    </p>
+   </section>
+   <section id="section-15">
+    <h2>
+     AI-assisted development disclosure
+    </h2>
+    <p>
+     AI assistance is part of the documented development workflow. Requirements, review and validation work are distinguished from unaided coding proficiency. No automated test count is a substitute for independent clinical, security, hardware or real-world validation.
+    </p>
+   </section>
+   <footer>
+    Brandon Duplantier ·
+    <a href="index.html#career-pathways">
+     Targeted resumes
+    </a>
+    · Evidence reviewed December 2, 2026. Private source and personal data are excluded.
+   </footer>
+  </main>
+ </body>
+</html>
