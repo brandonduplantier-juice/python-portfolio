@@ -89,7 +89,7 @@ def render(check=False):
     }
     form='<form id="sample-filters" class="sample-filters" role="search" aria-label="Work samples" hidden><label>Search work samples<input name="q" type="search" placeholder="Try offline, SQL or mobile"></label>'
     for key, values in options.items():
-        form+=f'<label>{key.title()}<select name="{key}"><option value="">All {key}s</option>'
+        form+=f'<label>{key.title()}<select name="{key}"><option value="">All {"technologies" if key == "technology" else key+"s"}</option>'
         for value in values:
             val,label=value if isinstance(value,tuple) else (value,value)
             form+=f'<option value="{e(val)}">{e(label)}</option>'
