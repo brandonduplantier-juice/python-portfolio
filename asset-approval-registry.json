@@ -571,7 +571,7 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "studio/beauty.js": {
-      "sha256": "9368bf4874ff827a45e572a21f17ee45064eb77e830a1169dc632a6420500c78",
+      "sha256": "f76ff6599f5045becc55c5f3db212eecb06f8aadf72e47a7f5aef81fd857084b",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
@@ -621,7 +621,7 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "studio/intelligence.js": {
-      "sha256": "f507b41444a472b0de759cd00ebc2ea6091bebaf0991d6dbd6d22bef29e28c83",
+      "sha256": "cdf591df3d2b0bc092be663d1fe74e4bd5cf4a7fb1cdfbb88b878f4bbdde958c",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },

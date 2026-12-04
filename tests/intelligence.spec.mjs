@@ -13,8 +13,8 @@ for(const width of [320,768,1440])test(`flagship timelines and explicit gates at
   await page.goto(base+'sample-resource-gate.html');await expect(page.locator('#gate-result')).toHaveAttribute('data-state','held');
   await page.locator('[name="permission"]').check();await expect(page.locator('#gate-result')).toHaveAttribute('data-state','eligible');
   await page.locator('[name="requested"]').fill('11');await expect(page.locator('#gate-result')).toHaveAttribute('data-state','held');
-  await page.locator('[name="requested"]').fill('');await expect(page.locator('#gate-result')).toHaveAttribute('data-state','invalid');
+  await page.locator('[name="requested"]').fill('');await expect(page.locator('#gate-result')).toHaveAttribute('data-state','invalid');await page.getByRole('button',{name:'Reset example'}).click();await expect(page.locator('#gate-result')).toHaveAttribute('data-state','held');await expect(page.locator('[name=permission]')).not.toBeChecked();
   await page.goto(base+'sample-evidence-gate.html');await page.locator('[name="evidence"]').check();await page.locator('[name="approval"]').check();await expect(page.locator('#gate-result')).toHaveAttribute('data-state','proposal');
-  await page.locator('[name="privateRecord"]').check();await expect(page.locator('#gate-result')).toHaveAttribute('data-state','private');await page.locator('[name="privateRecord"]').uncheck();await page.locator('[name="outdated"]').check();await expect(page.locator('#gate-result')).toHaveAttribute('data-state','held');
+  await page.locator('[name="privateRecord"]').check();await expect(page.locator('#gate-result')).toHaveAttribute('data-state','private');await page.locator('[name="privateRecord"]').uncheck();await page.locator('[name="outdated"]').check();await expect(page.locator('#gate-result')).toHaveAttribute('data-state','held');await page.getByRole('button',{name:'Reset example'}).click();await expect(page.locator('[name=evidence]')).not.toBeChecked();await expect(page.locator('[name=approval]')).not.toBeChecked();
   await page.screenshot({path:info.outputPath('publication-gate-'+width+'.png')});expect(errors).toEqual([]);
 });

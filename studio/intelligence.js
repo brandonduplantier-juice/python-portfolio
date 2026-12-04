@@ -9,5 +9,5 @@ if(form){
       result.dataset.state=status.state;result.textContent=status.state.toUpperCase()+': '+status.reason;
     } catch(error){result.dataset.state='invalid';result.textContent=error.message;}
   }
-  form.addEventListener('input',update);form.addEventListener('submit',event=>event.preventDefault());form.addEventListener('reset',()=>queueMicrotask(update));update();
+  form.addEventListener('input',update);form.addEventListener('submit',event=>event.preventDefault());form.addEventListener('reset',()=>requestAnimationFrame(update));update();
 }

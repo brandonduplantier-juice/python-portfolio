@@ -6,5 +6,5 @@ import('./beauty-models.mjs').then(({validateCatalog,previewState})=>{
     demo.addEventListener('input',update);demo.querySelector('#beauty-reset').addEventListener('click',()=>{colour.value='#ac5d7c';intensity.value='70';demo.querySelector('[value=before]').checked=true;update();});update();
   }
   const form=document.querySelector('[data-merchant]');
-  if(form){const result=document.querySelector('#merchant-result');const update=()=>{const state=validateCatalog(Object.fromEntries(new FormData(form)));result.textContent=state.valid?'Valid fictional record. No data has been saved.':state.errors.join('. ');result.dataset.valid=String(state.valid);};form.addEventListener('input',update);form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('reset',()=>queueMicrotask(update));update();}
+  if(form){const result=document.querySelector('#merchant-result');const update=()=>{const state=validateCatalog(Object.fromEntries(new FormData(form)));result.textContent=state.valid?'Valid fictional record. No data has been saved.':state.errors.join('. ');result.dataset.valid=String(state.valid);};form.addEventListener('input',update);form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('reset',()=>requestAnimationFrame(update));update();}
 });
