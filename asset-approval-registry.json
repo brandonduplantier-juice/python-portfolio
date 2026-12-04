@@ -36,17 +36,17 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-beauty-merchant-dashboard.html": {
-      "sha256": "c957bedd8d5f7f012a4180472e3b4f91c9537059fdb82ef07d0ba17f02c0e995",
+      "sha256": "ddd44eeeb047f3430cd006d2a9f181a04a832b1e58697eab3c0f5c2ff1aa2614",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-beauty-platform.html": {
-      "sha256": "fd1ac57eb1dbecd0cad36562615da26e22e014f3f40de9a535be5264f44a3e65",
+      "sha256": "752a3370f776e82d97061e7ce83ad9196ad4beab79389ba15bb96c2f12a0e77c",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-beauty-storefront.html": {
-      "sha256": "e4750b7f4b90d4f1dd479c697d2d52aaf30b6128f69cea81cd3c8485e3e33174",
+      "sha256": "37b2d7b1164de9cce5a050732e66255f6f0d8d53089e3d5fc8927781bdd59f48",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
@@ -151,7 +151,7 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-look-studio.html": {
-      "sha256": "bad4a435a951c8216dc41ed14c5f84804c895857229426e5b6d582c26aff7b9f",
+      "sha256": "346771fb80896e44ed501ca7768430cee672699ce02b349a44d47e929f97357d",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
@@ -366,7 +366,7 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "lab.html": {
-      "sha256": "99d44e4a5fccaf446aeb791813e8e00770a556165b01a682ea3e94cc18cf5efa",
+      "sha256": "d6bd610798edad8f75e0a6525236b81361a7724e49d07fab44a3ea60e1188230",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
@@ -461,7 +461,7 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "sample-beauty-preview.html": {
-      "sha256": "db42583c57efde9df58a7be02b110e22f3ebba30ba50a28394f6545612166797",
+      "sha256": "0ebd030aa2472ade327d7b4de962d8953ee7a4acf405dc55800e875b64913e7c",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
@@ -706,7 +706,7 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "work-samples.json": {
-      "sha256": "9a7d9c270b9f43158567f9e0393f71c6cceaf86e74038e0b0530dc00c5d1c6a1",
+      "sha256": "b1e5d13bc4c6523053e51a4ada2ee074653e9a29af1776bac0ec721a09fbbc06",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
