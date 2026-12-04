@@ -9,7 +9,7 @@ const home = read("index.html");
 const archive = read("work.html");
 
 test("complete evidence, stable URLs and six targeted PDF resumes", () => {
-  assert.equal(studies.length, 45);
+  assert.equal(studies.length, 48);
   assert.equal(new Set(studies.map((p) => p.file)).size, studies.length);
   for (const project of studies) {
     const page = read(project.file);

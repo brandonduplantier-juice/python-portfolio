@@ -86,7 +86,7 @@ for(const key of resumes) test(`PDF visibly renders and downloads: ${key}`,async
   await page.screenshot({path:info.outputPath(`resume-${key}.png`),fullPage:true});
   expect(errors).toEqual([]);
 });
-test('all 45 cases, six pathways, themes and navigation remain intact',async({page})=>{
+test('all 48 cases, six pathways, themes and navigation remain intact',async({page})=>{
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
   const studies=JSON.parse(readFileSync(new URL('../project-evidence.json',import.meta.url)));
   for(const width of [390,1440]) for(const theme of ['dark','light']) {
@@ -124,7 +124,7 @@ test('PDF failure and JavaScript-disabled pages retain useful fallbacks',async({
   await expect(page.locator('#pdf-status')).toContainText('Inline viewing is unavailable');
   await expect(page.locator('#pdf-download')).toHaveAttribute('href','resumes/bioinformatics.pdf');
   const context=await browser.newContext({javaScriptEnabled:false});const plain=await context.newPage();
-  await plain.goto(base);await expect(plain.locator('#projects li')).toHaveCount(45);await expect(plain.locator('h1')).toBeVisible();
+  await plain.goto(base);await expect(plain.locator('#projects li')).toHaveCount(48);await expect(plain.locator('h1')).toBeVisible();
   await plain.goto(base+'resume-viewer.html');await expect(plain.locator('noscript a')).toHaveCount(7);await context.close();
 });
 

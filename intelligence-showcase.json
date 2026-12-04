@@ -49,11 +49,11 @@
   },
   {
     "title": "Validation",
-    "text": "The initial implementation passed 25 controlled tests and reconciled five real approved repositories without access errors. Fixtures cover duplicates, missed polling, offline records, fingerprint mismatches, corrections, private export and bounded spending."
+    "text": "32 controlled service tests passed. A read-only reconciliation checked 34 owned GitHub repositories plus the local service without access errors. Monitoring metadata is not a deep feature audit. Tests include offline catch-up, process interruption, duplicate events, source fingerprints, lock recovery and fail-closed export."
   },
   {
     "title": "Cost and scheduling",
-    "text": "The service uses the Python standard library, SQLite and existing GitHub access. No paid models or recurring Actions jobs are enabled. A local scheduled reconciliation avoids additional hosting charges."
+    "text": "Existing GitHub access and local Python/SQLite support hourly bounded reconciliation, sign-in catch-up and 15-minute uncommitted fingerprint captures. New repositories are queued for review, never automatically published. No paid models, new hosting or recurring GitHub Actions jobs are enabled."
   },
   {
     "title": "Current limits",

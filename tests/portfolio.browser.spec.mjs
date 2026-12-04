@@ -27,7 +27,7 @@ for (const width of [320, 390, 768, 1024, 1440, 1920]) {
       await page.goto(base + "work.html");
       await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
       const cards = page.locator(".card[data-tags]");
-      await expect(cards).toHaveCount(45);
+      await expect(cards).toHaveCount(48);
       for (const filter of await page.locator("button[data-filter]").all()) {
         const tag = await filter.getAttribute("data-filter");
         const n = await cards.evaluateAll(
@@ -43,7 +43,7 @@ for (const width of [320, 390, 768, 1024, 1440, 1920]) {
         await expect(page.locator("#skill-description")).toContainText(/.{26,}/);
         await expect(page.locator(".card:visible")).toHaveCount(n);
         await expect(page.locator("#filter-status")).toHaveText(
-          "Showing " + n + " of 45 projects",
+          "Showing " + n + " of 48 projects",
         );
         for (const zone of await page.locator(".zone").all()) {
           const visible = await zone.locator(".card:not([hidden])").count();
@@ -52,7 +52,7 @@ for (const width of [320, 390, 768, 1024, 1440, 1920]) {
         }
       }
       await page.locator('.portfolio-nav a[href="#engineering"]').click();
-      await expect(page.locator(".card:visible")).toHaveCount(45);
+      await expect(page.locator(".card:visible")).toHaveCount(48);
       await page.getByRole("searchbox").fill("New Normal");
       await expect(page.locator(".card:visible")).toHaveCount(1);
       await page.reload();
@@ -66,7 +66,7 @@ for (const width of [320, 390, 768, 1024, 1440, 1920]) {
       await page.getByRole("searchbox").fill("unmatchable-xyz");
       await expect(page.locator("#empty")).toBeVisible();
       await page.getByRole("button", { name: "Clear filters" }).click();
-      await expect(page.locator(".card:visible")).toHaveCount(45);
+      await expect(page.locator(".card:visible")).toHaveCount(48);
       await page.goto(base + "index.html#career-pathways");
       await page
         .getByRole("link", { name: "Software quality assurance" })
@@ -127,18 +127,18 @@ for (const width of [390, 1440]) {
     await page.getByRole("link", { name: "View All Projects" }).click();
     const directory = page.locator("#projects");
     const visible = directory.locator("li:visible");
-    await expect(visible).toHaveCount(45);
+    await expect(visible).toHaveCount(48);
     const search = directory.getByRole("searchbox");
     await search.fill("wordle");
     await expect(visible).toHaveCount(1);
     await visible.getByRole("link").click();
     await page.locator(".crumb").click();
-    await expect(visible).toHaveCount(45);
+    await expect(visible).toHaveCount(48);
     await directory.getByRole("combobox").selectOption({ label: "Healthcare analytics" });
     await search.fill("snowflake");
     await expect(visible).toHaveCount(1);
     await directory.getByRole("button", { name: "Clear filters" }).click();
-    await expect(visible).toHaveCount(45);
+    await expect(visible).toHaveCount(48);
     await expect(search).toBeFocused();
   });
 }

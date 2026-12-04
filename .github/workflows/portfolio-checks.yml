@@ -22,8 +22,10 @@ jobs:
       - run: python3 write_index.py --check
       - run: python3 tools/build_work_samples.py --check
       - run: python3 tools/build_timelines.py --check
+      - run: python3 tools/build_beauty_showcases.py --check
+      - run: python3 -m unittest discover -s tests -p "test_publication_safety.py"
       - run: python3 tools/build_public.py
-      - run: node --test tests/portfolio.test.mjs tests/sample-models.test.mjs tests/intelligence-models.test.mjs
+      - run: node --test tests/portfolio.test.mjs tests/sample-models.test.mjs tests/intelligence-models.test.mjs tests/beauty-models.test.mjs
   browser:
     runs-on: ubuntu-24.04
     steps:

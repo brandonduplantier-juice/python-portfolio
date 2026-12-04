@@ -135,7 +135,7 @@
   {
     "id": "beauty-storefront-and-merchant-platform",
     "title": "Beauty Storefront and Merchant Platform",
-    "summary": "An online beauty store and the phone-friendly back office that runs it, built as two separate apps. Shoppers can browse, build routines, and try makeup shades on a photo in the browser, with photos staying on their own device. The owner manages products, stock, orders, and reports from a phone. I owned the product, the architecture decisions, the quality gates, and every release, and directed AI coding assistants to write the code. 1,408 automated tests passing locally as of Nov 23, 2026. Daily encrypted backups with a restore drill, and one full database recovery run and passed. Traced a database outage to a single background check and cut its data use from about 986 KB per call to about 12 bytes. Runs at $0 fixed monthly cost. Unlaunched. Code and preview are private.",
+    "summary": "A private, unlaunched beauty storefront and mobile-friendly merchant application, built as separate products. The storefront includes product discovery, routines and a browser-based photo makeup preview. Merchant workflows cover catalog, stock, orders and reporting. I defined requirements, architecture and release boundaries and directed AI-assisted implementation and review. The dedicated studies distinguish genuine sanitized UI captures from newly created independent demonstrations. Private source, business records and rendering methods are withheld.",
     "skills": [
       "Python",
       "Flask",
@@ -169,7 +169,7 @@
       "kind": "Software product",
       "status": "Private development",
       "question": "A merchant needs to manage stock and orders from a phone.",
-      "result": "I separated the shopping experience from the tools the merchant uses to manage orders on a phone.",
+      "result": "I separated the shopping interface, browser photo preview and merchant workflows, with scoped evidence for each.",
       "skill_links": [
         {
           "name": "Python",
@@ -2760,7 +2760,7 @@
       "Private ledger and fingerprint verification",
       "Human-reviewed sanitized manifest proposals"
     ],
-    "validation": "25 controlled tests passed before showcase preparation; initial reconciliation of five authorized repositories succeeded. These results concern Portfolio Intelligence, not Omega.",
+    "validation": "32 controlled service tests passed. A read-only reconciliation checked 34 owned GitHub repositories plus the local service without access errors. Monitoring metadata is not a deep feature audit.",
     "status": "Local implementation; automatic publication disabled.",
     "presentation": {
       "name": "Portfolio Intelligence",
@@ -2798,9 +2798,195 @@
         "challenge": "Private reports cannot be copied into public documentation.",
         "decision": "Separate collection, verification, human approval and public generation.",
         "implemented": "A private ledger, bounded collectors, an offline report contract and sanitized manifest proposals.",
-        "verification": "25 controlled tests passed; five real approved repositories reconciled without access errors.",
+        "verification": "32 controlled service tests passed. A read-only reconciliation checked 34 owned GitHub repositories plus the local service without access errors. Monitoring metadata is not a deep feature audit.",
         "limitations": "Source fingerprints establish attribution; they do not independently prove every reported result."
       }
     ]
+  },
+  {
+    "id": "beauty-storefront",
+    "title": "Beauty Storefront: Visual Design and Shopping Flow",
+    "summary": "A real storefront layout with original QA artwork, modified branding and commerce disabled. This companion study covers a private development project; the product is not publicly launched.",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Accessibility",
+      "UI/UX Design"
+    ],
+    "tags": [
+      "operational",
+      "javascript"
+    ],
+    "pathways": [
+      "software-engineering",
+      "software-qa",
+      "business-operations"
+    ],
+    "file": "case-study-beauty-storefront.html",
+    "source": "",
+    "companion_to": "beauty-storefront-and-merchant-platform",
+    "study_record": true,
+    "presentation": {
+      "name": "Beauty storefront",
+      "industry": "Retail",
+      "kind": "Companion study",
+      "status": "Private development / sanitized study",
+      "question": "Product discovery and routine entry points need a coherent mobile interface.",
+      "result": "A real storefront layout with original QA artwork, modified branding and commerce disabled.",
+      "skill_links": [
+        {
+          "name": "HTML",
+          "href": "skills.html#html"
+        },
+        {
+          "name": "CSS",
+          "href": "skills.html#css"
+        },
+        {
+          "name": "JavaScript",
+          "href": "skills.html#javascript"
+        },
+        {
+          "name": "Accessibility",
+          "href": "skills.html#accessibility"
+        },
+        {
+          "name": "UI/UX Design",
+          "href": "skills.html#ui-ux-design"
+        }
+      ]
+    },
+    "categories": [
+      "Software and application development",
+      "Front-end development and UI/UX",
+      "Software testing and quality assurance"
+    ],
+    "last_reviewed": "2026-12-03",
+    "contribution": "Product direction, requirements, architecture and acceptance boundaries; AI-assisted implementation and review. This is not a claim of unaided coding proficiency."
+  },
+  {
+    "id": "look-studio",
+    "title": "Look Studio: Interactive Beauty Preview",
+    "summary": "Genuine browser captures demonstrate photo alignment, makeup controls, before/after and mobile layout. This companion study covers a private development project; the product is not publicly launched.",
+    "skills": [
+      "JavaScript",
+      "UI/UX Design",
+      "Canvas",
+      "Accessibility",
+      "Software QA"
+    ],
+    "tags": [
+      "operational",
+      "javascript"
+    ],
+    "pathways": [
+      "software-engineering",
+      "software-qa",
+      "business-operations"
+    ],
+    "file": "case-study-look-studio.html",
+    "source": "",
+    "companion_to": "beauty-storefront-and-merchant-platform",
+    "study_record": true,
+    "presentation": {
+      "name": "Look Studio",
+      "industry": "Retail",
+      "kind": "Companion study",
+      "status": "Private development / sanitized study",
+      "question": "How can shoppers explore a look without exposing private photos or rendering methods?",
+      "result": "Genuine browser captures demonstrate photo alignment, makeup controls, before/after and mobile layout.",
+      "skill_links": [
+        {
+          "name": "JavaScript",
+          "href": "skills.html#javascript"
+        },
+        {
+          "name": "UI/UX Design",
+          "href": "skills.html#ui-ux-design"
+        },
+        {
+          "name": "Canvas",
+          "href": "skills.html#canvas"
+        },
+        {
+          "name": "Accessibility",
+          "href": "skills.html#accessibility"
+        },
+        {
+          "name": "Software QA",
+          "href": "skills.html#software-qa"
+        }
+      ]
+    },
+    "categories": [
+      "Software and application development",
+      "Front-end development and UI/UX",
+      "Software testing and quality assurance"
+    ],
+    "last_reviewed": "2026-12-03",
+    "contribution": "Product direction, requirements, architecture and acceptance boundaries; AI-assisted implementation and review. This is not a claim of unaided coding proficiency."
+  },
+  {
+    "id": "beauty-merchant-dashboard",
+    "title": "Merchant Dashboard: Operational Boundaries",
+    "summary": "A scoped architecture study and independent fictional record-validation example. This companion study covers a private development project; the product is not publicly launched.",
+    "skills": [
+      "Python",
+      "Flask",
+      "PostgreSQL",
+      "Data Validation",
+      "Workflow Design"
+    ],
+    "tags": [
+      "operational",
+      "python"
+    ],
+    "pathways": [
+      "software-engineering",
+      "software-qa",
+      "business-operations"
+    ],
+    "file": "case-study-beauty-merchant-dashboard.html",
+    "source": "",
+    "companion_to": "beauty-storefront-and-merchant-platform",
+    "study_record": true,
+    "presentation": {
+      "name": "Merchant dashboard",
+      "industry": "Retail",
+      "kind": "Companion study",
+      "status": "Private development / sanitized study",
+      "question": "The merchant needs clear catalog, inventory and reporting responsibilities.",
+      "result": "A scoped architecture study and independent fictional record-validation example.",
+      "skill_links": [
+        {
+          "name": "Python",
+          "href": "skills.html#python"
+        },
+        {
+          "name": "Flask",
+          "href": "skills.html#flask"
+        },
+        {
+          "name": "PostgreSQL",
+          "href": "skills.html#postgresql"
+        },
+        {
+          "name": "Data Validation",
+          "href": "skills.html#data-validation"
+        },
+        {
+          "name": "Workflow Design",
+          "href": "skills.html#workflow-design"
+        }
+      ]
+    },
+    "categories": [
+      "Software and application development",
+      "Front-end development and UI/UX",
+      "Software testing and quality assurance"
+    ],
+    "last_reviewed": "2026-12-03",
+    "contribution": "Product direction, requirements, architecture and acceptance boundaries; AI-assisted implementation and review. This is not a claim of unaided coding proficiency."
   }
 ]
