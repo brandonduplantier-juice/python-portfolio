@@ -41,6 +41,7 @@ for(const width of widths) test(`Atlas stable through every hover, focus and sel
       const active=page.locator('.map-panel:not([inert])');
       await expect(active).toHaveCount(1);
       await expect(active.locator('a')).toHaveCount(capabilities[i].projects.length+1);
+      for(const link of await active.locator('a').all()){const box=await link.boundingBox();expect(box.height).toBeGreaterThanOrEqual(24);expect(box.width).toBeGreaterThanOrEqual(24);}
       expect(await active.evaluate(x=>x.scrollHeight<=x.clientHeight+1)).toBeTruthy();
       samples.push({input,index:i,...await layout(page)});
     }

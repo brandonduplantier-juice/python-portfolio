@@ -1521,3 +1521,6 @@ select {
 .run-status { display: grid; }
 .run-status > p { grid-area: 1/1; }
 .run-status > [inert] { visibility: hidden; }
+
+/* Keep every capability link independently usable on touch screens. */
+.map-links a { display:inline-flex;align-items:center;min-height:28px;min-width:24px;padding-block:3px; }
