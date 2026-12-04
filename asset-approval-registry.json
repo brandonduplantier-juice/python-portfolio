@@ -756,9 +756,9 @@
     },
     "motion": {
       "file": "media/look-studio-lighting.mp4",
-      "kind": "Ten consecutive genuine browser screenshot frames during the warm-lighting change",
-      "timing": "Observed frame timing from 0 to 517ms; two-second final hold; no audio",
-      "limitation": "Short sampled capture, not a full continuous walkthrough"
+      "kind": "Three genuine QA screenshots: before, after and warm simulated lighting",
+      "timing": "Each screenshot held two seconds; silent",
+      "limitation": "Recorded-state sequence, not continuous animation footage. The initial consecutive-frame attempt yielded identical frames and was discarded."
     }
   },
   "restricted_blob_sha1": [
