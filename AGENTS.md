@@ -14,3 +14,7 @@ Read [README.md](README.md) and [ENGINEERING.md](ENGINEERING.md), then inspect a
 - Run applicable tests and build checks; report actual results and clearly identify unverified work.
 - Update relevant documentation and include acceptance criteria, risks and rollback notes in pull requests.
 - Existing project-specific guidance and more specific scoped instructions take precedence over this baseline.
+
+## Permanent portfolio editorial rule
+
+Em dashes are prohibited in authored pages, descriptions, interface text, timelines, metadata, generated content, resumes and public documents. Use natural punctuation. Run `python tools/editorial.py` before publication. Keep third-party materials and authentic historical evidence unchanged using reviewed, exact-hash preservation entries in editorial-policy.json. Do not weaken the gate or silently add exceptions for new authored content.

@@ -6,252 +6,252 @@
   "review_boundary": "Exact public package; private source, ledger and runtime remain outside this repository. Scanning is not a legal or security guarantee.",
   "approved_files": {
     "about.html": {
-      "sha256": "a780248488f47f49dd84f2eef3fc0c533d73738bdcbc87e2d92231ae900b77d6",
+      "sha256": "927e88dbfa7e99a94f1a46b7dacb519e3c1d20fc9adb117943efbbab136a28af",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "artifact-viewer.html": {
-      "sha256": "cb66dee86df94b09c94d5630b0a9666fe4b51ff62c17277ab43bacf6306204c1",
+      "sha256": "c45748e848a22786bc397199be12b0ae2ee966dfea01e99e1dd60c85637c50ae",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-aging-clock-dashboard.html": {
-      "sha256": "537a5f853f2e8d6e8d12c15cdd40b2bfb61644db2c2b46842d23c8b3db279024",
+      "sha256": "b8c3bdb0e1f1d43fcc2efa1ff61fddf9778fe2d352cf38cfa99262a20f5683a6",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-alterations.html": {
-      "sha256": "e508fcfc9c52c5e1cf13a79cff614aec9cda6369febec4e36edf1dd583daa925",
+      "sha256": "15793407065a565d6580f48bf83c851bc1378f161ca8b8b4c12d9b3aab788ec7",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-amazon-sourcing.html": {
-      "sha256": "932aab91f2c5bb635fe2a879ef1aeb5c02ee18bac2adb734c472b3799aa9fd58",
+      "sha256": "3bfd229d99d93cc538c03115ccc6f8cd8b4541e287549923c9fbe00b960794f0",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-aniimo-planner.html": {
-      "sha256": "da7f58b02281a7fc0b139a69283cf08b4b97641ccda8108f48dfd1b5303be16a",
+      "sha256": "57cb52e4406fb5ac58b844f6c172b4142a4ad36fd4ae8be5e8f61da0f98e5d7f",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-beauty-merchant-dashboard.html": {
-      "sha256": "807dbbc1df84d1ec2dd8b41610e5850a322041cf68a7caa48a0e1cd536fe1f5a",
+      "sha256": "ddd44eeeb047f3430cd006d2a9f181a04a832b1e58697eab3c0f5c2ff1aa2614",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-beauty-platform.html": {
-      "sha256": "d1fe384f5443a361f5cc080df44db29cc96c1dbe4b80d114fc449ec94b38a1e8",
+      "sha256": "752a3370f776e82d97061e7ce83ad9196ad4beab79389ba15bb96c2f12a0e77c",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-beauty-storefront.html": {
-      "sha256": "c559f425ff92bd58f5dfee6e65f8d655cecca10888664b34891db4ca65568d22",
+      "sha256": "37b2d7b1164de9cce5a050732e66255f6f0d8d53089e3d5fc8927781bdd59f48",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-biological-age-mortality.html": {
-      "sha256": "1aac552306bbbf81cb30622e94c267676d12c9a0dfef61cb40de3452c4969fd8",
+      "sha256": "91ca96e8ad05c58d3481686e4709ff299c57105eb41634900ebf338d3153fdb1",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-career-ops-contribution.html": {
-      "sha256": "3469aaa0e4c4f7fb2638209705dabc23a9a9fc7c80174f194efb5ddb97200c4d",
+      "sha256": "d36657da59a97033ae1110d3c1ea98ee9ac69ae79c27c0a0bbbd5099c8391a5d",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-configuration-comparison.html": {
-      "sha256": "648e89bda6e66d6ec3f501b50f20b91c0324d0e2a57e45124511d8aeaa546363",
+      "sha256": "f511072e465029e548a7fc8b6d4e27a22d0ae0e39d6c8109c9f916d67793d87a",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-controller-software.html": {
-      "sha256": "4e3e2fe1b88fb7fb4010f88cf5bff76b549baf06fe19b3f552d9bb647c3fa728",
+      "sha256": "c1c35ea4bedaf893b0e7e0cb9c76269b413c3c7c9f28c5fdf9c159bf39ed427e",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-craftpath.html": {
-      "sha256": "c7fe142ba6e5617c2a172e348d33903b9c03dbe4bdc86b07e74b6828c4db0769",
+      "sha256": "dd8798766a422336ab89986af449b57687dbf3e59d0e6bbbbfeece568aa8c4fa",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-dna-methylation.html": {
-      "sha256": "dc462d774ef755ecafb368c80aa766d94e8e8682fc0689c381253f4e021f562a",
+      "sha256": "426f1d67552f3e02df953d49fb407eacb10f516b64353b4efa413fc20c3317f4",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-employee-attrition-risk-dashboard.html": {
-      "sha256": "dea5b430156787fc61d22a4fcb1c0885fb9d09795d7997fd869d746bb2765229",
+      "sha256": "db9292c1c2a8f1363640439874d38dcf0694c50fd7a493e451048ef718f1f786",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-fame.html": {
-      "sha256": "e9e3b35b3f383abaf7d885363fb79e652b8d5c522d181765849aeb33e91a006c",
+      "sha256": "62c983e36b16140ca64a62faaa6c1d1739ae41a4e51c71a6fd8b1cd29154542b",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-field-atlas.html": {
-      "sha256": "c4c8daadc5f58f5dbde18b5f00143a99022499771a821a38d354005588b4fcd1",
+      "sha256": "683c6e5bbb43892ce4eb2db985925295104504941fb5179e442e5891cb7b185b",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-financial-tracking.html": {
-      "sha256": "8ff7a3284079ced5ae522acc4ae4f188f7916d960490d2de15e1e7b12420d7f0",
+      "sha256": "82b63a5ec1140b63e44b59fe5b222aa5136f244a8edccb421a425cafab112464",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-fisheries-imagery.html": {
-      "sha256": "381641282f15dbb74994dc2faa31572835bb1328475cd9494231f321b8365392",
+      "sha256": "9e74942c3662bbdbab4e15fecf50b35257b7aea9bf3562105b36430edb7c154e",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-funding-workflows.html": {
-      "sha256": "a5268d0b2543a1c39ee8d81da4a89a15eaaf6d3a3f6de7b9b8d728ea356beecf",
+      "sha256": "b931d164e11a74cc1f76886a06a5b419c4189b40cb8c763f0a62f0ca900b7ad4",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-genomic-ai.html": {
-      "sha256": "d472b6a6657e712770d4919bb6a7d3110b0ea44711484fe0a262946b320bacab",
+      "sha256": "c69c69d12f4deb9870ba44fbf80d767a8ebe8ceea84ba467e4a8f87b11e9f591",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-global-happiness-dashboard.html": {
-      "sha256": "cfa1df2589402459451a815dcbb02d7e305e2fed4f089e9dee6927ee9b566953",
+      "sha256": "f022a1977a90b4ef2af7d9536c43d753670b0215b2d869df0337b6fc5978b4ea",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-google-places-lead-sourcing-pipeline.html": {
-      "sha256": "136747f4ecf9a383025697734563b4747e43d10c29b0ad83606d9624fdd53841",
+      "sha256": "74b3981582586ed7d1db5c2a6cd3aa4a2eb476038894a466aef0e00d75deede6",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-grammy-website-analytics.html": {
-      "sha256": "95fb74d93c2a2b14410387c8e0fc2e205be154ba3079bead20809bc2c7638b4e",
+      "sha256": "fd6835c183b9035c2ef0c5f9c2a7389d4772a4f5270c70d49fab86bac6de9aed",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-hospital-readmission-analysis-in-six-tools.html": {
-      "sha256": "9e881874f7754589d26786f3da2c0b3ae676bb85e671731800d42e3e777c7fe6",
+      "sha256": "a1395004eb773337e33c2f0aeb11d4e1b1778e87634dcbbdd608cc12480f8142",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-hrrp.html": {
-      "sha256": "7f6990a442233a18d8b198e846b24c451d57b994272d7edc47026cf15311eb55",
+      "sha256": "181a39557d46b8c4159e05a8f019a1eeb27fc7921b6a37e432b725ce82eb03cd",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-loadout-oracle.html": {
-      "sha256": "45d12efd24b02449b72285d55b747b2fd8b5ad5dba6cfe07a908cfc7123a7fe7",
+      "sha256": "a57e5909bbe8a6cb9feb2ff774d61ae67ffcb357f1d420e4bcc35d77a4f8cbb1",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-longevity-evidence.html": {
-      "sha256": "a11f7e41c2bab96d2eb07a708a6ecd318b6c4de3b20f8feebc22f48e7f326256",
+      "sha256": "496542d702f8d56a6312b82501cd2cc6e53f2096422f9d25faf4b17129c99460",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-look-studio.html": {
-      "sha256": "55629cc928d9d91e819c70ca3fa704eea233e96f2a1d5d5199b6d40d4a21dabe",
+      "sha256": "346771fb80896e44ed501ca7768430cee672699ce02b349a44d47e929f97357d",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-new-normal.html": {
-      "sha256": "f6b6f79e9caa6825a9847be92ee5f97ed8a31713f8294ac4aac80fdf1f393fdf",
+      "sha256": "54222ea33f24745c409e5a6bbc4008c8294e93d616d0184135e264efd361700a",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-night-shift.html": {
-      "sha256": "c03a5a5fb4a36d3bc1bb3ebbe322c8f60de180035340dc4793d975788ae21d58",
+      "sha256": "6208f13423436859a1b9e391a3f92029c4cf344df6ca65cabe9c945225336de8",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-omega.html": {
-      "sha256": "087bda69b53dbb08e6772fceae870bf7a061054d6837fe2cdae4f099592e6f57",
+      "sha256": "f5e30bf656998f2b24fe080c346038cf3c79a7d5d8b7cf68696e98cb3b58804d",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-portfolio-intelligence.html": {
-      "sha256": "5f5e125bc386cccbf6a69c3604b6b8696d3c4549d7e38076c06dc722f3039e4d",
+      "sha256": "efed5e37bacb8fbf080f17c3b3fd21ad455f73ec1bdfad2886f95cf7dbf95512",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-prompt-kit.html": {
-      "sha256": "586dacb22c287566edc0962a04c0f2d59eed5220a7dac77d3f3b0b811df4dba2",
+      "sha256": "111076dfc2620924518332a83e7ceb92b6255a7be6b15ec4174f066767f9dfe6",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-python-livelab-exercises.html": {
-      "sha256": "327266e6f218442ce164517cd06d778c3a6f6fb762cf36cd45f194c6e97494a8",
+      "sha256": "f11168fd565b97cb6394826ba1ecbbb5b8ebaf8c966f4964057828fb7911b599",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-qsar.html": {
-      "sha256": "a4a8bed56052f4feefdfa65d83721aa1f7a863bb19a9a0d49289eb347ff49387",
+      "sha256": "49877e4b3cfce4560f8076f513a81f935b6c389c508ac18e60aef701a0946596",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-readmission-excel.html": {
-      "sha256": "0fdeb1b098d7c22affb09e9fb135de816d7420d7680caa21924c7ad864ca5a01",
+      "sha256": "5aeef94c304cf83d612bccb78d8913e04eb7ca87f5c7fd9f15b8ffaf8c875022",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-readmission-looker.html": {
-      "sha256": "f355ca44c7ec3f1ad79f6350ef786e29b691ad87e98ceaa994bd1b734d20009b",
+      "sha256": "2e8c61e2bfd4560a10800db2b8ca51fa85673865d9b191c5ffe83f983ad86ce2",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-readmission-power-bi.html": {
-      "sha256": "2f583d15be92831d8efb186d19c59b38dd3017220e017bf1f26f915da020abc7",
+      "sha256": "0281401f01e85ca924493abcfdded6a772e36e8b293504e5e066fc7a035f56f6",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-readmission-python.html": {
-      "sha256": "edb2c867ed505dc83a0177b82b428e035b1c2350219b600fa397ea60a87c0f73",
+      "sha256": "342a9c61197ab2be27f1f9175bf6293c52f7a6a55837bad197293be1fd8740de",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-readmission-r.html": {
-      "sha256": "1bae7273554d5fd5be32fa6c8800b45d317b6a057030b7e47a88d476c8281ca2",
+      "sha256": "c10baaec991b630f2a8cd4c825ca1f52594d102e4d313c86aa8da3cc08e17fa9",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-readmission-sheets.html": {
-      "sha256": "5bd33a8d9dca5bd852fd238c330ab7f76247381bfdc68a0fd46eec5a9aaac6f0",
+      "sha256": "1eccfa35e8dc6e11c2655200b36f7e585321708b2b84bae266bca2e4009ca264",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-readmission-snowflake.html": {
-      "sha256": "3b92a9d83668a5b2d4ffef2a0ac89bb2b3240760111964d7444d20015ae95041",
+      "sha256": "d839d1cb1c60a3650d8695554f47af07c664a433626f9d3fa143b791364d533f",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-rna-sequencing.html": {
-      "sha256": "c7c1edcf0971810782e27a0c858620a27429f4cd70c217f2bbfaf892a4a973c8",
+      "sha256": "867967292deda150864ad8fa77aebdd62361c283a3b72d7fa576f5e1dd6bfbc1",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-single-cell.html": {
-      "sha256": "cc7b5244799df6e7c06158f2346a43307282174dcccfd20211e0ab49e0ef8030",
+      "sha256": "b18bb819de18447627ea1b3c320c4d992d103e0f684c3aba7117aa50a78a65d0",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-skillbuilder-series.html": {
-      "sha256": "d4af70338279b76aaff0589eb9e60a7bdadbcc3ba216e0f7c8be36eb20358724",
+      "sha256": "b10455c362d5250a1faba81bc34f122ab1150f4bdf23dbf10bf13a083aafd456",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-sql-analytics.html": {
-      "sha256": "02f4039aba5c4d84e2eccc62aab902368b8d70a828f7255fbb21fe27c7a045c6",
+      "sha256": "c8c35b0f6b8f6d52028eeb025fc871a9cf27aa514ad752010d1c49a048077cd3",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-unphucked.html": {
-      "sha256": "1f501908ad679ed88dd3d509990f67070d00f9eb61855b0978708e1d24783f54",
+      "sha256": "a5b887734c119047f5fcd6ccbf8215454ad34383773c86e9f132360ce2ec71e6",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-warframe-research.html": {
-      "sha256": "c4698b58707334e2948f73da091ab7f5d6f0a2fb21740522fdbb187be0b2eb14",
+      "sha256": "20aab77750a46a6557897c4204f84ed16ea82ae9cae37e2ebb5ad0b635fa763a",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
@@ -361,12 +361,12 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "index.html": {
-      "sha256": "53a7beebe23ffb973907b78b40e114e594d092ff61ea3378ead66d98273aa1ef",
+      "sha256": "a26a6ff1fd5bf650ee40504fab97a81938a78a2e8888a581d5b1f7eb867ec4a6",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "lab.html": {
-      "sha256": "1723a1b5a45092646f7a6000dd6b30aba0935aabc5f3dae322f96e41a3d43bf1",
+      "sha256": "d6bd610798edad8f75e0a6525236b81361a7724e49d07fab44a3ea60e1188230",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
@@ -376,37 +376,37 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "pathway-ai-automation.html": {
-      "sha256": "9596ace6e6b01dcf98ed7e83baa637ec79b9257e207a653d94b2090064e327c0",
+      "sha256": "163880afcdbd794f0eae5dfc25e72300790b1d85ce9c0bd5e49daaff54a0877d",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "pathway-bioinformatics.html": {
-      "sha256": "9e8f278126ec3211fec00311058638c74294ac73c23901c3ea8985503b7a294d",
+      "sha256": "c49ce7628b0e8046901722eaba6011f6f6278cf33f4408b24f5966d2eaf9fcae",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "pathway-business-operations.html": {
-      "sha256": "07766a982cf818070048e976049be01c764e8b4c457556f06bde946e93f29d09",
+      "sha256": "ef3a0a5e2c378b127e4fdb722e082632ae8c75d79e5aaccb5120258afd22c7f9",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "pathway-data-analytics.html": {
-      "sha256": "60646701ed20ee6ef3cf7d815c2ad3805ed87473817144b0cbb75f7b55a9b65d",
+      "sha256": "02a0ab193581d704e2764f15bf34cf491ecc5c6b32bb99cf9534ab2b80c063ab",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "pathway-software-engineering.html": {
-      "sha256": "1e0cee448addb364ad606650e28d272967f5718d4ef518be53434fa680a800b8",
+      "sha256": "c95923590316842672d17064b76492127920e9117164a6c4d32e1b611d1ddbd7",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "pathway-software-qa.html": {
-      "sha256": "2a7f10104949f781ec8b860efdf4fbeed6bd53d31e4c64876c44d8d7570cf2d9",
+      "sha256": "2f495b750c1532151ecf2f15a9e77d49125cc71c816e97a008e5ecdee60968bb",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "project-evidence.json": {
-      "sha256": "b23306b7bbae443543c85bd339b010d6936b058aa43b4c9cabbe16d9790841cf",
+      "sha256": "988143284886ba974bd16a24c8cc0bfe48f956c1d3e22c9e071fe6c943d0972c",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
@@ -416,12 +416,12 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "qualifications.html": {
-      "sha256": "c5c035bd3061aefb0adde9d3031684b7e22d56f7beeede36629554478ecacd82",
+      "sha256": "44212e02c0c20b14c161bef4497f4282737716419b06b068cba61800d042440d",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "resume-viewer.html": {
-      "sha256": "e0f77bdc836958578bdd4e4b386926079cd8c9b375484077609e710cec9bada9",
+      "sha256": "a7c6d048013c69ad699144f33feb6bc2a0f3b086e4fe1504e959858f7888c6d6",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
@@ -431,7 +431,7 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "resumes/ai-automation.pdf": {
-      "sha256": "036f8c98397b2aa2aa5d204a3ace451d193d8bfb14158b311c3494e40294de86",
+      "sha256": "aa2a5f59c47438786899e6679fedc0a8211c0286cc2d2f58fde881be8fe6f8e5",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
@@ -451,87 +451,87 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "resumes/software-engineering.pdf": {
-      "sha256": "a0ac1e2c9f6b2c85bc05438d01fd33923b54de5b5606161e09493936347e8cc8",
+      "sha256": "f274c7d0ba11ea0bdee3faf795e29dec11108e87c24abdbd8eb6e8f1ac9786c5",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "resumes/software-qa.pdf": {
-      "sha256": "7ffc3dad93ea986d59b13007b2d1b89946a9c9f3041203fa228e97b20b761aa3",
+      "sha256": "e979c02932c0269c16d5e3a0b4d85f13471981d789df4508a5e167968ad4fb4a",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "sample-beauty-preview.html": {
-      "sha256": "7d65aa44b4bd75c0f38f81ed07a3f971dab74f611eafd80b285ed8e7914eaf86",
+      "sha256": "0ebd030aa2472ade327d7b4de962d8953ee7a4acf405dc55800e875b64913e7c",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "sample-classification.html": {
-      "sha256": "270ab67a8ae3f8e8b281bd900c081d66302607bd07a59ad005d5e8612d5ada1d",
+      "sha256": "70a7efea0a2f0bf4b9a9751cd47d522145c5ba9f63e09f7e67c855b37a6f463e",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "sample-commerce-boundary.html": {
-      "sha256": "7eecf46bc6dc62999323075ff9a4f8d3afd7869ee96a5b540a90b502c2f91c1c",
+      "sha256": "f453cf859a3114437fd51da05094c03a516671801c2a47ac8fa40d9f91a667cd",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "sample-evidence-gate.html": {
-      "sha256": "9e6458bdc3ed8cdf56e6d3f5c1e3c5d3db21c5731a060f553c4509e98f1b3198",
+      "sha256": "68effbf13953c856a92065a003e92e8965521d6aa47a90ef8c1dbe4340a6739b",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "sample-independent-trials.html": {
-      "sha256": "7d90cbe1c950b74a736f7b97ec583b889ed5b8c441dbf4f0a7fd1d972371bea0",
+      "sha256": "992b5a29eb2fd346ebd61138a9398ce75f7ecb54d5ec4884dd937a82aafca758",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "sample-inventory.html": {
-      "sha256": "e7899ab85bc27874f13f52e868117568a12a35a95e922a31aaa40497b9695695",
+      "sha256": "7e3a74f37b542b7351e05bcc8d1aa5a95817f923c9cc48a40791d0d3470c637e",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "sample-known-budget.html": {
-      "sha256": "0299b97f143bd803b80f7f4fb4cc2164016f70bbb5c529d263740f8c943514b5",
+      "sha256": "166f2dc27f89066e9edbef7398e025b22e669aacde1a1304d086530e232530c1",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "sample-measured-portion.html": {
-      "sha256": "3655b8226e21f07660f0cbb0083d8eb532dd6d56f991d06b125335dc320f7faf",
+      "sha256": "eaa02809e1ade8f03082fead5dcc46beb2b7f62ada5e383f6081af82fa86258a",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "sample-merchant-record.html": {
-      "sha256": "d0e3924e24875a0633f7e0e124c45041d68561db16b00ad48459b5d670816958",
+      "sha256": "ac46833b5bff1351c9c49eda65377bf5c55a9f64a6d8a3bbf5a7bcf17d6885f2",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "sample-offline-replay.html": {
-      "sha256": "f7950874d229b3eea0ed8be21c81e2d7b40a745fe98e0aa8490cd768dbeb47b1",
+      "sha256": "5a542c856c6ab3170a4dd83be178db9d2ac2f72d4841caaf8ec984d11a54291f",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "sample-resource-gate.html": {
-      "sha256": "127e43c281aba705daf41ea56b8b99fe4c2da0e52064cd208f6e659b212fb38c",
+      "sha256": "25f10e50b8cc8e12ae3fc898c47b21b8a6a414a638ec6ddcb78a398a58618859",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "sample-response-curve.html": {
-      "sha256": "1bc451e4788e64907bcaf48134e021d351c6795172a6157c682bbf6e2a6ac245",
+      "sha256": "80de11b8205230007695dfe6709aaa628767b49035759a913f36a0817051f907",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "sample-review-undo.html": {
-      "sha256": "a2cf2c2b96a41e80c5f88d7e039a34efdff604ff6081b88d0dd082bbb5ebf586",
+      "sha256": "9ba66fc93c7eb477248d59dccf4a74c85b6a003c574cb6a35f34ded49ba5c697",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "sample-small-counts.html": {
-      "sha256": "82d67b76c08582cd479243c00dddcd51109ca6e6db2563d8b1c1aa57986ff975",
+      "sha256": "136ca653ac6205a01e12ccb99c015f05a0c42094631afcc8b0fc2fb0b4145399",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "samples/portfolio-test-plan.pdf": {
-      "sha256": "17df3a562ec53681741d999b98f41a128a283f8d0f107f109f3ca90ea002c776",
+      "sha256": "f99a77b724edf0fc55da3b4dcb5b54be94ff49739c97606f883b183ae2791d0f",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
@@ -546,7 +546,7 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "samples/unphucked-engineering-brief.pdf": {
-      "sha256": "3293aec98a97b052b271b1d3dfcb92fe265cf76d181b55b49af8d89407f23f67",
+      "sha256": "b707e15d87af5efaa266885e97a7e64adbddf9604b5e9b345f638a2d1a4ad936",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
@@ -556,7 +556,7 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "skills.html": {
-      "sha256": "c285ea41e3b2219688d472eb6b06ffb93eea52a4a897f711dcfe46644163455b",
+      "sha256": "d1720bbd0fafd5b97f95dd617a0e4563d424c599ba0e2a2c1fbc4a50ba8cd7a1",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
@@ -576,7 +576,7 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "studio/capabilities.json": {
-      "sha256": "2850cb3d7b120805dd126001e956c351d6c668ce2b3abddbff8f3c8ec2d67ff6",
+      "sha256": "d79be50b3154ead623294238bc634a188b295ef709bd537ec70cb70702c617e5",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
@@ -661,7 +661,7 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "studio/resume-viewer.js": {
-      "sha256": "3b7e5ff3b8745fd113b684d24b5751df0ea45765df34bbfa043bf35e2d05ce93",
+      "sha256": "b7a4b7ce309b20e4721cb8d74e8f08f542e01b26e2fc3f7d216419902f5fd5af",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
@@ -706,14 +706,19 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "work-samples.json": {
-      "sha256": "9a7d9c270b9f43158567f9e0393f71c6cceaf86e74038e0b0530dc00c5d1c6a1",
+      "sha256": "b1e5d13bc4c6523053e51a4ada2ee074653e9a29af1776bac0ec721a09fbbc06",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "work.html": {
-      "sha256": "b837f97e92571f0841fd824a7dca66f785c95230d045e49d91fe1a53571eec46",
+      "sha256": "11688ccd038d0f6be75a05ea02e089cb8e534a76ed22dd2dc5b3b9b242e87c3f",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/acceptance.css": {
+      "sha256": "8cc589952634e6e03b106e9106f225aed27ebef28c7b900515d20a6e2926a184",
+      "status": "APPROVED",
+      "basis": "Focused typography, hierarchy and navigation refinements under owner acceptance-audit authorization."
     }
   },
   "restricted_asset_groups": [
@@ -870,5 +875,6 @@
     "fcf4d71eb984d83b52c7c9d0fc730b03a23e2770",
     "fe50dc2091ad48099bcbd607aaf4ff13849a5741",
     "ff753f539030aa2d1ef7309228245ecbb85d9a3c"
-  ]
+  ],
+  "editorial_standard": "No em dashes in authored public content; literal/encoded forms fail publication. Authentic preserved sources are separately exact-hash bound."
 }

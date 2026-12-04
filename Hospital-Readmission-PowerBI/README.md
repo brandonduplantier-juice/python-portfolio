@@ -28,6 +28,6 @@ operational factors are driving it
 - Slicers Insurance Type, Department, Gender
 
 ## Files
-- `hospital_readmissions.csv` — source dataset
-- `readmissions_dashboard.pbix` — Power BI project file
-- `readmissions_dashboard.pdf` — exported dashboard
+- `hospital_readmissions.csv`: source dataset
+- `readmissions_dashboard.pbix`: Power BI project file
+- `readmissions_dashboard.pdf`: exported dashboard

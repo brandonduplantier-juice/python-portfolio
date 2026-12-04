@@ -1,0 +1,705 @@
+{
+  "version": 1,
+  "standard": "No em dashes in authored portfolio content, metadata, generated pages, public documents or interface text. Encoded forms are prohibited. Publication fails on violations.",
+  "preserved_sources": {
+    "Grammys - Website Analytics Project/Analyzing-Website-Performance-Grammys.ipynb": {
+      "sha256": "0d53dbc874b3284828e51cba67d70fd08c8edda81e2781e46e8fe09d1418ed1b",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "Grammys - Website Analytics Project/datasets/desktop_users.csv": {
+      "sha256": "58dac5ecccda1dcb69a93636c5fca86aae60eef46ad8f023ea2e093ef192e055",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "Grammys - Website Analytics Project/datasets/grammy_live_web_analytics.csv": {
+      "sha256": "f0b9d75ad530db8550d46cd38fd39e2324a730f4cfc55afc84136a93b0643aa7",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "Grammys - Website Analytics Project/datasets/grammys_age_demographics.csv": {
+      "sha256": "d9f0b6bd7d6142f3a2f4e3ba24ba588360be99056f5f3b2326926e8065095cd3",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "Grammys - Website Analytics Project/datasets/mobile_users.csv": {
+      "sha256": "b156fe82d0b40ee5b92238e19ce210ba6ffbdf72fc7336a87ee7a8680e9448f7",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "Grammys - Website Analytics Project/datasets/ra_live_web_analytics.csv": {
+      "sha256": "3bedeb64c51e52f0ea4e24d517ec085459a17cefdef38b549db2277a0a1ec9dd",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "Grammys - Website Analytics Project/datasets/tra_age_demographics.csv": {
+      "sha256": "9c9713ea60bc2c72e5e25d8e09c2c5f46a548bfb91c707f8fb502b5bcec28059",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "LiveLab/LL-Build-Up-Nepal.ipynb": {
+      "sha256": "46d57ef3b361189f65cfeff822c7e43a592a6b8f558a1c1d53ef4f0c4f0bfeb6",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "LiveLab/LL-Fresh-Monster.ipynb": {
+      "sha256": "afebe9b6dae7e9b6e2a83ad6ec2cb7dd8b28e5e15e336cfa5ef2063be0451d1a",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "LiveLab/LL-Headspace.ipynb": {
+      "sha256": "55b78712297b135f94617274432615a474adeaaf5a4b2a97d0998b4539b3f2c0",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "LiveLab/LL-National-Parks.ipynb": {
+      "sha256": "6bde75f7c6c457e4a4ef06c3d14e4e88d58b8112335f186bde964fd5b3f945a1",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "LiveLab/LL-SkullcapzStudios.ipynb": {
+      "sha256": "300db486b1cc657277d145e8d1df63f0d5aea6e3068a5c38a3f61f3a0e3a29f6",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "LiveLab/LL-T-Swift.ipynb": {
+      "sha256": "0e34869aeca4512772b90e0634d3cf541aeec0d5f8a842f0acc897aa43f90850",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "LiveLab/LL-TheRecordingAcademy.ipynb": {
+      "sha256": "4cfdbcd71fe5e4d11ecdb866ea3580664cd740ef414b838acca39e5c01889f87",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "LiveLab/LL-TicTacToe.ipynb": {
+      "sha256": "c9702babba576735301647174baa5552feca82c1e42eb2cc737fc6a7c335fdaa",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "LiveLab/LL-Wordle.ipynb": {
+      "sha256": "faa3a6da68d0b4e041531a97bbed6f7f8607d56b9a6cbf92384eb191d793cf3d",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "LiveLab/datasets/build-up-nepal.csv": {
+      "sha256": "0ce3fe25eace2cc6903dd84ecb4616d3f546eacba1d05ab3f526fc2a5bb81e7f",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "LiveLab/datasets/fresh-monster-amazon-activity-data.csv": {
+      "sha256": "dbafcc8de3f0df45bc84f84d85db6dbfbf16284ec4f783b31fa2816631f55520",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "LiveLab/datasets/grammys_awards_dates.csv": {
+      "sha256": "6b16cbc3e209d256d20ab69d1569c0b76a2f8ccdf3ad0516135153f441752880",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "LiveLab/datasets/headspace_data.csv": {
+      "sha256": "4628a3598b382ed296a7a3ff6b32170fb9d67ece5a53dd18efc1d3dc132406ba",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "LiveLab/datasets/monthly_dc_visitors.csv": {
+      "sha256": "635f5577d18c73bab070012423cb4aede499f5c4eb1f9bfaf540098ff61a8c4d",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "LiveLab/datasets/national_parks_recreation_visits.csv": {
+      "sha256": "18e2a5bd5bbe4cb2b41c4acbf8d3a49ead9c47bf7e68db1bccfcdb2f15117836",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "LiveLab/datasets/taylor-swift-all-songs.csv": {
+      "sha256": "7012328e6fcc51cef9e1f3bb42940f2d42376536aaf98836e12438dfe741c052",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "LiveLab/datasets/tra_social_posts.csv": {
+      "sha256": "b9004f13a3ba267d1074913da2ad5b3872195dbc1406e0366f1969b2d7b3b97d",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-01/Debug_Errors.ipynb": {
+      "sha256": "b26ffdb93b2c4abb1b9f40586cb69a234d0218fa6f91ee6f4737ffd2efcdcc4a",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-01/Milestone/Duplantier_M1_HelloWorld.ipynb": {
+      "sha256": "2ed2ec1486cfb51aa8ac720fbf94aa6bac32546230065ac8059daef2f15a6176",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-01/Milestone/M1_HelloWorld.ipynb": {
+      "sha256": "a16dc41ccd5527e483cd4c82ee0b01b4b54fc61ad2b335d4834a5978b405d791",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-01/SB1_Practice.ipynb": {
+      "sha256": "5379cd967008a7276dc9bd695ab4bf4a2fd0c8b9685838df3ea930bea7e434ff",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-01/SB1_Practice_Solutions.ipynb": {
+      "sha256": "0bdafb91c281593b8b49e95f3c3af28efd9ec437dd84995fca0d060430d1c944",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-01/numbers_strings_print.ipynb": {
+      "sha256": "3770b6d9422748e1b464d8e0790af03ee8c10e32b997672ea4ac0b70e2651c99",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-01/print_&_python_outputs.ipynb": {
+      "sha256": "96a2576519eb4952c1251e6aa6b33190bba784397989d9a4f3018e90eb6f95cb",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-02/Indexing_and_Slicing_Lists.ipynb": {
+      "sha256": "84faa8e825d0dea38c5c908f70438dff1a458a29cf07b22af864a669e6a630d4",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-02/Milestone/Duplantier_M2_ASOS_Analyzing_Revenue.ipynb": {
+      "sha256": "012eeb609559212a671ca00b15c8f5907a45645df96429c11459bc376eb57c3d",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-02/Milestone/M2_ASOS_Analyzing_Revenue.ipynb": {
+      "sha256": "f0320a5e753362b086aad86594c0377857c0a4d7843f38ff8a611a7b92cb6312",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-02/Milestone/Untitled.ipynb": {
+      "sha256": "e372013436694662f9c0f22afaa2931baa84429fe1d63b34cb569e17eeb648db",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-02/SB2_Practice.ipynb": {
+      "sha256": "cfee5599c4057f8e6946d84dab177c2e099f5afef817ae457a9093ee96a04005",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-02/SB2_Practice_Solutions.ipynb": {
+      "sha256": "733e596498acb7904709135239d46a171096b0dc229c7342ecdfc0b7d61ae468",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-02/Sweaty_Betty_Common_Errors.ipynb": {
+      "sha256": "d1e107b0edb49a96e54f3871bd052eaa1e3d99bbcd82fac5e5b9f5e3f5286bae",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-02/Sweaty_Betty_Global_Sales.ipynb": {
+      "sha256": "2d5e0649f43711c76e34474ad7ed73165fa66f5a70c60996e80e4ce737179670",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-02/for-loops-on-lists.ipynb": {
+      "sha256": "1d1a30167e134eb5fa017d141dd8c04337e30da108d59348a1d6a0296efa2eda",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-02/functions_methods_numbers.ipynb": {
+      "sha256": "ebb179def0ffc91ae21906358ae89a9637709b8badf0ec33989cc9cc3bec4d29",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-02/functions_methods_strings.ipynb": {
+      "sha256": "5d19fbefbfa6d64b2e943ebd24878a8b0d49556feb7846f60428ec13ef9814cc",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-02/list_methods_and_functions.ipynb": {
+      "sha256": "ea4f7bb77ab192d9122b815b00df497cd6fa951b19f126ba2f8958e8a4c0e431",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-03/Bag_Tags.ipynb": {
+      "sha256": "836a842c44d5b9cd3e0c56604ba31a12dabe8fb0fd74cb16d4950a70e5b52fb6",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-03/Conditional_Logic_Numeric_List.ipynb": {
+      "sha256": "64d7468d63be319f01893b03c207568676fc2fe545c51415a67a7e381dc20c74",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-03/Conditional_Logic_String_Dictionary.ipynb": {
+      "sha256": "5ebd58bb0a701b5087df231f20e63357ea4df4d266273b61aed64cf76cde8c30",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-03/Dictionaries_with_Complex_Values.ipynb": {
+      "sha256": "0df193500d63c3c2ac8d3f62d8ccbbb6e83d8ce8a8262faafa4f1642385d9f81",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-03/Milestone/Duplantier_M3_College_Football_Analysis.ipynb": {
+      "sha256": "0028c66f6fe6f7a5bec2d8d4684ec713a43f5cbff3b564434304d80fb5c68fa9",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-03/Milestone/M3_College_Football_Analysis.ipynb": {
+      "sha256": "c68b7df0ffcb0ea518c47e885aa895439001637a8e05fe7e28843e0e0f6807e1",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-03/SB3_Practice.ipynb": {
+      "sha256": "438a755d8900deb78569032da8c80155a6720155992833984fa535373e265abe",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-03/SB3_Practice_Solutions.ipynb": {
+      "sha256": "fa83b854917414ce49502e625065a8538464d781201c449c407bbb877c96ac8d",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-03/dictionaries_with_one_value.ipynb": {
+      "sha256": "883707df664bd84af55fe8a1cc7b52f89b4f9131376026ce68c9b4a5ea661d39",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-03/hooli_bonuses-debugging.ipynb": {
+      "sha256": "7381dd4e0257763959c7a76d2eb47cf2ea039daf8ae3cb10e6a978f60cbf5bbf",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-03/hooli_bonuses.ipynb": {
+      "sha256": "105140815d6a74692a884880785d9c2e2a47ff1242bd2b8397313e7dbc57bf97",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-03/hooli_bonuses_UPDATED.ipynb": {
+      "sha256": "9c8afde3f384e895582cf417bdad476023edea0139c9c304d35c861ecb09718f",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-03/list_comprehensions.ipynb": {
+      "sha256": "c4e87a3953dfa8c4aaa930a11b93c8bbbff273769c03a479874dd0dbbcdf566c",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-04/Advanced_Python_Techniques.ipynb": {
+      "sha256": "3ee35aa96d869018ac6d709b1a3e30e66726d00e0c26dda5b0c53a177497773d",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-04/Common_Errors_Playlist.ipynb": {
+      "sha256": "474249f0e0d5b3a30fd20c767ef8ed71c0a8980154d9cac2ccebe18df269f1a2",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-04/LevelUp_ Dr. Who!_/dr_who_quiz.ipynb": {
+      "sha256": "015c4f97813e5c01916c47d170b392b1a61657e4c9424973eca758fa1fc8c691",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-04/SB4_Practice.ipynb": {
+      "sha256": "b8bb67f63a97d6a599052d53f98a547f9347d181a43148c09f95c24746ea269f",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-04/SB4_Practice_Solutions.ipynb": {
+      "sha256": "2d148cf27090db79fdad915e788769d2ec7d5a08e67038927b713a8a5d78bbdf",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-04/Spotify_Song_Playlists.ipynb": {
+      "sha256": "b859f88341d8d6293c5a21b0a7fbb129a305b8916df0f012d0e1d885502f8857",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-04/User_Defined_Functions.ipynb": {
+      "sha256": "bbb624f00fd46d436446f0836d60f8e413d599b513df8d2880356d6c6350bc8f",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-04/how_to_import_a_library.ipynb": {
+      "sha256": "ed0b9df0baa73aac0e2daf75f6bf75edef9a6b471f7aa44e904f847340f30913",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-04/keep_watching_while_loop.ipynb": {
+      "sha256": "4a51ddc4b8a402c1771c49df3bd5633c834d30cefdb620ef7f10294cbcb71800",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-05/Milestone/M5_Capital_Bikeshare_Ride_Analysis.ipynb": {
+      "sha256": "376544ab9034f0324eac95cfefe230eac018efd7ada34e9d1c3262fdbad9e19b",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-05/Pandas_head_tails_sample.ipynb": {
+      "sha256": "7d6c5a980fcef1369db4e2264a991a3e6b1e0a179cc488ff4a3b8d035fa8362c",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-05/Pandas_index_and_columns.ipynb": {
+      "sha256": "4440fb1d176c8969becea0a8c10663a64cf2e82a753e4b18220784f90fe18530",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-05/datasets/housing.csv": {
+      "sha256": "4c8eba8d0b805bc81ba1401dd3837c098bb7bf0cc23dd05166570b402426fba3",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-05/datasets/hulu.csv": {
+      "sha256": "350a7ab0f66749eed5a8b1990c3787e9e9273448cf76622bdb8dc94e45f94162",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-05/datasets/ma_bichette_march.csv": {
+      "sha256": "66f1d0bd257e1cc62cf417133d56462dda854b2260e31166f2bfa74b2fc0ffe5",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-05/pandas_mean_median.ipynb": {
+      "sha256": "7a3d4cf167fbf2432861e93018c5d666fc15ad28d55b89a03b27cee315797317",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-05/pandas_shape_info_describe.ipynb": {
+      "sha256": "347bb8da34375ceefdd5c549029918734fb19763648fc1dad2d43a5f5a60a81a",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-05/pandas_unique_nunique_value_counts.ipynb": {
+      "sha256": "c9437fed0c4f3a620e556fa84cf460cb9d221c314bb807bdfcbec99ce6388652",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-06/Milestone/M6_NYC_Schools.ipynb": {
+      "sha256": "ab27666562178e045aebfa759480f2785c5828c30f473b6ec4c1798ca8e43070",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-06/Milestone/datasets/schools.csv": {
+      "sha256": "b2ebb06b7aa4f6244cf4a071d8ccadcd88c11bada7b02583a869f4b934e61868",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-06/SB6_Practice.ipynb": {
+      "sha256": "3c6760425e0627035ac5c2b6de35770cbc7f230db23fb6a90b5f84798e89fef0",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-06/SB6_Practice_Solutions.ipynb": {
+      "sha256": "59aeb04830f2e7abad7204474674636f5f3a5fb90e491018dee88653c84e071e",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-06/a_safer_barcelona.ipynb": {
+      "sha256": "6f08d7d5cd93bb56c87d3e0983e3141f423d092fac6f4fc6117e5740f5ec6db4",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-06/a_safer_barcelona_debugging.ipynb": {
+      "sha256": "39fca43182a9d16b57a6c591fe17253e1f6a3e3f9d46a12399e7e2ac0708bd2a",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-06/datasets/accidents_by_date.csv": {
+      "sha256": "e4d6f549aff8c9b352449fa3cc15a983f619111677b1b607a6dab4c9ff131c59",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-06/datasets/airbnb.csv": {
+      "sha256": "039b8ca4dee46588528a8f77bd522b8cb22be97561b185da7701cccd28a03918",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-06/datasets/atl_dfw_weather.csv": {
+      "sha256": "1546d1555cdc49f585efde62bf8d40ba84d00cfb97359ffe828e576432848bf6",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-06/datasets/atl_weather.csv": {
+      "sha256": "02656bf5ffa9fb949f1832363cf27dcdb8515c38058ed63501cd172584ccb30d",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-06/datasets/avg_rainfall_by_district.csv": {
+      "sha256": "cc3477cbc1851311967ea0838416dd528aabd372082f848a5069fd7a13c66263",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-06/datasets/barcelona_accidents.csv": {
+      "sha256": "c5905be21d2f8a274caeae906fa1d90b6db96fd2367f959700b66537406ab37a",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-06/datasets/formula1_constructors_points.csv": {
+      "sha256": "82f5c2e095aa064db6382087879c213720a13c200cc129d8d5f0c6c6aa457378",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-06/datasets/nba_games_2018.csv": {
+      "sha256": "b26474992090bb06d6744d3ffc8e816062c4a0280b4094ebd27fe6058ccc0540",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-06/datasets/twitch.csv": {
+      "sha256": "38d641143b5d22caacafa66400aef9143afc2ac0851a110d31bd7c55592181b4",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-06/datasets/us_weather.csv": {
+      "sha256": "be4f233199d5b645080773de13f423dde7c7f317bdfcd12c64ff39b7efd99ceb",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-06/datasets/us_weather_summary.csv": {
+      "sha256": "2289fa55b4a2d094abbe4323245e193cea4dd5c3cba8205682fd2d16f34027d4",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-06/datasets/water_extraction.csv": {
+      "sha256": "c30711562bdb2778d7d2e7e7de263a5a0801e24d83ff00e48d9855818eb402bf",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-06/formula1-stacked-bar-charts.ipynb": {
+      "sha256": "d199ad042a2d3d9f3032036ce7d32d844fd3be758462971c57a92f77b52028c9",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-06/plotly_bar_charts.ipynb": {
+      "sha256": "a08d48aed55e2ca5eb55cabc44d6e232f4ff6edc35253da927c92148bfb9fe21",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-06/plotly_line_charts.ipynb": {
+      "sha256": "b75a738e565af22dd04733dded53f2f928d365a51d83f99010e3a54052fc9e7c",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-06/plotly_scatter_plots.ipynb": {
+      "sha256": "fe02e2f5a7c7aa985aa41af067c25dd56174a0af9cb46ba03c08ecd735ba585a",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-06/water_consumption_india.ipynb": {
+      "sha256": "eeb836bc36fd3cc44c796b284832c0786cee794a13d556d3072d5e74d1ed37b6",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-07/Common_Errors_DoorDash.ipynb": {
+      "sha256": "8120f00150746c6fa1af0f02a9ae498e43820d1f2333b7cd3f23379cb64d1b48",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-07/DoorDash.ipynb": {
+      "sha256": "43ab4bff93e62f193ee8c6304005bc3e1c74c89abc7edab3f96f0bcf0ea4053f",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-07/Milestone/M7_Olympics.ipynb": {
+      "sha256": "201bb9e7f72eb74611a9b21b290a0d3d4e248b3781e2b9eb721b50827e78dd6f",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-07/Milestone/datasets/olympics.csv": {
+      "sha256": "3db8f7e0e8fdf5168d53d620fe1c57d6c0589fb3f9ea595e87a0ddc87be85421",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-07/Pandas_Complex_Filters.ipynb": {
+      "sha256": "c15bd4147987a2497750f4f20bc5e3f85b3e97477a50a2fa40239ef2bf79bad8",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-07/Pandas_drop_and_rename.ipynb": {
+      "sha256": "190ea26c044a1fb16258b496a6a3eef0cdc81480715e9086f6dea50655be74af",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-07/Pandas_slicing_and_filtering.ipynb": {
+      "sha256": "018705f4397c5e89469a2b4dcf2c55126d47c2b58ca681a6c38e1e59696e5fb9",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-07/Pandas_sorting_values.ipynb": {
+      "sha256": "a76ca11490c3d1a183f2c040e4a76ef011dbc35ab486c82ca62418c2a8abe7d4",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-07/SB7_Practice.ipynb": {
+      "sha256": "4f8896f828827534b1d88fe60cac744e3ea3f4b4764fd9ebd46ff21c246da2d2",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-07/SB7_Practice_Solutions.ipynb": {
+      "sha256": "21db7c81f898ca997bd544a505a6581a277e2e4cf0ffde0bf85c6761d8ed6eab",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-07/datasets/HuluRaw.csv": {
+      "sha256": "bdcdacb7a21a727cfb0497771aa8e986071f85feda297bf230540d8e12076e41",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-07/datasets/cacao.csv": {
+      "sha256": "2cf5ef57f7b333034881fa611e60414241a75d9710ab3eeabea1b074c8586a8f",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-07/datasets/doordash_data.csv": {
+      "sha256": "95100b6358bee397a1da94ab07f0d286a0c3dddcd8204a224c5ee42666233d71",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-07/datasets/housing.csv": {
+      "sha256": "4c8eba8d0b805bc81ba1401dd3837c098bb7bf0cc23dd05166570b402426fba3",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-07/datasets/hulu.csv": {
+      "sha256": "dab3bc302e6d8991a1ce341ce71ee5ad749a61616905b6715fb1d8f9401cf8cf",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-07/pandas_std.ipynb": {
+      "sha256": "d045497a1c6c07c443571a612f8e0768a7ac702a393db894c9609a8754ed62db",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-08/Common_Errors_Lyft_ebikes.ipynb": {
+      "sha256": "be68665382a2a6b794a0e4e6072778c76d44741fe93f8b4f7cc663555c0f245e",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-08/Creating_New_Data.ipynb": {
+      "sha256": "e91ebce6ec3bf2e824b94ccdb72c779e9f7c3db1684cbee502eceeaecb472f6e",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-08/Lyft_ebikes_Applied_Lesson.ipynb": {
+      "sha256": "2c47feec5ede659aee33edd07e4e1ed45b1d9c12589d6aa0adebd3dce65e2434",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-08/Milestone/M8_Planetary Weather Data Analysis.ipynb": {
+      "sha256": "31df27569e0842efe9a6ba35a5ecd44f0bf359a014ccda8fc0aa2c083783dd40",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-08/Milestone/datasets/planet_weather.csv": {
+      "sha256": "934bc3722634686693fa8c0f365226c8f83e1266091a54c7b437ea455e238d0a",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-08/Pandas_Multiple_Aggregations.ipynb": {
+      "sha256": "437e6b77e773c6127b64b5f97996547c4e03a1db8424024141570e364106d774",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-08/SB8_Practice.ipynb": {
+      "sha256": "074370e5c98cadd7b2de5605936624daa526cd6612fce7fb9bcf25e87d40e53f",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-08/SB8_Practice_Solutions.ipynb": {
+      "sha256": "1f53252434a3b2040a4499073437303794bfb2cfc7255e985fe6ab311d9f4e01",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-08/datasets/dunder_mifflin_sales.csv": {
+      "sha256": "6fad527a8e50b81110e6aa2e1f5530b8e348ad59beea62bdb759a8712641f300",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-08/datasets/nike_adidas.csv": {
+      "sha256": "63551f475dfdaa445acd491016e33389cf69949448f3b92d1215de9e341ef398",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-08/datasets/school_expenses.csv": {
+      "sha256": "e6aa513f4c2b8703ffdae6805986b5770b7cac6225e223a7ed623d79fabacde4",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-08/datasets/univ.csv": {
+      "sha256": "3572e09bf6734472ff801c6907df0565cb7966a0b117d85dc4d916e369901786",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-08/nike-adidas-groupby.ipynb": {
+      "sha256": "ab8781f4ae23a4a25ad923ba0e8df3cf92cd5cbd8f2526db208b2ac65ce80ed2",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/Common_Errors_World_Happiness.ipynb": {
+      "sha256": "385f19a9f7c657928dcd928ba319a05b5db9973f966036314e073579a23495a5",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/SB9_Practice.ipynb": {
+      "sha256": "e70842a6b9895301186346aec9f2c45f163c4fd62b2e43d04244d5cd5f20b13d",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/SB9_Practice_Solutions.ipynb": {
+      "sha256": "12f4e92fa1630609373fac5816a05414a6ecb98680b74894f0b528ddffe7ccdb",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/World_Happiness_Report_Applied_Lesson.ipynb": {
+      "sha256": "ac2ee26ed5264cee4e5ea2952862d490283dceedee57e5dd2ad722143957eb46",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/baby-names.ipynb": {
+      "sha256": "a0f47a2672d2294bc3ff9e2b4f95117a2cfd86a1e71182b00dc7f6d541e841b0",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/Happiness_2015.csv": {
+      "sha256": "d79be64d11b4e36159242055e028e29ee6b4c3da6838e62d7a925bdde26eab5d",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/Happiness_2019.csv": {
+      "sha256": "daeac53b9860b81cfb82f282c70fb5feff081a973bd9bc2ab11f2d03a13b29ea",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/babynames/yob2000.csv": {
+      "sha256": "fb2e5c766d1bf6695d387990fe63c19311e463b1d8440a88ac0c1a4d15bcc249",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/babynames/yob2001.csv": {
+      "sha256": "989622aa00f90eefea3c59e062510c7fab69f6e586da5991bfaaed1a532e1d06",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/babynames/yob2002.csv": {
+      "sha256": "66f33136030f13a098f1f20846b31f20c2e07252575c02a62b3ebc3c082c86c9",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/babynames/yob2003.csv": {
+      "sha256": "5f34dabb6b1afbbb50f88ca6019af48673643173c59ed95bd7fd8d72d57aa40f",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/babynames/yob2004.csv": {
+      "sha256": "e9b3f4b4677a3102d918976b11135fa87fe2584bbe174e61a64c11ac82241b37",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/babynames/yob2005.csv": {
+      "sha256": "b97b7a1dfaae1a3fa4c090bac610e989dc6259af505e12647c16df5bcc25ce21",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/babynames/yob2006.csv": {
+      "sha256": "6df06c7e01e61401fc8eef42ba1810c56f862e8cc23609e9b4d1ab6df0b42ec6",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/babynames/yob2007.csv": {
+      "sha256": "f7f21de34ab144096daa41f571fa7396e91c3223b5ea5e5a9d441f13cc40b702",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/babynames/yob2008.csv": {
+      "sha256": "f71949cf68dc63d5388ab3a25e19695ac23d411afd88deb344111a8348cc93c7",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/babynames/yob2009.csv": {
+      "sha256": "546866ed07665f63a600507562860a11ca468f2f020a3ccf89016279710c3662",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/babynames/yob2010.csv": {
+      "sha256": "da5025af2764a06955444e45e13e2138917d3e0f266f8cc0fd0668b1068cfead",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/babynames/yob2011.csv": {
+      "sha256": "17bfb7bd17fdf9f41d1361945b84a670be382987566f3da327b8959e5190ed71",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/babynames/yob2012.csv": {
+      "sha256": "92b0f56ea7a61e7f22072658f5d488f14c2eb9c8b4195c8a9e8d9d8369792511",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/babynames/yob2013.csv": {
+      "sha256": "a6b1146fec3c3920d0e17d4aa8d2f58bd7663ccbdd20bfe666cdf48a795ab139",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/babynames/yob2014.csv": {
+      "sha256": "f290d02d4f99bdca22bbee4076009d8479103d31a47e2ccb2a8ff1d3402cd0e8",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/babynames/yob2015.csv": {
+      "sha256": "58f2ce44a4702d87001c3ac1876785893060ed2b01713b44fe85b83e18ff82c9",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/babynames/yob2016.csv": {
+      "sha256": "29626e44bee52203728c7357326901c85da690fed134b54eba78a8f16fc20e2a",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/babynames/yob2017.csv": {
+      "sha256": "de46cf0faec3f74620925e512eb497c5bb4366437313bc557147c65ddfce8cab",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/babynames/yob2018.csv": {
+      "sha256": "3fcdadf42300701fede903b809194e27fe118132b4386a03c11d1a93e052d810",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/babynames/yob2019.csv": {
+      "sha256": "ad8b0698e64f0fb27d779db6ab71475390fc0490d43a5b1124cafc51af00d463",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/babynames/yob2020.csv": {
+      "sha256": "6c10441e92ab98690ba1432110c54f4da003b2da88e513d90d3e50c4e7352b7a",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/babynames/yob2021.csv": {
+      "sha256": "f6546e5fc45ef228f38c0a3a7bee3b50ea9461e573eb025f313f502778ab1efc",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/book_info.csv": {
+      "sha256": "d04e0df0f9edb2812472129f49395d7cddcb6c09eee403706374eccc33733c0c",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/book_metrics.csv": {
+      "sha256": "9df1b85904245cdb26d81d517b229ecdfb330ee9aa95e3979d6a90b2ad3d3ae4",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/books1.csv": {
+      "sha256": "428474686ba7972745061abcd1141fb5a65b8dc5aa302a110fa2967e9c24f4ef",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/books2.csv": {
+      "sha256": "ed766881a4d186816b358fa57ef33491e6b95e297bde6d88ec68afb550cc9252",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/businesses.csv": {
+      "sha256": "772bc4feaa14f498c929a946cf5efe468793198860c82f746c03a95f0639f688",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/categories.csv": {
+      "sha256": "e94bb7b8281f1ff0521b26385dab6b025971b6c05e0457ab0161a71527ea3ea2",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/countries.csv": {
+      "sha256": "0ba12e1e1db119d7450b756e59d5b9c17f62ebd81ce3257aa1b389693a77a294",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/customer_revenue.csv": {
+      "sha256": "36e21bff11c00be43e983ec4c5076a33c52d3ed927dc3c285aaf082b801bd8aa",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/email_campaigns.csv": {
+      "sha256": "24170d916737f523c51ba224c0a0556948953bc82681a6c5f5d8ba6e1d8e018c",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/iron_man_1.csv": {
+      "sha256": "d11750b4227b2755477c02d86831053b24294c6051da4fc3b047c0b4ae83b8d7",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/datasets/iron_man_2.csv": {
+      "sha256": "bc0a1fadb1dde3993b6788644357c5872d98ab1010695529c88dcee928defb32",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/how_to_think_about_joins.ipynb": {
+      "sha256": "f52d5650fe6042ae33430cb961e18bb83ce70a3b568da78cdaa7be76237f0b4f",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/iron-man-outer-merge.ipynb": {
+      "sha256": "74bb3f21abcf4a630259b0d5ae73ee2e53b4782e8ed5a3d1c6b885b65f3db1a7",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "SkillBuilder-09/oldest-businesses-merge.ipynb": {
+      "sha256": "756ab7f19898d71ab34ab293e83ae7ef0c30382fc1d90a4d8dea28e218565ae7",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "studio/dm-sans-OFL.txt": {
+      "sha256": "7ec15e79c59bc14b86436a17e5eb7926b46cbcaeb08e1a7e6c110b415e6eb2a2",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "studio/instrument-italic-OFL.txt": {
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "studio/pdf.mjs": {
+      "sha256": "522ad2c83bc8a0010e7f0cc60d0892b77c8d2bf2c9702dc12288311d94270f42",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "studio/pdf.worker.mjs": {
+      "sha256": "b4c8353ded0d88d2e2009574a29eb4e0c3ff7e942ecdf51ef5f71566a9667f31",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    },
+    "studio/pdfjs-LICENSE.txt": {
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "reason": "Original third-party implementation, license, raw research dataset or historical computational evidence. Preserve authenticity."
+    }
+  },
+  "scope": "All tracked and proposed first-party text, PDF text/metadata and DOCX XML. Historical third-party/raw evidence is never silently rewritten. Preserved files are exact-hash bound.",
+  "images": "Genuine screenshot evidence retains original pixels and is reviewed visually; source typography inside an authentic capture is not retouched.",
+  "preservation_normalization": "Original Git text content is compared after LF line-ending normalization for Windows/Linux portability; semantic content remains unchanged."
+}

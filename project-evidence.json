@@ -280,9 +280,9 @@
       "name": "UNPHUCKED",
       "industry": "Personal productivity",
       "kind": "Mobile systems / AI-assisted development",
-      "status": "Private Android candidates",
-      "question": "How do you make planning changes reviewable, recoverable and explicit about missing data?",
-      "result": "I specified cross-domain workflows, review and undo boundaries, and source-to-build verification for a React Native application.",
+      "status": "Private mobile development",
+      "question": "Make everyday planning changes understandable and recoverable.",
+      "result": "I directed mobile workflows for money, health and planning, including review, undo and explicit handling of missing data.",
       "skill_links": [
         {
           "name": "React Native",
@@ -831,9 +831,9 @@
       "name": "Search and rescue systems",
       "industry": "Public safety",
       "kind": "Client work",
-      "status": "Integration work",
-      "question": "A missing iPhone feature left search teams with a gap in casualty reporting.",
-      "result": "I built two services that let iPhone users send casualty reports through ordinary map markers.",
+      "status": "Paid integration work",
+      "question": "Casualty-reporting interoperability for an Alaska rescue team.",
+      "result": "I developed and tested map-marker integrations, with loop prevention, compatibility checks and privacy-aware reporting.",
       "skill_links": [
         {
           "name": "Python",
@@ -1576,9 +1576,9 @@
       "name": "Omega",
       "industry": "Developer tools",
       "kind": "AI-assisted engineering systems",
-      "status": "Private / bounded candidates",
-      "question": "How do you coordinate useful AI work without confusing activity, permission and verified completion?",
-      "result": "I specified objective, context, resource and review boundaries, and used recorded experiments to distinguish bounded capability from broad autonomy.",
+      "status": "Local framework / bounded tests",
+      "question": "Coordinate AI-assisted work without confusing activity with verified completion.",
+      "result": "I specified task, resource and review boundaries, then used recorded experiments to examine behavior and failure recovery.",
       "skill_links": [
         {
           "name": "Python",

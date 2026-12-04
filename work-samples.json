@@ -737,7 +737,7 @@
       "JavaScript"
     ],
     "type": "Application screenshots",
-    "description": "Look Studio: genuine synthetic-portrait captures. Inspect the explicitly scoped evidence and its publication boundary.",
+    "description": "Inspect actual desktop, lighting and mobile views from an isolated QA session using an approved synthetic portrait.",
     "source": "December 3, 2026: reviewed QA captures or newly created independent portfolio example.",
     "limitation": "No private source or proprietary rendering method is published. Synthetic fixtures are not live commerce or customer records.",
     "body": "",
@@ -767,7 +767,7 @@
       "JavaScript"
     ],
     "type": "Interactive demonstration",
-    "description": "Explore a look: independent colour-control example. Inspect the explicitly scoped evidence and its publication boundary.",
+    "description": "Switch genuine before/after captures, then explore colour and intensity in a separate independent control example.",
     "source": "December 3, 2026: reviewed QA captures or newly created independent portfolio example.",
     "limitation": "No private source or proprietary rendering method is published. Synthetic fixtures are not live commerce or customer records.",
     "body": "",
@@ -797,7 +797,7 @@
       "JavaScript"
     ],
     "type": "Interactive demonstration",
-    "description": "Validate a fictional catalog record. Inspect the explicitly scoped evidence and its publication boundary.",
+    "description": "Change a fictional SKU, price or stock quantity and inspect explicit validation without saving business data.",
     "source": "December 3, 2026: reviewed QA captures or newly created independent portfolio example.",
     "limitation": "No private source or proprietary rendering method is published. Synthetic fixtures are not live commerce or customer records.",
     "body": "",
@@ -827,7 +827,7 @@
       "JavaScript"
     ],
     "type": "Application screenshot",
-    "description": "Storefront: sanitized QA layout. Inspect the explicitly scoped evidence and its publication boundary.",
+    "description": "Inspect the real storefront layout running with modified branding, fictional products and disabled commerce.",
     "source": "December 3, 2026: reviewed QA captures or newly created independent portfolio example.",
     "limitation": "No private source or proprietary rendering method is published. Synthetic fixtures are not live commerce or customer records.",
     "body": "",

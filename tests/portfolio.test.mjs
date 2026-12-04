@@ -56,7 +56,7 @@ test("all local navigation, assets, page headings and fragments resolve", () => 
 });
 
 test("curated home, complete archive, categories, technology and capability routes", () => {
-  assert.equal([...home.matchAll(/class="project(?: feature)?"/g)].length, 6);
+  assert.equal([...home.matchAll(/<article class="project(?: [^"]*)?"/g)].length, 3);
   assert.equal([...archive.matchAll(/class="card project"/g)].length, studies.length);
   assert.equal([...archive.matchAll(/data-filter="/g)].length, 14);
   for (const id of [
@@ -96,4 +96,13 @@ test("the homepage directory has exactly one link to every case, open by default
   for (const p of studies) assert.equal(region.split('href="' + p.file + '"').length, 2, p.file);
   assert.equal([...region.matchAll(/<details open>/g)].length, 10);
   assert.equal(studies.filter(p => !p.companion_to).length, 37);
+});
+
+
+test("recruiter entry points are prominent and the lead selection is intentional",()=>{
+ assert.ok(home.includes('Software, data &amp; intelligent workflows.'));
+ for(const target of ['lab.html#work-samples','resume-viewer.html?resume=general','case-study-look-studio.html','case-study-portfolio-intelligence.html','case-study-field-atlas.html'])assert.ok(home.includes('href="'+target+'"'),target);
+ const selected=[...home.matchAll(/<!-- project-copy: ([a-z0-9-]+) -->/g)].map(m=>m[1]);
+ assert.deepEqual(selected,['building-for-a-search-and-rescue-team-in-western-alaska','unphucked-money-body-and-life-app','omega']);
+ assert.ok(home.indexOf('id="sample-entry"')<home.indexOf('id="selected-heading"'));
 });
