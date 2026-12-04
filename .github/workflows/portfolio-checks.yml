@@ -9,6 +9,10 @@ on:
         type: string
   push:
     branches: [main]
+# Superseded PR runs can stop. Each main or manual verification retains its own group.
+concurrency:
+  group: portfolio-checks-${{ github.event_name }}-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 permissions:
   contents: read
 jobs:
@@ -76,6 +80,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
+          # Retain failures, reviewed evidence, main and explicit verification for the full period.
+          retention-days: ${{ github.event_name == 'pull_request' && job.status == 'success' && !contains(github.event.pull_request.labels.*.name, 'preserve-evidence') && 7 || 90 }}
           name: portfolio-3-2-browser-evidence
           path: |
             refinement-results
