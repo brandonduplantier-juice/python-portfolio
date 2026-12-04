@@ -3,6 +3,7 @@ from pathlib import Path
 from shutil import copy2
 import os
 from publication_safety import validate,validate_git,public_bytes
+from editorial import audit
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / ".portfolio-public"
@@ -16,6 +17,7 @@ PUBLIC_FOLDERS = {
 
 
 def build():
+    audit()
     files = [*ROOT.glob("*.html"), ROOT / "resume.pdf", *[ROOT / name for name in ["project-evidence.json", "work-samples.json", "publication-review.json", "unphucked-evidence.json"]]]
     for folder, extensions in PUBLIC_FOLDERS.items():
         files.extend(path for path in (ROOT / folder).iterdir() if path.suffix in extensions)

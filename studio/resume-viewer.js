@@ -6,7 +6,7 @@ const key = [...select.options].some(option => option.value === requested) ? req
 select.value = key;
 const file = artifact ? `samples/${key}.pdf` : key === "general" ? "resume.pdf" : `resumes/${key}.pdf`;
 const label = select.selectedOptions[0].textContent;
-document.title = `${label} — Brandon Duplantier`;
+document.title = `${label}: Brandon Duplantier`;
 document.querySelector("h1").textContent = label;
 for (const id of ["pdf-native", "pdf-download"]) document.getElementById(id).href = file;
 select.addEventListener("change", () => { location.href = `${artifact ? "artifact-viewer" : "resume-viewer"}.html?${parameter}=${select.value}`; });

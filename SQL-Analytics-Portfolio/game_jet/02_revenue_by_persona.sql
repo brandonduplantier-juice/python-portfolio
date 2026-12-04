@@ -1,5 +1,5 @@
 -- Revenue by Persona
--- 210 whales (9% of paying users) generate $4M — 52% of total revenue.
+-- 210 whales (9% of paying users) generate $4M: 52% of total revenue.
 -- Dolphins generate $2.9M across 615 users. Minnows $733K across 701 users.
 -- Key insight: retention efforts should prioritize whale and dolphin tiers.
 

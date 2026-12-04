@@ -1,0 +1,24 @@
+/* Focused recruiter acceptance refinements; existing visual identity retained. */
+main p{max-width:75ch}
+.hero .intro h1{font-size:clamp(4.25rem,7.5vw,7rem)}
+.hero-line{max-width:23ch;font-size:clamp(1.45rem,2.25vw,2rem);line-height:1.25}
+.contribution-note{margin:16px 0 22px;color:var(--muted);font-size:.875rem;line-height:1.65;max-width:56ch}
+.directory-shortcut{margin:18px 0 8px}.directory-shortcut a{font-weight:600}
+.sample-entry,.supporting-work{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,80px);align-items:start}
+.sample-entry h2,.supporting-work h2{font-size:clamp(2rem,3.8vw,3.25rem);line-height:1.12;margin-bottom:22px}
+.sample-entry-links{display:grid;gap:0;border-top:1px solid var(--line)}
+.sample-entry-links a,.supporting-work li a{display:grid;gap:6px;padding:20px 0;border-bottom:1px solid var(--line);text-decoration:none;min-height:72px}
+.sample-entry-links strong,.supporting-work strong{font-size:1.1rem;font-weight:600}
+.sample-entry-links span,.supporting-work li span{color:var(--muted);font-size:.95rem;line-height:1.65}
+.sample-entry-links a:hover strong,.supporting-work a:hover strong{color:var(--gold)}
+.supporting-work ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.supporting-work li{margin:0}
+.featured-grid>.omega-feature{display:block}.featured-grid .omega-art{min-height:320px;padding:28px}
+.featured-grid .unphucked-feature .project-art{min-height:320px;max-height:380px}
+.beauty-related{font-size:.9rem}
+.case-sections>section>p{max-width:75ch}.case-sections>section>ul{max-width:75ch;padding-left:24px;line-height:1.8}
+.eyeline,.availability,.atlas-bar,.atlas-index,.project-meta,.caption,.crumb,.scope{font-size:.78rem}
+.project .skill{font-size:.8rem}
+@media(min-width:761px) and (max-width:1100px){.brand>span{display:none}#main-nav{gap:16px}#main-nav a{font-size:.82rem}.mast-end{gap:10px}}
+@media(max-width:760px){.hero .intro h1{font-size:clamp(3.8rem,14vw,6rem)}.sample-entry,.supporting-work{grid-template-columns:minmax(0,1fr)}.sample-entry-links a,.supporting-work li a{padding-block:18px}.hero .actions{flex-wrap:wrap}.contribution-note{font-size:.875rem}.featured-grid .omega-art{min-height:240px}.featured-grid .unphucked-feature .project-art{min-height:300px}}
+@media(prefers-reduced-motion:no-preference){.sample-entry-links strong,.supporting-work strong{transition:color 150ms ease}}

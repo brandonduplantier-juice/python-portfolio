@@ -1,5 +1,5 @@
 [build]
-  command = "python3 write_index.py --check && python3 tools/build_public.py"
+  command = "python3 -m pip install --disable-pip-version-check -r requirements-publication.txt && python3 write_index.py --check && python3 tools/build_public.py"
   publish = ".portfolio-public"
 
 [[headers]]

@@ -29,7 +29,7 @@ Never commit secrets, personal data or local credentials. Use existing dependenc
 - [ ] Documentation updated when needed.
 - [ ] Deployment and rollback implications recorded.
 
-## December 3 — flagship and work-sample expansion
+## December 3: flagship and work-sample expansion
 
 UNPHUCKED is promoted with eight intact original synthetic Android captures, 13 scoped module records, 40 linked skills and five career pathways. The source audit inventories 3,483 files and inspects selected implementation contracts and release/test reports; it is not a claim that every source line was independently certified. Captures (8e18ca9), recorded app checks (e6aa802) and later source (83748c0) are deliberately distinguished.
 
@@ -41,7 +41,7 @@ Regenerate with `python write_index.py`, `python tools/build_work_samples.py`, a
 
 Release acceptance requires passing CI, preview inspection and production verification. Rollback: revert this feature merge to the preceding production commit 35f4f6c365ce55523c3cf423819fb157798244f3 and let Netlify deploy the restored main tree. Private application source and historical application materials are untouched.
 
-## Portfolio Intelligence and beauty evidence — December 3
+## Portfolio Intelligence and beauty evidence: December 3
 
 This additive release retains 37 project families and extends the directory to 11 companion studies, with 28 curated samples. Omega and Portfolio Intelligence have qualified engineering studies, generic architecture and expandable timelines. The beauty platform now has separate storefront, Look Studio and merchant studies. Look Studio uses genuine local-QA captures with a separately generated fictional adult portrait, plus a clearly labeled three-state screenshot walkthrough. The storefront capture replaces original media with original code-native fictional artwork. The merchant example is newly written independent code; no live dashboard or private renderer is exposed.
 

@@ -1,4 +1,4 @@
-# Portfolio 3.2 — interaction refinement
+# Portfolio 3.2: interaction refinement
 
 Baseline: production commit `c994ee9`, reproduced December 3, 2026.
 

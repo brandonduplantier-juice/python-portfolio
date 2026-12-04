@@ -8,6 +8,7 @@ for(const [label,width] of [['desktop',1440],['tablet',768],['mobile',390]])test
  const records=[];let errors=[];page.on('pageerror',e=>errors.push(e.message));
  for(const file of pages){
   errors=[];const response=await page.goto(base+file);await page.evaluate(()=>document.fonts.ready);
+  if (/^(resume|artifact)-viewer/.test(file)) await expect(page.locator('html')).toHaveAttribute('data-pdf-ready','true',{timeout:15000});
   for(const img of await page.locator('img').all()){await img.scrollIntoViewIfNeeded();await expect.poll(()=>img.evaluate(i=>i.complete),{timeout:10000}).toBeTruthy();}
   await page.locator('body').press('Control+Home');
   const geometry=await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth,height:document.documentElement.scrollHeight,heading:document.querySelector('h1')?.textContent,images:[...document.images].map(i=>({src:i.getAttribute('src'),width:i.naturalWidth,loaded:i.complete}))}));
