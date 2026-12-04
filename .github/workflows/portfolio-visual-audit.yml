@@ -1,0 +1,33 @@
+name: Portfolio visual inventory
+on:
+  workflow_dispatch:
+    inputs:
+      public_url:
+        description: Approved deployed portfolio URL
+        required: true
+        type: string
+      phase:
+        description: before or after
+        required: true
+        type: choice
+        options: [before, after]
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --package-lock=false @playwright/test@1.56.1
+      - run: npx playwright test --config playwright.visual.config.mjs
+        env:
+          PORTFOLIO_AUDIT_URL: ${{ inputs.public_url }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: portfolio-visual-${{ inputs.phase }}
+          path: visual-audit-results
+          retention-days: 7
