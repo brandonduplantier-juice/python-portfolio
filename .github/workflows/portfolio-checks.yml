@@ -60,6 +60,11 @@ jobs:
           node-version: '22'
       - run: npm install --no-save --package-lock=false @playwright/test@1.56.1
       - run: npx playwright install --with-deps firefox ffmpeg
+      - name: Capture every deployed public page when explicitly requested
+        if: inputs.public_url != ''
+        run: npx playwright test --config playwright.visual.config.mjs
+        env:
+          PORTFOLIO_AUDIT_URL: ${{ inputs.public_url }}
       - name: Build candidate and immutable production baseline
         run: |
           python3 tools/build_public.py
@@ -87,3 +92,4 @@ jobs:
             refinement-results
             refinement-report
             refinement-lighthouse
+            visual-audit-results
