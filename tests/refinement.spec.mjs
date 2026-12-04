@@ -2,6 +2,12 @@ import { test, expect } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 const base = process.env.PORTFOLIO_TEST_URL || 'http://127.0.0.1:8765/';
 const baseline = process.env.PORTFOLIO_BASELINE_URL || 'http://127.0.0.1:8766/';
+// The Netlify collaboration drawer is preview tooling, not visitor-facing portfolio UI.
+// Its iframe intercepted a Firefox hover at 760px. Keep it out of isolated app checks.
+test.beforeEach(async({context})=>{
+ if(base.includes('deploy-preview-')) await context.route('**/.netlify/scripts/cdp*',route=>route.abort());
+});
+
 const widths = [320,390,480,760,768,1024,1280,1440,1920,2560,3440];
 const resumes = ['general','data-analytics','software-engineering','software-qa','ai-automation','business-operations','bioinformatics'];
 const capabilities = JSON.parse(readFileSync(new URL('../studio/capabilities.json',import.meta.url)));
