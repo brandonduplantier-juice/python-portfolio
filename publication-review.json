@@ -1016,6 +1016,108 @@
       "sample_review": "Requires owner approval",
       "decision": "No additional private code, screenshots or operational data published; retain the verified public case study.",
       "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
+    },
+    {
+      "project": "portfolio-intelligence",
+      "name": "Portfolio Intelligence",
+      "case_study": "case-study-portfolio-intelligence.html",
+      "demonstrated_skills": [
+        "Python",
+        "SQLite",
+        "Data Engineering",
+        "Event Processing",
+        "Evidence Verification",
+        "Data Validation",
+        "Workflow Design",
+        "Technical Documentation",
+        "GitHub API",
+        "Automated Testing",
+        "Approval Workflows",
+        "AI-Assisted Development"
+      ],
+      "career_pathways": [
+        "software-engineering",
+        "software-qa",
+        "ai-automation",
+        "data-analytics",
+        "business-operations"
+      ],
+      "classification": "Safe as a simplified demonstration",
+      "decision": "Generic system description and independent sample only; private ledger, raw evidence and repository details withheld.",
+      "sample_review": "Independent publication-gate example; private ledger withheld"
+    },
+    {
+      "project": "beauty-storefront",
+      "name": "Beauty storefront",
+      "case_study": "case-study-beauty-storefront.html",
+      "demonstrated_skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Accessibility",
+        "UI/UX Design"
+      ],
+      "career_pathways": [
+        "software-engineering",
+        "software-qa",
+        "business-operations"
+      ],
+      "curated_samples": [
+        "beauty-storefront-capture"
+      ],
+      "existing_public_references": [],
+      "sample_review": "Approved for public release",
+      "decision": "Only reviewed sanitized captures and original independent examples. All 47 source portraits and source implementation remain withheld.",
+      "verification": "Genuine QA UI capture with synthetic media; source inspection is distinguished from executed tests."
+    },
+    {
+      "project": "look-studio",
+      "name": "Look Studio",
+      "case_study": "case-study-look-studio.html",
+      "demonstrated_skills": [
+        "JavaScript",
+        "UI/UX Design",
+        "Canvas",
+        "Accessibility",
+        "Software QA"
+      ],
+      "career_pathways": [
+        "software-engineering",
+        "software-qa",
+        "business-operations"
+      ],
+      "curated_samples": [
+        "look-studio-captures",
+        "beauty-preview-demo"
+      ],
+      "existing_public_references": [],
+      "sample_review": "Approved for public release",
+      "decision": "Only reviewed sanitized captures and original independent examples. All 47 source portraits and source implementation remain withheld.",
+      "verification": "Genuine QA UI capture with synthetic media; source inspection is distinguished from executed tests."
+    },
+    {
+      "project": "beauty-merchant-dashboard",
+      "name": "Merchant dashboard",
+      "case_study": "case-study-beauty-merchant-dashboard.html",
+      "demonstrated_skills": [
+        "Python",
+        "Flask",
+        "PostgreSQL",
+        "Data Validation",
+        "Workflow Design"
+      ],
+      "career_pathways": [
+        "software-engineering",
+        "software-qa",
+        "business-operations"
+      ],
+      "curated_samples": [
+        "merchant-record-demo"
+      ],
+      "existing_public_references": [],
+      "sample_review": "Approved for public release",
+      "decision": "Only reviewed sanitized captures and original independent examples. All 47 source portraits and source implementation remain withheld.",
+      "verification": "Genuine QA UI capture with synthetic media; source inspection is distinguished from executed tests."
     }
   ],
   "withheld": [
@@ -1066,6 +1168,12 @@
       "sample": "Unlicensed game assets and private simulator source",
       "classification": "Requires owner approval",
       "reason": "Third-party rights and proprietary modeling; new generic probability example only."
+    },
+    {
+      "project": "Look Studio",
+      "sample": "47 existing portraits and screenshots containing them",
+      "classification": "Requires rights verification",
+      "reason": "Explicitly held by the owner; only the separately generated synthetic portrait is approved."
     }
   ]
 }

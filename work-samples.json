@@ -655,5 +655,190 @@
       "ai-automation"
     ],
     "download": "samples/portfolio-test-plan.pdf"
+  },
+  {
+    "id": "resource-gate",
+    "title": "Permission first. Then capacity.",
+    "url": "sample-resource-gate.html",
+    "projects": [
+      "omega"
+    ],
+    "skills": [
+      "Resource Governance",
+      "Permission Boundaries",
+      "Software QA"
+    ],
+    "technologies": [
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "type": "Interactive example",
+    "description": "Change synthetic prerequisites and inspect the explicit decision boundary. No external task is launched and nothing is published.",
+    "source": "New independent December 2026 portfolio example; standard fail-closed decision rules.",
+    "limitation": "Not a private project engine, live permission system or automatic sanitization proof.",
+    "body": "",
+    "safety": "Safe as a simplified demonstration",
+    "sanitization": "Fictional local state; independent implementation; no private records or algorithms.",
+    "contribution": "Requirements, boundary review and AI-assisted implementation.",
+    "pathways": [
+      "software-engineering",
+      "software-qa",
+      "ai-automation",
+      "business-operations"
+    ]
+  },
+  {
+    "id": "evidence-gate",
+    "title": "Evidence is not publication permission.",
+    "url": "sample-evidence-gate.html",
+    "projects": [
+      "portfolio-intelligence"
+    ],
+    "skills": [
+      "Evidence Verification",
+      "Approval Workflows",
+      "Data validation"
+    ],
+    "technologies": [
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "type": "Interactive example",
+    "description": "Change synthetic prerequisites and inspect the explicit decision boundary. No external task is launched and nothing is published.",
+    "source": "New independent December 2026 portfolio example; standard fail-closed decision rules.",
+    "limitation": "Not a private project engine, live permission system or automatic sanitization proof.",
+    "body": "",
+    "safety": "Safe as a simplified demonstration",
+    "sanitization": "Fictional local state; independent implementation; no private records or algorithms.",
+    "contribution": "Requirements, boundary review and AI-assisted implementation.",
+    "pathways": [
+      "software-engineering",
+      "software-qa",
+      "ai-automation",
+      "business-operations"
+    ]
+  },
+  {
+    "id": "look-studio-captures",
+    "title": "Look Studio: genuine synthetic-portrait captures",
+    "projects": [
+      "look-studio",
+      "beauty-storefront-and-merchant-platform"
+    ],
+    "skills": [
+      "UI/UX Design",
+      "Software QA"
+    ],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "type": "Application screenshots",
+    "description": "Look Studio: genuine synthetic-portrait captures. Inspect the explicitly scoped evidence and its publication boundary.",
+    "source": "December 3, 2026: reviewed QA captures or newly created independent portfolio example.",
+    "limitation": "No private source or proprietary rendering method is published. Synthetic fixtures are not live commerce or customer records.",
+    "body": "",
+    "url": "case-study-look-studio.html#captures",
+    "safety": "Approved for public release",
+    "sanitization": "New synthetic portrait and original code-native artwork; private branding and records withheld.",
+    "contribution": "Product direction and AI-assisted implementation/review, with explicit evidence boundaries.",
+    "pathways": [
+      "software-engineering",
+      "software-qa",
+      "business-operations"
+    ]
+  },
+  {
+    "id": "beauty-preview-demo",
+    "title": "Explore a look: independent colour-control example",
+    "projects": [
+      "look-studio"
+    ],
+    "skills": [
+      "UI/UX Design",
+      "Software QA"
+    ],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "type": "Interactive demonstration",
+    "description": "Explore a look: independent colour-control example. Inspect the explicitly scoped evidence and its publication boundary.",
+    "source": "December 3, 2026: reviewed QA captures or newly created independent portfolio example.",
+    "limitation": "No private source or proprietary rendering method is published. Synthetic fixtures are not live commerce or customer records.",
+    "body": "",
+    "url": "sample-beauty-preview.html",
+    "safety": "Approved for public release",
+    "sanitization": "New synthetic portrait and original code-native artwork; private branding and records withheld.",
+    "contribution": "Product direction and AI-assisted implementation/review, with explicit evidence boundaries.",
+    "pathways": [
+      "software-engineering",
+      "software-qa",
+      "business-operations"
+    ]
+  },
+  {
+    "id": "merchant-record-demo",
+    "title": "Validate a fictional catalog record",
+    "projects": [
+      "beauty-merchant-dashboard"
+    ],
+    "skills": [
+      "UI/UX Design",
+      "Data validation"
+    ],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "type": "Interactive demonstration",
+    "description": "Validate a fictional catalog record. Inspect the explicitly scoped evidence and its publication boundary.",
+    "source": "December 3, 2026: reviewed QA captures or newly created independent portfolio example.",
+    "limitation": "No private source or proprietary rendering method is published. Synthetic fixtures are not live commerce or customer records.",
+    "body": "",
+    "url": "sample-merchant-record.html",
+    "safety": "Approved for public release",
+    "sanitization": "New synthetic portrait and original code-native artwork; private branding and records withheld.",
+    "contribution": "Product direction and AI-assisted implementation/review, with explicit evidence boundaries.",
+    "pathways": [
+      "software-engineering",
+      "software-qa",
+      "business-operations"
+    ]
+  },
+  {
+    "id": "beauty-storefront-capture",
+    "title": "Storefront: sanitized QA layout",
+    "projects": [
+      "beauty-storefront"
+    ],
+    "skills": [
+      "UI/UX Design",
+      "Software QA"
+    ],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "type": "Application screenshot",
+    "description": "Storefront: sanitized QA layout. Inspect the explicitly scoped evidence and its publication boundary.",
+    "source": "December 3, 2026: reviewed QA captures or newly created independent portfolio example.",
+    "limitation": "No private source or proprietary rendering method is published. Synthetic fixtures are not live commerce or customer records.",
+    "body": "",
+    "url": "case-study-beauty-storefront.html#captures",
+    "safety": "Approved for public release",
+    "sanitization": "New synthetic portrait and original code-native artwork; private branding and records withheld.",
+    "contribution": "Product direction and AI-assisted implementation/review, with explicit evidence boundaries.",
+    "pathways": [
+      "software-engineering",
+      "software-qa",
+      "business-operations"
+    ]
   }
 ]

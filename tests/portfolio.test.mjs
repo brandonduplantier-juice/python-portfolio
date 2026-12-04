@@ -9,7 +9,7 @@ const home = read("index.html");
 const archive = read("work.html");
 
 test("complete evidence, stable URLs and six targeted PDF resumes", () => {
-  assert.equal(studies.length, 44);
+  assert.equal(studies.length, 48);
   assert.equal(new Set(studies.map((p) => p.file)).size, studies.length);
   for (const project of studies) {
     const page = read(project.file);
@@ -95,5 +95,5 @@ test("the homepage directory has exactly one link to every case, open by default
   const region = home.split("<!-- directory -->")[1].split("<!-- end directory -->")[0];
   for (const p of studies) assert.equal(region.split('href="' + p.file + '"').length, 2, p.file);
   assert.equal([...region.matchAll(/<details open>/g)].length, 10);
-  assert.equal(studies.filter(p => !p.companion_to).length, 36);
+  assert.equal(studies.filter(p => !p.companion_to).length, 37);
 });

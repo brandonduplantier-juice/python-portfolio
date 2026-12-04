@@ -50,8 +50,8 @@ import { createHash } from 'node:crypto';
 test('publication inventory and screenshot provenance remain complete and safe',()=>{
   const samples=JSON.parse(readFileSync(new URL('../work-samples.json',import.meta.url),'utf8'));
   const review=JSON.parse(readFileSync(new URL('../publication-review.json',import.meta.url),'utf8'));
-  assert.equal(samples.length,22);assert.equal(new Set(samples.map(s=>s.id)).size,22);
-  assert.equal(review.projects.length,44);assert.equal(new Set(review.projects.map(p=>p.project)).size,44);
+  assert.equal(samples.length,28);assert.equal(new Set(samples.map(s=>s.id)).size,28);
+  assert.equal(review.projects.length,48);assert.equal(new Set(review.projects.map(p=>p.project)).size,48);
   for(const sample of samples)for(const key of ['source','limitation','safety','sanitization','contribution'])assert.ok(sample[key],sample.id+' '+key);
   const captures=JSON.parse(readFileSync(new URL('../samples/unphucked-capture-provenance.json',import.meta.url),'utf8'));
   assert.equal(captures.length,8);

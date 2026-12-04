@@ -1,0 +1,874 @@
+{
+  "version": 1,
+  "review_date": "2026-12-03",
+  "authorization": "Owner conditional publication authorization; only sanitized verified public material passing review. Existing production assets retained.",
+  "normalization": "UTF-8 text line endings are normalized to LF before hashing and publication; binary bytes are unchanged.",
+  "review_boundary": "Exact public package; private source, ledger and runtime remain outside this repository. Scanning is not a legal or security guarantee.",
+  "approved_files": {
+    "about.html": {
+      "sha256": "a780248488f47f49dd84f2eef3fc0c533d73738bdcbc87e2d92231ae900b77d6",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "artifact-viewer.html": {
+      "sha256": "cb66dee86df94b09c94d5630b0a9666fe4b51ff62c17277ab43bacf6306204c1",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-aging-clock-dashboard.html": {
+      "sha256": "537a5f853f2e8d6e8d12c15cdd40b2bfb61644db2c2b46842d23c8b3db279024",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-alterations.html": {
+      "sha256": "e508fcfc9c52c5e1cf13a79cff614aec9cda6369febec4e36edf1dd583daa925",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-amazon-sourcing.html": {
+      "sha256": "932aab91f2c5bb635fe2a879ef1aeb5c02ee18bac2adb734c472b3799aa9fd58",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-aniimo-planner.html": {
+      "sha256": "da7f58b02281a7fc0b139a69283cf08b4b97641ccda8108f48dfd1b5303be16a",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-beauty-merchant-dashboard.html": {
+      "sha256": "807dbbc1df84d1ec2dd8b41610e5850a322041cf68a7caa48a0e1cd536fe1f5a",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-beauty-platform.html": {
+      "sha256": "d1fe384f5443a361f5cc080df44db29cc96c1dbe4b80d114fc449ec94b38a1e8",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-beauty-storefront.html": {
+      "sha256": "c559f425ff92bd58f5dfee6e65f8d655cecca10888664b34891db4ca65568d22",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-biological-age-mortality.html": {
+      "sha256": "1aac552306bbbf81cb30622e94c267676d12c9a0dfef61cb40de3452c4969fd8",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-career-ops-contribution.html": {
+      "sha256": "3469aaa0e4c4f7fb2638209705dabc23a9a9fc7c80174f194efb5ddb97200c4d",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-configuration-comparison.html": {
+      "sha256": "648e89bda6e66d6ec3f501b50f20b91c0324d0e2a57e45124511d8aeaa546363",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-controller-software.html": {
+      "sha256": "4e3e2fe1b88fb7fb4010f88cf5bff76b549baf06fe19b3f552d9bb647c3fa728",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-craftpath.html": {
+      "sha256": "c7fe142ba6e5617c2a172e348d33903b9c03dbe4bdc86b07e74b6828c4db0769",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-dna-methylation.html": {
+      "sha256": "dc462d774ef755ecafb368c80aa766d94e8e8682fc0689c381253f4e021f562a",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-employee-attrition-risk-dashboard.html": {
+      "sha256": "dea5b430156787fc61d22a4fcb1c0885fb9d09795d7997fd869d746bb2765229",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-fame.html": {
+      "sha256": "e9e3b35b3f383abaf7d885363fb79e652b8d5c522d181765849aeb33e91a006c",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-field-atlas.html": {
+      "sha256": "c4c8daadc5f58f5dbde18b5f00143a99022499771a821a38d354005588b4fcd1",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-financial-tracking.html": {
+      "sha256": "8ff7a3284079ced5ae522acc4ae4f188f7916d960490d2de15e1e7b12420d7f0",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-fisheries-imagery.html": {
+      "sha256": "381641282f15dbb74994dc2faa31572835bb1328475cd9494231f321b8365392",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-funding-workflows.html": {
+      "sha256": "a5268d0b2543a1c39ee8d81da4a89a15eaaf6d3a3f6de7b9b8d728ea356beecf",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-genomic-ai.html": {
+      "sha256": "d472b6a6657e712770d4919bb6a7d3110b0ea44711484fe0a262946b320bacab",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-global-happiness-dashboard.html": {
+      "sha256": "cfa1df2589402459451a815dcbb02d7e305e2fed4f089e9dee6927ee9b566953",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-google-places-lead-sourcing-pipeline.html": {
+      "sha256": "136747f4ecf9a383025697734563b4747e43d10c29b0ad83606d9624fdd53841",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-grammy-website-analytics.html": {
+      "sha256": "95fb74d93c2a2b14410387c8e0fc2e205be154ba3079bead20809bc2c7638b4e",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-hospital-readmission-analysis-in-six-tools.html": {
+      "sha256": "9e881874f7754589d26786f3da2c0b3ae676bb85e671731800d42e3e777c7fe6",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-hrrp.html": {
+      "sha256": "7f6990a442233a18d8b198e846b24c451d57b994272d7edc47026cf15311eb55",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-loadout-oracle.html": {
+      "sha256": "45d12efd24b02449b72285d55b747b2fd8b5ad5dba6cfe07a908cfc7123a7fe7",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-longevity-evidence.html": {
+      "sha256": "a11f7e41c2bab96d2eb07a708a6ecd318b6c4de3b20f8feebc22f48e7f326256",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-look-studio.html": {
+      "sha256": "55629cc928d9d91e819c70ca3fa704eea233e96f2a1d5d5199b6d40d4a21dabe",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-new-normal.html": {
+      "sha256": "f6b6f79e9caa6825a9847be92ee5f97ed8a31713f8294ac4aac80fdf1f393fdf",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-night-shift.html": {
+      "sha256": "c03a5a5fb4a36d3bc1bb3ebbe322c8f60de180035340dc4793d975788ae21d58",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-omega.html": {
+      "sha256": "087bda69b53dbb08e6772fceae870bf7a061054d6837fe2cdae4f099592e6f57",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-portfolio-intelligence.html": {
+      "sha256": "5f5e125bc386cccbf6a69c3604b6b8696d3c4549d7e38076c06dc722f3039e4d",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-prompt-kit.html": {
+      "sha256": "586dacb22c287566edc0962a04c0f2d59eed5220a7dac77d3f3b0b811df4dba2",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-python-livelab-exercises.html": {
+      "sha256": "327266e6f218442ce164517cd06d778c3a6f6fb762cf36cd45f194c6e97494a8",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-qsar.html": {
+      "sha256": "a4a8bed56052f4feefdfa65d83721aa1f7a863bb19a9a0d49289eb347ff49387",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-readmission-excel.html": {
+      "sha256": "0fdeb1b098d7c22affb09e9fb135de816d7420d7680caa21924c7ad864ca5a01",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-readmission-looker.html": {
+      "sha256": "f355ca44c7ec3f1ad79f6350ef786e29b691ad87e98ceaa994bd1b734d20009b",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-readmission-power-bi.html": {
+      "sha256": "2f583d15be92831d8efb186d19c59b38dd3017220e017bf1f26f915da020abc7",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-readmission-python.html": {
+      "sha256": "edb2c867ed505dc83a0177b82b428e035b1c2350219b600fa397ea60a87c0f73",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-readmission-r.html": {
+      "sha256": "1bae7273554d5fd5be32fa6c8800b45d317b6a057030b7e47a88d476c8281ca2",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-readmission-sheets.html": {
+      "sha256": "5bd33a8d9dca5bd852fd238c330ab7f76247381bfdc68a0fd46eec5a9aaac6f0",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-readmission-snowflake.html": {
+      "sha256": "3b92a9d83668a5b2d4ffef2a0ac89bb2b3240760111964d7444d20015ae95041",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-rna-sequencing.html": {
+      "sha256": "c7c1edcf0971810782e27a0c858620a27429f4cd70c217f2bbfaf892a4a973c8",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-single-cell.html": {
+      "sha256": "cc7b5244799df6e7c06158f2346a43307282174dcccfd20211e0ab49e0ef8030",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-skillbuilder-series.html": {
+      "sha256": "d4af70338279b76aaff0589eb9e60a7bdadbcc3ba216e0f7c8be36eb20358724",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-sql-analytics.html": {
+      "sha256": "02f4039aba5c4d84e2eccc62aab902368b8d70a828f7255fbb21fe27c7a045c6",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-unphucked.html": {
+      "sha256": "1f501908ad679ed88dd3d509990f67070d00f9eb61855b0978708e1d24783f54",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "case-study-warframe-research.html": {
+      "sha256": "c4698b58707334e2948f73da091ab7f5d6f0a2fb21740522fdbb187be0b2eb14",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/beauty-storefront-qa.jpg": {
+      "sha256": "87065e46709f0f0ec5de4c18f77cc22b44845cd78c6f3fb953e7ac7a8e679008",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/hr_attrition_dashboard.webp": {
+      "sha256": "ad3941d34a9d3d75c0bb85d353861677470251504f539d88146096ca441b50bd",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/look-studio-qa-after.jpg": {
+      "sha256": "8c75624f1cafad16c95e121bdff914793d52a711b8945e3a2d3a8ac79ac13108",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/look-studio-qa-before.jpg": {
+      "sha256": "6dc8f9d350ccbe58ee1158a5c88fa6c034bcc8ebeeb8b3aa80e5f0e0cd8aae50",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/look-studio-qa-lighting.jpg": {
+      "sha256": "2b7edb2f26228e99e902f537f3cceee7ddbf07d93df75f2bfc9d2a31e9c68df7",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/look-studio-qa-mobile.jpg": {
+      "sha256": "14c2f27001eb01eaf07a1a5e27adf921b13f0c08bf2e08913abced6cd3e3aaa3",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/look-studio-synthetic-portrait.png": {
+      "sha256": "15e7528acb969ea3f89adccb52373547d26cffb73dd47982448e67d2bbb42c00",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/night-shift-carry.jpg": {
+      "sha256": "af01a5de0219c2aea0fdb160e2a7e968511af3e5dd33650bc8a002ecfa1bf744",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/night-shift-exhibit.jpg": {
+      "sha256": "dda119e4aaf81a7c8cd3d993d60f1596b36a8d1d69afb845656a52401fbf324b",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/night-shift-hall.jpg": {
+      "sha256": "a7284158fd4f0b4230e041a8a270f9cafd796b74d43a597d32c88caa4c90ea47",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/readmissions_dashboard.webp": {
+      "sha256": "86481c253fd538871bf8203a5afef29a486edd820a882a86ab53407a049111d1",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/unphucked-account.png": {
+      "sha256": "c94f47b08bba0d927dbf1f2cdb7129aeccdfc14ef391c2944e3f6ed7c4af8700",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/unphucked-appearance.png": {
+      "sha256": "aa9b4c70bbe2f93e1771998ae76416f732061ecfba2e2e193ed5d0c9e24af651",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/unphucked-body.png": {
+      "sha256": "9e9cb16e5f1420741cbc73df8e584a78e71e1613db9c41db197fb0981bf19685",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/unphucked-coach.png": {
+      "sha256": "21b588618db343a0a233b57e7bfa01a5e045068d311186a486d781f1230c1d06",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/unphucked-life.png": {
+      "sha256": "86adb161243f88a1850f33edff081b6a73b6358af58ff3491f35fac2c71d2ff9",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/unphucked-money-thumb.webp": {
+      "sha256": "ad276ecccb408c8485428d4b4c9475c4dd555781eadb2aceeb08477047da5cac",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/unphucked-money.png": {
+      "sha256": "390c25405997bea790159b3b58ed18f8a7a363a878371e62c9b1f6b2d57f004c",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/unphucked-today-thumb.webp": {
+      "sha256": "dc4dfd377ff20fe9774073c1e545f9efa11f7ab439861e35b5ab3f609bd2c6b1",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/unphucked-today.png": {
+      "sha256": "16c5865bdb15290dc06ad2332c97bae1a99529857e39dab7805c0a61044dcea9",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/unphucked-training.png": {
+      "sha256": "1d92b01b28fdaafbb9dae288abca02a9e11650f82c63a726af77ff09ca69aaa0",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "index.html": {
+      "sha256": "53a7beebe23ffb973907b78b40e114e594d092ff61ea3378ead66d98273aa1ef",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "lab.html": {
+      "sha256": "1723a1b5a45092646f7a6000dd6b30aba0935aabc5f3dae322f96e41a3d43bf1",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "media/look-studio-lighting.mp4": {
+      "sha256": "7cf07daa2885870dc71fde044ff30ce68091f8f96e54e80f12541ccf4b4019ca",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "pathway-ai-automation.html": {
+      "sha256": "9596ace6e6b01dcf98ed7e83baa637ec79b9257e207a653d94b2090064e327c0",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "pathway-bioinformatics.html": {
+      "sha256": "9e8f278126ec3211fec00311058638c74294ac73c23901c3ea8985503b7a294d",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "pathway-business-operations.html": {
+      "sha256": "07766a982cf818070048e976049be01c764e8b4c457556f06bde946e93f29d09",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "pathway-data-analytics.html": {
+      "sha256": "60646701ed20ee6ef3cf7d815c2ad3805ed87473817144b0cbb75f7b55a9b65d",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "pathway-software-engineering.html": {
+      "sha256": "1e0cee448addb364ad606650e28d272967f5718d4ef518be53434fa680a800b8",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "pathway-software-qa.html": {
+      "sha256": "2a7f10104949f781ec8b860efdf4fbeed6bd53d31e4c64876c44d8d7570cf2d9",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "project-evidence.json": {
+      "sha256": "b23306b7bbae443543c85bd339b010d6936b058aa43b4c9cabbe16d9790841cf",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "publication-review.json": {
+      "sha256": "6020af4008530eab7c1cb6ea38b8fb7b3f7c8f46bce3416313266c5eeb8c82d6",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "qualifications.html": {
+      "sha256": "c5c035bd3061aefb0adde9d3031684b7e22d56f7beeede36629554478ecacd82",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "resume-viewer.html": {
+      "sha256": "e0f77bdc836958578bdd4e4b386926079cd8c9b375484077609e710cec9bada9",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "resume.pdf": {
+      "sha256": "faa020b10882c88603b219472ac7eb21a7959bfd8680aca25774857b47bda9b7",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "resumes/ai-automation.pdf": {
+      "sha256": "036f8c98397b2aa2aa5d204a3ace451d193d8bfb14158b311c3494e40294de86",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "resumes/bioinformatics.pdf": {
+      "sha256": "84ae501f10441b4b280dfe5ca0fa2526524d57578ec4e18dc3c8e7f1a5de8a97",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "resumes/business-operations.pdf": {
+      "sha256": "3ca085af9596d6b6be20d660a7cdca9be03e22383248eccf1923373bcb587abd",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "resumes/data-analytics.pdf": {
+      "sha256": "faa020b10882c88603b219472ac7eb21a7959bfd8680aca25774857b47bda9b7",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "resumes/software-engineering.pdf": {
+      "sha256": "a0ac1e2c9f6b2c85bc05438d01fd33923b54de5b5606161e09493936347e8cc8",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "resumes/software-qa.pdf": {
+      "sha256": "7ffc3dad93ea986d59b13007b2d1b89946a9c9f3041203fa228e97b20b761aa3",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "sample-beauty-preview.html": {
+      "sha256": "7d65aa44b4bd75c0f38f81ed07a3f971dab74f611eafd80b285ed8e7914eaf86",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "sample-classification.html": {
+      "sha256": "270ab67a8ae3f8e8b281bd900c081d66302607bd07a59ad005d5e8612d5ada1d",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "sample-commerce-boundary.html": {
+      "sha256": "7eecf46bc6dc62999323075ff9a4f8d3afd7869ee96a5b540a90b502c2f91c1c",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "sample-evidence-gate.html": {
+      "sha256": "9e6458bdc3ed8cdf56e6d3f5c1e3c5d3db21c5731a060f553c4509e98f1b3198",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "sample-independent-trials.html": {
+      "sha256": "7d90cbe1c950b74a736f7b97ec583b889ed5b8c441dbf4f0a7fd1d972371bea0",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "sample-inventory.html": {
+      "sha256": "e7899ab85bc27874f13f52e868117568a12a35a95e922a31aaa40497b9695695",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "sample-known-budget.html": {
+      "sha256": "0299b97f143bd803b80f7f4fb4cc2164016f70bbb5c529d263740f8c943514b5",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "sample-measured-portion.html": {
+      "sha256": "3655b8226e21f07660f0cbb0083d8eb532dd6d56f991d06b125335dc320f7faf",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "sample-merchant-record.html": {
+      "sha256": "d0e3924e24875a0633f7e0e124c45041d68561db16b00ad48459b5d670816958",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "sample-offline-replay.html": {
+      "sha256": "f7950874d229b3eea0ed8be21c81e2d7b40a745fe98e0aa8490cd768dbeb47b1",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "sample-resource-gate.html": {
+      "sha256": "127e43c281aba705daf41ea56b8b99fe4c2da0e52064cd208f6e659b212fb38c",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "sample-response-curve.html": {
+      "sha256": "1bc451e4788e64907bcaf48134e021d351c6795172a6157c682bbf6e2a6ac245",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "sample-review-undo.html": {
+      "sha256": "a2cf2c2b96a41e80c5f88d7e039a34efdff604ff6081b88d0dd082bbb5ebf586",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "sample-small-counts.html": {
+      "sha256": "82d67b76c08582cd479243c00dddcd51109ca6e6db2563d8b1c1aa57986ff975",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "samples/portfolio-test-plan.pdf": {
+      "sha256": "17df3a562ec53681741d999b98f41a128a283f8d0f107f109f3ca90ea002c776",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "samples/small-counts.py": {
+      "sha256": "8e8002990d4da27ac9162f02c67bc3cd7e2b6beff81ea696075adfe743af60bd",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "samples/unphucked-capture-provenance.json": {
+      "sha256": "2834b790edd6a48621665bdd098f22084cbcba73de5cac406f84a8c3cc1ebf72",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "samples/unphucked-engineering-brief.pdf": {
+      "sha256": "3293aec98a97b052b271b1d3dfcb92fe265cf76d181b55b49af8d89407f23f67",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "samples/work-sample-inventory.csv": {
+      "sha256": "d271d59a846ee545b4331621625d8bea211bb4eac4cfd1caffce8dc753ad9367",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "skills.html": {
+      "sha256": "c285ea41e3b2219688d472eb6b06ffb93eea52a4a897f711dcfe46644163455b",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/beauty-models.mjs": {
+      "sha256": "3c2ca693b015e1268318a008fe77579e1beddb7f00e973e5ff708459c2cc7f36",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/beauty.css": {
+      "sha256": "b83ee169729bfb06e5025d9a8889c4c771c70df77724fd4482e928da218ba03c",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/beauty.js": {
+      "sha256": "f76ff6599f5045becc55c5f3db212eecb06f8aadf72e47a7f5aef81fd857084b",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/capabilities.json": {
+      "sha256": "2850cb3d7b120805dd126001e956c351d6c668ce2b3abddbff8f3c8ec2d67ff6",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/directory.js": {
+      "sha256": "e428ceaae8a353419684a9b52efd16a27ffac4d863dfaa6bb63f085b7ddf448a",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/dm-sans-OFL.txt": {
+      "sha256": "7ec15e79c59bc14b86436a17e5eb7926b46cbcaeb08e1a7e6c110b415e6eb2a2",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/dm-sans.woff2": {
+      "sha256": "9fea608a947e67020c33cad9a6fe3d60c54119dfb8cff87768a8117a15ed7543",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/explorer.js": {
+      "sha256": "7bc71be1de4a009ff7c8644d30c6ee3b216bb94b8ec81817f694d50a4f5238d3",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/instrument-italic-OFL.txt": {
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/instrument-italic.woff2": {
+      "sha256": "5a51946dfffa82972bc98745359c46761515641fda557c25116459a9f83da4a7",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/intelligence-models.mjs": {
+      "sha256": "523f99389eaeec5389d6a58a150f6b41d345df291731d619af105758ce681111",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/intelligence.css": {
+      "sha256": "d1de3d1abcb84390d85a6f252c651e8eb1cc9a9c4640fb7191ce8bb03d5d7f85",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/intelligence.js": {
+      "sha256": "cdf591df3d2b0bc092be663d1fe74e4bd5cf4a7fb1cdfbb88b878f4bbdde958c",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/lab.js": {
+      "sha256": "9b917c6df35a4eadbd7ff9b8cb1ac81674f28deb3cc77f3ea1887eef8f8e9381",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/mark.svg": {
+      "sha256": "6014ffd94da69ae32b29bbaf80fbfbcabf16d8dc80bac66ad47f334dbe4db4e6",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/night-shift.webp": {
+      "sha256": "239a44fca0bd4eddbc6914eba42402d071cdd5905611f98b2951c0e33105eb3b",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/pdf.mjs": {
+      "sha256": "522ad2c83bc8a0010e7f0cc60d0892b77c8d2bf2c9702dc12288311d94270f42",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/pdf.worker.mjs": {
+      "sha256": "b4c8353ded0d88d2e2009574a29eb4e0c3ff7e942ecdf51ef5f71566a9667f31",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/pdfjs-LICENSE.txt": {
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/relief.svg": {
+      "sha256": "7a615308c0707fa79b0c43632664ad02f034b34e700de4affff8819c77c09252",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/resume-viewer.js": {
+      "sha256": "3b7e5ff3b8745fd113b684d24b5751df0ea45765df34bbfa043bf35e2d05ce93",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/sample-models.mjs": {
+      "sha256": "e80780e004ff6048600d998b7250f140b6419a5f51f50ceba1b5d03f89e91fa6",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/samples.css": {
+      "sha256": "2719f7db5f2af282b3eb3ffec1cc42627282c91584b03a952ed8ee923a420819",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/samples.js": {
+      "sha256": "b292e798fe416198f84b7373717f04f1b841298439cfc077998729a6edf3315f",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/site.css": {
+      "sha256": "7f6a408be3a81500b31e2874bfb6ca0f491df28e4dc861732818306574e2f862",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/site.js": {
+      "sha256": "42949ff407795e56098b2247da0bd766da58fc34da31683084c4f963eba713d2",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/survey.svg": {
+      "sha256": "aed72050cc739dc81a7231d414f4f12ea1852bbaf09b3a25f2f551ec87c60901",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "studio/theme.js": {
+      "sha256": "fa322fee5c62b302c94e98d087c5f0a9cc4ad10dcaa56c134cfffb6c8da997d0",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "unphucked-evidence.json": {
+      "sha256": "dc6b5f3ed5b2f9af4eae6ed528e20be0a888e45b11cfccbcaae6621e6ecb78f2",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "work-samples.json": {
+      "sha256": "9a7d9c270b9f43158567f9e0393f71c6cceaf86e74038e0b0530dc00c5d1c6a1",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "work.html": {
+      "sha256": "b837f97e92571f0841fd824a7dca66f785c95230d045e49d91fe1a53571eec46",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    }
+  },
+  "restricted_asset_groups": [
+    {
+      "group": "Original Look Studio portrait set",
+      "count": 47,
+      "status": "HOLD",
+      "scope": "All original portraits and screenshots containing them",
+      "release_requirement": "Individual rights and owner QA verification; not included in approved files"
+    }
+  ],
+  "new_media_provenance": {
+    "portrait": {
+      "file": "img/look-studio-synthetic-portrait.png",
+      "kind": "AI-generated fictional adult, no real-person input/reference",
+      "generator": "OpenAI image generation tool",
+      "basis": "Created at the owner's specific request for publication in this portfolio demonstration. OpenAI terms assign Output to the user as between the parties to the extent permitted by law. Output may not be unique; no exclusive-copyright or third-party-rights guarantee is made.",
+      "terms": "https://openai.com/policies/row-terms-of-use/",
+      "approved_uses": [
+        "Local QA",
+        "Public sanitized portfolio captures",
+        "Public synthetic portrait illustration"
+      ]
+    },
+    "screenshots": {
+      "kind": "Genuine browser screenshots of the private-source QA interface",
+      "modifications": [
+        "One approved generated portrait",
+        "Original code-native fictional product artwork",
+        "Modified branding",
+        "Empty/synthetic API fixtures",
+        "Disabled writes and commerce",
+        "Original portrait routes blocked"
+      ],
+      "excluded": [
+        "Original portrait set",
+        "Private business records",
+        "Proprietary source and renderer"
+      ]
+    },
+    "motion": {
+      "file": "media/look-studio-lighting.mp4",
+      "kind": "Three genuine QA screenshots: before, after and warm simulated lighting",
+      "timing": "Each screenshot held two seconds; silent",
+      "limitation": "Recorded-state sequence, not continuous animation footage. The initial consecutive-frame attempt yielded identical frames and was discarded."
+    }
+  },
+  "restricted_blob_sha1": [
+    "005997d73b046664900d028ee923a5681f13a784",
+    "03eadae4c17f0d7cc6983ed5608834d388eab9ac",
+    "0694a25b6369fcf62d9f0781d0fafb46cbf3fd63",
+    "0851a5380632723d2fa1165ea3d74145988e88fc",
+    "0a636173538d032040218ce0f9cc34b28e13c5f5",
+    "0e88af66fced900c6ce764fd4b47bd2868de1333",
+    "0f4b9474e78fb9721e511eb16a3a354cef831601",
+    "10dec0071a11bd34fa2429bb8e5563f4bf1dc1bc",
+    "14cb8a60ca02bc5d916590bac664a0176f091dde",
+    "1a89ecdb28d05c09d0aa13a927111fcae9717953",
+    "22fdfb32bd4d22ce45600fbfe62110310428c085",
+    "233b2e2103cec166049ad1fde5c4f7b29e4c5c45",
+    "2707851691ec88f501612595b171f61d2d273815",
+    "2855ad3358c85d80e5ca9efea6461310fc3eb4d0",
+    "298e99218ca99d92f5e0e4b0c3271b174b78b37a",
+    "2c4e20c7ff7fb1456d90cba01d0c9d025ce2b594",
+    "2d6e6c027024c639e1c8cc9fb68c89af0119c36a",
+    "2d7d13530f36f96a6228aa4aebb76d5376318be9",
+    "30a4827d36d743c98fdef645585adc8f9a0ac564",
+    "318e97cbe99ff2cb80317809830ccc0e18af8ac6",
+    "31e9a9da317cf1ce7e40409f625be5d0ef4a77d7",
+    "35722f46e506542fee62397e91444953b37688de",
+    "35a08ca0b7ce881ce3f24e899abde53bc8e8532c",
+    "35b3232f7669d04f4becd20a80269809f83e5773",
+    "42ba1272632062c1aa507808a47cf44f18f01036",
+    "448b6bc555aa7c7e0b3755b707b4a1913b38626b",
+    "450b82bc2bd65fd7465e6ab7f34bdf70b20922d4",
+    "474d02af965851e0878d120d2b986e3fb580d6e6",
+    "4ac5113dc84dab7163dc16e6821dbae649744978",
+    "526b1fedc141d86e2ded833205672523f0ca9200",
+    "5602548058eb15e2b65f584d7a71a3bb25e41ed4",
+    "56f4a167145a1a993bd34ab9b2f53a7b9ac74f73",
+    "579d5ed42ec98e4f3ff77d4155ce846d9fb966f0",
+    "5ad59f33b027bdb0e29cf6c6971b462fc2055fe4",
+    "5ad933c127199abc785e130d8a2e03759ee0362a",
+    "5b2407c24426da93385ab7ef1e0a513973f2d76c",
+    "5b87fe030fe75927c13f8d32f7a82dfabdd64396",
+    "5bf47276b62d325423a3eb6e4d233d43534d6961",
+    "5ca4800fdce68d14285fad673918541355a92ed7",
+    "5dac776feba63119e25c74d569bd5e8edca94f1e",
+    "5eec89e9fb513d8fe6ee23cfc9a5fd9aee05b71c",
+    "6170aa29fadf116bbb3afe3f36b5a647ce03fe42",
+    "63ffdf0b9ea9b7f14235960e0a64952d98d32e15",
+    "64c4705e846b4096f86702bdcab01a84db3dcbcb",
+    "6546edd88fe1680757bcd548ac39a26057a138b0",
+    "680f6a56a8f27955d90f6c606cd2c40a8a52f501",
+    "68c51d3836e88f57e08f5ae40a758b0a2b223eaa",
+    "6d654fe265b157a34f8ad36ec34209a1e8cd2271",
+    "7056ae5fec2fea729cf0e7829a31c78c3cdffff9",
+    "709afff76312cfa97f57e7ed32b4907e43fa9681",
+    "72110a466f6f89c04c292da9a602c260b9880053",
+    "74c4756994bb5b416118cf3d9c01a5e621fe69dd",
+    "7611385d69a79b9dfacd358ddeac7f45c91837ae",
+    "78e4d8613c8ede5551d5afad841100e3e93404d7",
+    "78ef0d822c0e68b77a90525605e1104715e803f0",
+    "79ba6e628ebb6f5188e036cf7ae33605170351ca",
+    "7b0cab95cf65306a68becaada3c2e2ccbb1170e8",
+    "7b37495fbdf7509f83d45c71bd60b809ba23c911",
+    "7c3435f8c1df1bb4a9517a941da60b0857a9f1d9",
+    "7d25ae4d234339d7fc519242d63cb40da97c0651",
+    "7f5a697b5b317ebb086ad5d1df519c0975088be8",
+    "7f6734baef3ffa6742a449f938e1cac818aa1a3d",
+    "81f61e620f4ffe7a4713a767149b7b7b8bd6219e",
+    "8248891115d1a68e3f6440796bc2fc79ed4368fd",
+    "84eb48423888a34a7ea71e80425415564fabc816",
+    "873876761c6447167e04003dba36098cf03cd5b8",
+    "8ffb19125cb067dd17becf841ddd9ab302e52ac4",
+    "910ee0548e4d7290fcba1639b0b72aea662ee053",
+    "926551d278711c2d0c0f14a627e66295b5ed3942",
+    "9450ec6bd4e7d49f4d92edb24da465352d3ec1e6",
+    "97c0d2fb4cde163a4152c661eeaac860489be6cc",
+    "98324c8e3f9daa606ed4acbebd25182bd9f9312a",
+    "990f4f13ea3f196e733bf51fba84df4ba289072a",
+    "a08aef85d8a7da70709b4f3bbe8c3b7bb21ccb5a",
+    "a4098d4beb5ff9936839482f97ce21955d2033d5",
+    "a58428896c2a31eb5abc27d2125f9c6110a7bfd4",
+    "aa80441b15a70bda6f9e47d70dee4ea74dc32a19",
+    "abca2cbf0ff12e4287290235d50889d452caa5cd",
+    "abfaefe7992a6a36debe06836fc9cfe567d81324",
+    "b03829024923a4d5dfdd3ebf39dafcd0c87d4aa8",
+    "b2e93c8e405761505991c570a398e1a2eeedc4a1",
+    "b382ad0f82bd05f1a5a820cf23b248aba7c8fc0b",
+    "c2a0dbbae653853c49847c4f29bbcae17750b5e3",
+    "c608fdf002914064420c9ca53c36e3d50aa44250",
+    "c6b56ffafa9b6e8730d3b53802b2110741ea3100",
+    "c6d941d91997234ae00947f15d4ad6ee884ca4dc",
+    "d36063df1857ebec3fa433ee47fd88472c477e43",
+    "d39038e9510d49fd7c3c1b2183a4db9223fe31dc",
+    "d4dc104fdf7ae6abb2f65082508310b413281499",
+    "d6c343beb14d0dcd76afb22b3f9ea9248f148be2",
+    "d81ba98b999d95b27ff5bf378327ec43d71a2188",
+    "db05322b043c20e1b0a8b39521335108f4fe06a8",
+    "dbcee652a284286c8db9cec5409d205c6f123b0a",
+    "df7b9f94c6b9a2a9e994fd62a805ae4b4d94f6bc",
+    "e0e924adec4c57964034b5a902b952f4f87fd002",
+    "e18b803d2cf8af55e45059bcca30edc52e00c418",
+    "e44bab804a3ef005e88fb6b877a617687607ece3",
+    "e463d9ad9f9afcb8979316fe0c9693189b236eed",
+    "e51306fa278affc84161a2bd8c8575ee0736ef2a",
+    "e988b7f64f7c272b97ea66ccca5bc0da713b932a",
+    "ebb362e7fce349c9b50adb91760ca4acf0201e95",
+    "ebe7aaf89fdd0e645367896cb4e2515be5107f84",
+    "ed0990abc8afd0e1f62de7ed149e0bbf5a0222fb",
+    "f2ca6a91a9bfa031f2280fd95c7d3c6225f2f0a0",
+    "fb4528560d223b225ee6f72a87c650047bb09a0c",
+    "fcf4d71eb984d83b52c7c9d0fc730b03a23e2770",
+    "fe50dc2091ad48099bcbd607aaf4ff13849a5741",
+    "ff753f539030aa2d1ef7309228245ecbb85d9a3c"
+  ]
+}

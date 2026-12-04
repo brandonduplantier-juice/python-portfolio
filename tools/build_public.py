@@ -2,6 +2,7 @@
 from pathlib import Path
 from shutil import copy2
 import os
+from publication_safety import validate,validate_git,public_bytes
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / ".portfolio-public"
@@ -10,6 +11,7 @@ PUBLIC_FOLDERS = {
     "resumes": {".pdf"},
     "img": {".jpg", ".png", ".webp"},
     "samples": {".pdf", ".csv", ".json", ".py"},
+    "media": {".mp4"},
 }
 
 
@@ -20,6 +22,8 @@ def build():
     for path in files:
         if path.resolve() != path.absolute() or not path.is_file():
             raise ValueError(f"Unexpected source asset: {path.relative_to(ROOT)}")
+    validate(files)
+    validate_git()
     allowed = {path.relative_to(ROOT) for path in files}
     # Netlify builds from a fresh checkout. Refuse unexpected local content in a reused output.
     if OUTPUT.is_symlink() or getattr(os.path, "isjunction", lambda _: False)(OUTPUT):
@@ -30,7 +34,7 @@ def build():
     for path in files:
         target = OUTPUT / path.relative_to(ROOT)
         target.parent.mkdir(exist_ok=True, parents=True)
-        copy2(path, target)
+        target.write_bytes(public_bytes(path))
 
 
 if __name__ == "__main__":

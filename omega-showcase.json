@@ -1,0 +1,84 @@
+{
+  "capabilities": [
+    {
+      "name": "AI orchestration",
+      "status": "Source-inspected",
+      "detail": "Planner, task state, execution adapters and policy are separate modules."
+    },
+    {
+      "name": "Provider integration",
+      "status": "Implemented adapters / activation qualified",
+      "detail": "The source includes external coding-provider and local runtime adapters; availability and authority remain separately gated."
+    },
+    {
+      "name": "Local model execution",
+      "status": "Implemented integration / restricted candidate",
+      "detail": "A local runtime path exists. Source support is not unrestricted generation acceptance."
+    },
+    {
+      "name": "Memory and context",
+      "status": "Implemented modules / experimental evaluation",
+      "detail": "Scoped retrieval, provenance and bounded context packaging appear in source; general performance gains are unproven."
+    },
+    {
+      "name": "Task scheduling",
+      "status": "Source-inspected",
+      "detail": "Dependencies, eligible work and persisted state are represented explicitly."
+    },
+    {
+      "name": "Resource governance",
+      "status": "Source-inspected",
+      "detail": "Resource snapshots, quotas and holds inform admission; no blanket hardware-enforcement guarantee."
+    },
+    {
+      "name": "Checkpoint and recovery",
+      "status": "Source-inspected / recorded bounded cases",
+      "detail": "Receipts and recovery states distinguish interrupted, reviewed and completed work."
+    },
+    {
+      "name": "Execution isolation",
+      "status": "Implemented boundary / qualification incomplete",
+      "detail": "Dedicated workspace and execution-boundary mechanisms exist. This is not a security certification."
+    },
+    {
+      "name": "Approval gates",
+      "status": "Implemented / authority retained",
+      "detail": "Consequential actions and release responsibilities retain explicit approval boundaries."
+    },
+    {
+      "name": "Git worktrees",
+      "status": "Source-inspected",
+      "detail": "Workspaces, change inspection and release locks appear in the engineering workflow."
+    },
+    {
+      "name": "Browser interface",
+      "status": "Implemented / acceptance scoped",
+      "detail": "A browser control surface presents task and activity records; full end-to-end interface qualification is not claimed."
+    },
+    {
+      "name": "Testing and review",
+      "status": "Recorded / fixture-scoped",
+      "detail": "Separate review records, regression checks and bounded artifact comparisons support individual claims."
+    },
+    {
+      "name": "Research experiments",
+      "status": "Recorded / experimental",
+      "detail": "Baselines, preregistered questions and explicit failure criteria distinguish ideas from measured improvements."
+    },
+    {
+      "name": "Portfolio integration",
+      "status": "New standalone implementation",
+      "detail": "Portfolio Intelligence can collect evidence independently; Omega is not granted publication authority."
+    }
+  ],
+  "providers": "The inspected source includes Claude, Codex, OpenCode and Ollama integration paths. An adapter in source does not establish current authentication, provider availability, zero cost or permission to execute. No provider or model was activated for this showcase.",
+  "memory": "Context preparation combines scoped records and provenance with bounded retrieval. Dated memory experiments are research evidence; they do not establish general live-model savings or a universally better memory system. Private retrieval and routing implementations are not published.",
+  "governance": "Task eligibility depends on explicit prerequisites, permissions and resource state. Resource observations and budget holds are distinct from independently qualified OS or hardware enforcement. The public example uses fictional units and launches nothing.",
+  "worktrees": "The engineering workflow separates task workspaces, inspected changes and release decisions. Git/worktree management and record consistency are engineering responsibilities, not proof that every interruption or concurrency case has been accepted.",
+  "review": "Producer output and reviewer evidence are represented separately. Logical reviewer separation in a fixture is not equivalent to an independent process-security boundary or outside security certification. Recorded checks retain their source dates and limits.",
+  "recovery": "Persisted task state, receipts, interruption handling and recovery paths appear in inspected source. A queued, running or retried task is not silently advertised as complete. Bounded recovery evidence does not prove reliability for every live provider.",
+  "research": "Development includes recorded baseline experiments, evaluation questions and proposed changes. A proposal or preregistration is not a successful experiment. Self-improvement is only claimed to the extent supported by a dated, attributable result.",
+  "evidence": "The December 2 report explicitly did not satisfy genuine unsupervised acceptance. Newer December 3 material describes narrow supervised candidates and isolated checks. Those records were inspected, not independently rerun in the portfolio task; no aggregate autonomy rate or new Omega test total is advertised.",
+  "maturity": "Implemented: inspected control-plane, adapter, record, context and interface components. Experimental: evaluated memory and improvement approaches. Held: broader unsupervised dispatch and unrestricted generative operation. Planned integration: additional responsibilities may be transferred only after qualification and founder approval.",
+  "withheld": "Private algorithms, orchestration strategy, detailed memory methods, infrastructure, credentials, internal security findings, raw reports and agent conversations remain private. The architecture view uses standard responsibilities rather than private topology or implementation."
+}
