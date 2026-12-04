@@ -146,3 +146,14 @@ test('PDF failure and JavaScript-disabled pages retain useful fallbacks',async({
     await info.attach('lab-'+width+'.json',{body:JSON.stringify(positions),contentType:'application/json'});
   }
  });
+
+
+test('lead projects use a balanced second row on desktop and stack on mobile',async({page})=>{
+ await page.setViewportSize({width:1440,height:1000});await page.goto(base);
+ const cards=page.locator('.featured-grid > .project');await expect(cards).toHaveCount(3);
+ let boxes=await cards.evaluateAll(items=>items.map(item=>{const r=item.getBoundingClientRect();return {top:r.top,left:r.left,width:r.width};}));
+ expect(Math.abs(boxes[1].top-boxes[2].top)).toBeLessThan(2);expect(boxes[2].left).toBeGreaterThan(boxes[1].left);expect(boxes[0].width).toBeGreaterThan(boxes[1].width*1.9);
+ await page.setViewportSize({width:390,height:844});
+ boxes=await cards.evaluateAll(items=>items.map(item=>{const r=item.getBoundingClientRect();return {top:r.top,left:r.left,width:r.width};}));
+ expect(boxes[2].top).toBeGreaterThan(boxes[1].top);expect(Math.abs(boxes[1].width-boxes[2].width)).toBeLessThan(2);
+});
