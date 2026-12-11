@@ -66,7 +66,7 @@ the flagship repos above and the folders here.
 
 ## Recruiter pathways and evidence pages
 
-The landing page routes to six hiring pathways and six public, one-page PDF resumes in `resumes/`. The default `resume.pdf` matches the data/operations version. Public resumes omit phone numbers and street addresses. Historical submitted application documents are maintained outside this repository and are not overwritten.
+The landing page routes to six hiring pathways and six public, one-page PDF resumes in `resumes/`. The default `resume.pdf` matches the software engineering version. Public resumes omit phone numbers and street addresses. Historical submitted application documents are maintained outside this repository and are not overwritten.
 
 The [complete project directory](https://brandonpython.netlify.app/#projects) links to 37 projects and 11 companion studies. Each entry has one permanent case-study URL. The three lead projects and the Capability Atlas offer additional ways into the collection. The [inventory](docs/portfolio-directory/project-inventory.md) records where each case came from. The [release notes](docs/portfolio-directory/design-and-verification.md) cover design changes and verification.
 

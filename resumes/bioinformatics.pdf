@@ -1,122 +1,73 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<<
-/F1 2 0 R /F2 3 0 R
->>
+<< /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
->>
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
 endobj
 4 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (mailto:brandon.duplantier@gmail.com)
->> /Border [ 0 0 0 ] /Rect [ 113.846 710.65 259.8905 723.25 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://brandonpython.netlify.app)
->> /Border [ 0 0 0 ] /Rect [ 44 692.525 164.8235 705.125 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/brandonduplantier-juice)
->> /Border [ 0 0 0 ] /Rect [ 185.0675 692.525 349.0565 705.125 ] /Subtype /Link /Type /Annot
->>
+<< /Length 4222 >>
+stream
+BT /F2 18 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 756.00 Tm (Charles Brandon Duplantier) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 728.00 Tm (Dayton, Ohio | brandon.duplantier@gmail.com) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 712.60 Tm (brandonpython.netlify.app | github.com/brandonduplantier-juice | linkedin.com/in/charles-brandon-duplantier) Tj ET
+BT /F2 10.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 694.20 Tm (BIOINFORMATICS AND COMPUTATIONAL BIOLOGY) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 677.00 Tm (I analyze public aging datasets with Python and R. My research examines how models perform on a second cohort) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 664.80 Tm (and how the choice of biological replicate affects a result.) Tj ET
+BT /F2 10.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 646.40 Tm (RELEVANT SKILLS) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 629.20 Tm (Python | pandas | SQL | R project work | Statistical analysis | scikit-learn project work | Public biological) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 617.00 Tm (datasets | Reproducible research) Tj ET
+BT /F2 10.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 598.60 Tm (PROFESSIONAL EXPERIENCE) Tj ET
+BT /F2 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 581.40 Tm (Senior Software Engineer | Nalaquq, LLC) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 566.00 Tm (Part-time | Employment since May 2026 | Remote) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 550.60 Tm (Build and test a bridge that carries casualty reports between mapping tools. Check simulated submissions for) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 538.40 Tm (duplicate reports, feedback loops and incomplete forms.) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 523.00 Tm (Develop GPS coverage models and reporting rules that suppress small counts. Testing with operational records) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 510.80 Tm (depends on confirmation of the source data format.) Tj ET
+BT /F2 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 495.40 Tm (Data Analyst and Consultant | Duplantier Advertising) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 480.00 Tm (2018-present | Intermittent paid client projects) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 464.60 Tm (Built the client website and set up Google Analytics. Annual visits rose from 927 in 2018 to 3,020 in 2025. Use) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 452.40 Tm (campaign and traffic records to help the owner time advertising.) Tj ET
+BT /F2 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 437.00 Tm (Pathologist Assistant | Montgomery County Coroner's Office) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 421.60 Tm (January 2010-December 2013 | Produced precise anatomical documentation under confidentiality protocols and) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 409.40 Tm (quality standards.) Tj ET
+BT /F2 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 394.00 Tm (Technical Support Specialist | Geek Squad) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 378.60 Tm (January 2013-December 2014 | Diagnosed and resolved computer hardware and software problems.) Tj ET
+BT /F2 10.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 360.20 Tm (SELECTED PROJECT) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 343.00 Tm (Aging research | A DNA methylation clock reached a mean absolute error of 6.36 years in an independent cohort.) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 330.80 Tm (A separate RNA sequencing analysis found 119 genes at a 5% false discovery rate in 18 donors.) Tj ET
+BT /F2 10.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 312.40 Tm (EDUCATION AND TRAINING) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 295.20 Tm (B.S. Bioinformatics | University of Arizona Online | IN PROGRESS | Expected December 2027 | Cumulative GPA) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 283.00 Tm (3.483) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 267.60 Tm (Google Data Analytics Professional Certificate \(2024\) and Global Career Accelerator Python and Data training) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 255.40 Tm (\(2025\).) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 240.00 Tm (Available immediately for fully remote work, with occasional internal meetings.) Tj ET
+endstream
 endobj
 7 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://linkedin.com/in/charles-brandon-duplantier)
->> /Border [ 0 0 0 ] /Rect [ 369.3005 692.525 567.1205 705.125 ] /Subtype /Link /Type /Annot
->>
-endobj
-8 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://brandonpython.netlify.app/case-study-dna-methylation)
->> /Border [ 0 0 0 ] /Rect [ 496.8965 258.4 564.6005 271 ] /Subtype /Link /Type /Annot
->>
-endobj
-9 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://brandonpython.netlify.app/case-study-dna-methylation)
->> /Border [ 0 0 0 ] /Rect [ 44 245.275 69.095 257.875 ] /Subtype /Link /Type /Annot
->>
-endobj
-10 0 obj
-<<
-/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R ] /Contents 14 0 R /MediaBox [ 0 0 612 792 ] /Parent 13 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
->>
-endobj
-11 0 obj
-<<
-/PageMode /UseNone /Pages 13 0 R /Type /Catalog
->>
-endobj
-12 0 obj
-<<
-/Author (Charles Brandon Duplantier) /CreationDate (D:20000101000000+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20000101000000+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (unspecified) /Title (Bioinformatics And Computational Biology | Charles Brandon Duplantier) /Trapped /False
->>
-endobj
-13 0 obj
-<<
-/Count 1 /Kids [ 10 0 R ] /Type /Pages
->>
-endobj
-14 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2302
->>
-stream
-Gatm<?$##F&q0MXka,8].9ii+"MA$!=dKe\*FNgA>I?,:1r-1_)Q](fOReIYkn1pYmRCON\m/el0q.>jh0o,V!VuKuh#B2Y3h+U=:B:VBc'K-_?;0rFNTN`T8&9(S*)ef_H!psDn_!G[8_EEl(W7?/hns*dGC)'0X!?sGm'i$=/=PbS4f"as]8)Mq1oB<l>*N2o3\*X]R=``MN>=sZAGLf=?YTKI>OX`R?<\$:?Ec@5Lq7""Ajh*p:BH.,du0uQP.oP+'+2C.Qf\td*O")h4&8X/c!K-BH:d</%3i8CluR^P?AFO>B6WV8>\kohSC$q4)1!Q@q`!m$V2N>l0ACjMY>m3>p/7*`q4.)pG(9I'=+eloH=?HgeH.H74?r(RT%?D[a7DC7hpt5)#CH>$eoa;Kj9M>nKjqBjec;M-Puc)1-T7Fu^D=J=J24Ol]Md:k?8/B$GNV(5IepHQWI0b*Zmos)V@%O-.R'_(5+h8'4O(SjT+fN#mX\rWa5#4q%d@X(O3]G^0.3BpVcSNHj`!\AaZ0g6YAQPMEIU+hN!Tm3f,+I(2(\%';[tPkFnSf(_7'ib,Z+i\rDV.A?>,Ue=K,auRAbe(Q)+^RNc&*"?tDf+O05oj8h3>uY"AU9E`IWGf&hO(P=]V*,Klo4F5f."aqV[@EpG\BCK"8O-[qgo91me?nL(Z=KehA`<%9^7fYA>$8J94C9OWb86YftQXUkYmpWenjNlIiD%jl@drH:1Bce;._oK!6KnJh!Yos%AEb6L)b7H'@eJ599Pb^LYos-,F<q$N5I_3DG,\.Y(4PloH'f.(*D;g#.@;iSj5It-RW$3#hglndSia^s@40pQu@X&HFQEh<T=W$KcKrpWZ[\X?cR)U2kgm>V$c1R_X1-Gr]]*Uu5GE"7P7i:(S=qQd'\WW`%N46=0*#,M<=-UNa'qX0$Vj'f!B@Ice0o?@?O&Lp/fPgsKEE_-TrQA&VF%1Ki]>71<_3SeWsMi*]ik,+;Y<lY*`qpWnpX`W\jX<aQ4Mc++:$%`^'V4oLU3$oBK(:muOfmlLB/S+MsAO/?1'XLhON4'c:f.t#cX7BGH5r,b=,$3>>/=+(FHSXT0d#cIh_\63GR4SQuf#DO-1Ir6o-Q=YBN+pPF&l>+:??BidhZ@GW96>/0UX\)B;?3+*fs6<koaF)gZ[Qtgfm:P5[:F?P2;YBl$J<Q'0<]K1cM?_QeM1rVb03&%,<)pL/@.;QI&Y9$8SmlQZaM`6$.`^SE3P.A@ZKL0?tqg6re:\43eVI/r%)/gO9%-k,5c>d&T[_<M!CJ7$iQamU:cj;b$7p]heoq\;m"ht_oK41^o79_nAG!"?I^ml`f^S;Y_jAQ&4H\o)Mr+N$>f187U&.s%>k4`8G<*!F]]Q?i[@MrrNM33+nci)8C<89qTT-+=ScjqZP!g0r*M=]U+4RQd=6=2aKMbChDhjc6\-(8ne09"CsBDeg[h"UH<V;Ch_eEh#]sEkN_$SZaMdN;m)g$mb2fk`,6(JLr)&nlV_O6^DE]UWZ\,Bu)TCN"`QMK%rDat6-'N`7T:X5*jpPRR]81gJlf6nnUh?\Y7pK"?Dn<\TlQ"U)e9kP4Gg4W$L5/B7"[A-TPt=\;6Mn:Le]kR^:F6Xsp.0o9_tijT@[P>\>rXcT+@4SJZOK$M?'Z^Y+lt<#?t\&*=V1K:A%`V;kZ'TO-7gHD"UZ^5EOn%(*]Ml%C6/X.R)pC;\LU@[XP=8:!$V&*<sj<QpQo8D#ijlkFAC1l^Z)9DJ2lC%j?JXJE@:C)I@bpu0BSe_;:kOT2uN(b2)Fc\i>SfWpKL,GSg-ogEQULD6p3bC&UX:k$3N4%mDkeg)US:j5e3uI>MTubWXX&;.7Li1(udUXEa'ZF#Tq0o1aP*,`/>8^@N3M'LaB'7=tOf61ELhF(&%\b$j"C0ANJe>]35t!gTq^j9/'.26-uNpjCq;lK^/J'9;,57RBfRG5WJ9\3#:k>J_62po!X*q.Rhpq#4[;UD,k6'enBiti<o+WF;pd#*kGe5%F=Y1i,Wiu\S*cDkQgRZ`HWF3]7(C(aIIN3O3Wte73dB1)Nbr1$O*adP9AjJ.+Oq$=EIh^%*C+%-<r8A;iEB>)uTeP@ZgM=%a[QbBimImMQNQK#-Tg,o&=!*l?_G3?LVkjPFW&*Q<hdCFHNDAiYm2+jS$6&2"_YuT.p98_=?'02@KL*Pf85*9r2IdM3<,RgOe/t;EtsMPhNCsVt9";/&MO1pqB]j\/.aFSoIc%b=o_s]k+$5b?A[&6$Q.Fj7CAf9W+hP#)6a2_F6('X6opqB0,ksnLVFO~>endstream
+<< /Title (bioinformatics resume) /Author (Charles Brandon Duplantier) >>
 endobj
 xref
-0 15
+0 8
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000503 00000 n 
-0000000680 00000 n 
-0000000872 00000 n 
-0000001072 00000 n 
-0000001276 00000 n 
-0000001478 00000 n 
-0000001722 00000 n 
-0000001792 00000 n 
-0000002132 00000 n 
-0000002193 00000 n 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000348 00000 n 
+0000000450 00000 n 
+0000004723 00000 n 
 trailer
-<<
-/ID 
-[<f5ff3d65823382df95f10e8991047d7c><f5ff3d65823382df95f10e8991047d7c>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 12 0 R
-/Root 11 0 R
-/Size 15
->>
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
 startxref
-4587
+4812
 %%EOF
