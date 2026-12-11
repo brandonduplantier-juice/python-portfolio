@@ -1,74 +1,79 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<<
-/F1 2 0 R /F2 3 0 R
->>
+<< /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
->>
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
 endobj
 4 0 obj
-<<
-/Contents 8 0 R /MediaBox [ 0 0 612 792 ] /Parent 7 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<<
-/PageMode /UseNone /Pages 7 0 R /Type /Catalog
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
-<<
-/Author (Charles Brandon Duplantier) /CreationDate (D:20261203223501-05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261203223501-05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Software Engineering resume) /Trapped /False
->>
+<< /Length 4949 >>
+stream
+BT /F2 18 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 756.00 Tm (Charles Brandon Duplantier) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 728.00 Tm (Dayton, Ohio | brandon.duplantier@gmail.com) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 712.60 Tm (brandonpython.netlify.app | github.com/brandonduplantier-juice | linkedin.com/in/charles-brandon-duplantier) Tj ET
+BT /F2 10.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 694.20 Tm (SENIOR SOFTWARE ENGINEER) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 677.00 Tm (Senior Software Engineer at Nalaquq, LLC, developing and testing Python integrations for search and rescue) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 664.80 Tm (operations. Independent work includes AI-assisted software architecture, mobile applications, automated testing) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 652.60 Tm (and release review.) Tj ET
+BT /F2 10.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 634.20 Tm (RELEVANT SKILLS) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 617.00 Tm (Python | SQL | REST integration projects | Flask projects | Git/GitHub workflows | Automated tests |) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 604.80 Tm (Technical documentation) Tj ET
+BT /F2 10.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 586.40 Tm (PROFESSIONAL EXPERIENCE) Tj ET
+BT /F2 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 569.20 Tm (Senior Software Engineer | Nalaquq, LLC) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 553.80 Tm (Part-time | Employment since May 2026 | Remote) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 538.40 Tm (Build and test a bridge that carries casualty reports between mapping tools. Check simulated submissions for) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 526.20 Tm (duplicate reports, feedback loops and incomplete forms.) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 510.80 Tm (Develop GPS coverage models and reporting rules that suppress small counts. Testing with operational records) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 498.60 Tm (depends on confirmation of the source data format.) Tj ET
+BT /F2 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 483.20 Tm (Data Analyst and Consultant | Duplantier Advertising) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 467.80 Tm (2018-present | Intermittent paid client projects) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 452.40 Tm (Built the client website and set up Google Analytics. Annual visits rose from 927 in 2018 to 3,020 in 2025. Use) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 440.20 Tm (campaign and traffic records to help the owner time advertising.) Tj ET
+BT /F2 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 424.80 Tm (Pathologist Assistant | Montgomery County Coroner's Office) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 409.40 Tm (January 2010-December 2013 | Produced precise anatomical documentation under confidentiality protocols and) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 397.20 Tm (quality standards.) Tj ET
+BT /F2 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 381.80 Tm (Technical Support Specialist | Geek Squad) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 366.40 Tm (January 2013-December 2014 | Diagnosed and resolved computer hardware and software problems.) Tj ET
+BT /F2 10.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 348.00 Tm (SELECTED PROJECTS) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 330.80 Tm (Casualty reporting | Used ordinary map markers to carry iPhone reports. Tested empty forms, partial reports) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 318.60 Tm (and duplicate inputs.) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 303.20 Tm (Omega | Directed development of a local Python framework with task state, scheduling, resource limits and) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 291.00 Tm (approval decisions. Independent project.) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 275.60 Tm (UNPHUCKED | Directed AI-assisted React Native/Django development; defined review, undo and missing-data) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 263.40 Tm (requirements. Reviewed dated Android candidate evidence, keeping source, automated tests and device) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 251.20 Tm (acceptance distinct. Independent private project.) Tj ET
+BT /F2 10.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 232.80 Tm (EDUCATION AND TRAINING) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 215.60 Tm (B.S. Bioinformatics | University of Arizona Online | IN PROGRESS | Expected December 2027 | Cumulative GPA) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 203.40 Tm (3.483) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 188.00 Tm (Google Data Analytics Professional Certificate \(2024\) and Global Career Accelerator Python and Data training) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 175.80 Tm (\(2025\).) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 160.40 Tm (Available immediately for fully remote work, with occasional internal meetings.) Tj ET
+endstream
 endobj
 7 0 obj
-<<
-/Count 1 /Kids [ 4 0 R ] /Type /Pages
->>
-endobj
-8 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2152
->>
-stream
-Gatm<gN):E&q05PaL?;1?l=g%@pToQm:""o)+2a<6ba=5!S&g%jAO).)u];RZ@me#l..BtKYn!^?1N%,j@P-V`)#Us`[T<kJo3c*'LoH3;:lB4[!886in_eiE5/\!;6SNe@QY%8W7/JW+RHO`bq<<ah0uh%G5Vp6KSQ=,Zq,1Q6t)^KNC#i$C:FjVbC]/`a:a]aW6DZjS<ES//\]TkT7$*Gq"aW$(tCk:p*f-(pP3i0oXnO.&:"pY@cpG9TZ<$IoTb`-,scRUjBq4P-lp5QXg>!RgC(TZZ>"5F^2k6\P"DS%C);[gLOj7&2W^+H\_/VtRX4q/<3a@cXg2T-W6?nnfhG_jq0Kg93r-PMh!LZudkT$?mnh3>1Oo>,q"N]\9V_.Hj+k\.a747;KB\1=e&D+]Bs<se:2B61h]ac;fE$NpIMCQD/PDoRRec01b+)^@iKVFk=rBtb$7Tf(+bY`S/E0QjP9Rt<g<.9(S'aKZi`QC@+e]92M6\m[1mhO+U/4sT:gmCB/$,Q%RP4HABY8V8Q,o65E99V>M[Ni`lqV-S$@ehg'so]"rdI?V4OOjD,E]O&:(f+:9t&J"Ft-_VS%Ni/D=jQDU\F^<5)gZ(^CQF:q6-!;LO&9Pc/tDt>*lIAU;#(R[g2hZ)UB4t=Z]"ghgOFqS3FGamKUEjQV6$Nqn1?hbDun)1TB:pEObhd6H5Kg`BkZqAE&d$i\.;&[aRImg[>Alp@S,g4J/Ac#2n89bf3GBnT6an]t2t4*:&Q:'/[d`h>r09`Q:]58+KYpP=pg99na?9j\(4I*eq)R[<lR.(U@p*<'n."mb4X>H2uU!fI5n#O((UV1[8<0W)odR;'Js!A?C"5jWJm4)<F]/!c:=OCT_[9-l1A`1q?^&V9j+8Ra6rslB]k8V9C=kZZ@][@rr=0E$OCU.TBSd&(.+VV@(!,7Sle85jHb/X8RSY>"P,5"a4Zknqp4<VurO<U6[=`rVi40Wf,"@1NYjNK<nm\'aRBG&ugdP\['oT\Lgqfph1CRc<2]s8;5XI=+V:le7[`ADUJH>ETgg[1_,A%9aXL'0!h?5_uuH=Sl@VM!,P][W8QdcU.$DfFcM6U-dQrh]GuV);IDkf[+%iq`#c;s%2&feW<*R])V8\qam:n)7Er&d;EnF`2HA&ma.-ouf#kbbPA@:/dCB>Gmu#<ajR#[ob%78sB+A>n*L2/B0l-DQ+'b^Q!+q=(W&Arj'N&Vr'YqI@.G[HVmc<^e$BA;LB%3n'7%Jil@9G-Z34qForfs[&.on/8+5hmU)l[msQJ#k@R\qHObZm<6RKmR"]`c%EIM.Y_#*Pqt%8rZQPQqZ1!3$P&d:@-3;JC>?)TmkCXNC11n*2"F90nX*=Y3^`HMn4$Y[7N2A!sX?k4M9b10l)QpsaoC1M`./#42GLYpq`V!mR0<1O[`8WQYuXM'8/BTb:PF7GuX_f^('LV=[OoWT;DO!XYsQ:9,=?WiQ]AK'"16clLAPp][]*:=6b>cSUEB8Zb/Cf&[+-PN]KiM11pc8;VJD>"RT#YL0QK^b)>b+[D+B`62=kHRB_UWTE%0Q<&+1'0hj2TL4KmnVEj)I_iX",oYT_cK+FTi"!Nhi7sC-11__-jd<J9Wp&R>[Em9INo8d/,;k+(Q#D)cC1c,*=8Aq4$6NL'q?=tt`tc<k+,:&$50C@H8iq"i%mlqX!p[ZFFjA!'2n8f`,X+q85CXUNMC^GnGkutUVt85u'UX]RW74mo1\r<$29)Fa%r_^P7+E!i(jf8'gYcg)hCGdPZLp)akS&Yk*0UFDc?lcUnH*Ed-.[$j_KNnZ#iC7I@bIDe.D<0iqL4(8T9R*O,F1\1LcC\\pu+bt=,CD:&N`[4=X>c%(8tR8Q@19b%t!UtW#q'a%K2sd#Ns(T?o"9HmqZhO0DHWG]3l],SMD[q6k``T6U*q]D8EReGr;hk^Q<!uQt`.1Tcp:<U\>VXk4ge4,HkKq_E$i!?YNVgV2M+A'F3+pgAP'SA!el%VTJPKi@)s`CM6$bkp88\DTEiH<>F5#kbP0Uq7Xhn]f&O_*Yc\i%IhcH9-M^W,:bG<-UU%qN+(rEG<WdF`D"p&>u&u\?A6g:ao=b";jf%YTfp$7WmmK:N!CXn*B3]W3l[sn\R&!5G`tbAFS?T/Tm-M=r!JD>~>endstream
+<< /Title (software-engineering resume) /Author (Charles Brandon Duplantier) >>
 endobj
 xref
-0 9
+0 8
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000514 00000 n 
-0000000582 00000 n 
-0000000889 00000 n 
-0000000948 00000 n 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000348 00000 n 
+0000000450 00000 n 
+0000005450 00000 n 
 trailer
-<<
-/ID 
-[<d14e119103d7375885f5a4c6f6220a9f><d14e119103d7375885f5a4c6f6220a9f>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 6 0 R
-/Root 5 0 R
-/Size 9
->>
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
 startxref
-3191
+5545
 %%EOF

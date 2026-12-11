@@ -6,9 +6,9 @@
   "review_boundary": "Exact public package; private source, ledger and runtime remain outside this repository. Scanning is not a legal or security guarantee.",
   "approved_files": {
     "about.html": {
-      "sha256": "927e88dbfa7e99a94f1a46b7dacb519e3c1d20fc9adb117943efbbab136a28af",
+      "sha256": "9224a710bcab6e2d55d604da8110a2c30f563eab75a6e87fb611df78f91fcd54",
       "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+      "basis": "Owner-requested Nalaquq title correction; public copy reviewed; existing publication boundary preserved"
     },
     "artifact-viewer.html": {
       "sha256": "c45748e848a22786bc397199be12b0ae2ee966dfea01e99e1dd60c85637c50ae",
@@ -186,9 +186,9 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-qsar.html": {
-      "sha256": "49877e4b3cfce4560f8076f513a81f935b6c389c508ac18e60aef701a0946596",
+      "sha256": "4b0c3e86befe28d08a2fbefa7196abc5981e767585b11cb7aadb0d9fa41b4117",
       "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+      "basis": "Owner-requested Nalaquq title correction; public copy reviewed; existing publication boundary preserved"
     },
     "case-study-readmission-excel.html": {
       "sha256": "5aeef94c304cf83d612bccb78d8913e04eb7ca87f5c7fd9f15b8ffaf8c875022",
@@ -361,9 +361,9 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "index.html": {
-      "sha256": "a26a6ff1fd5bf650ee40504fab97a81938a78a2e8888a581d5b1f7eb867ec4a6",
+      "sha256": "b01aaf52fc435236146f91e630d8d5c80033b211fbc293a74eb0874cad57f070",
       "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+      "basis": "Owner-requested Nalaquq title correction; public copy reviewed; existing publication boundary preserved"
     },
     "lab.html": {
       "sha256": "d6bd610798edad8f75e0a6525236b81361a7724e49d07fab44a3ea60e1188230",
@@ -396,9 +396,9 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "pathway-software-engineering.html": {
-      "sha256": "c95923590316842672d17064b76492127920e9117164a6c4d32e1b611d1ddbd7",
+      "sha256": "8deea76c377dbf46dc3c9560068cfc9088b0f89320377b39ef8944ed207c287d",
       "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+      "basis": "Owner-requested Nalaquq title correction; public copy reviewed; existing publication boundary preserved"
     },
     "pathway-software-qa.html": {
       "sha256": "2f495b750c1532151ecf2f15a9e77d49125cc71c816e97a008e5ecdee60968bb",
@@ -426,39 +426,39 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "resume.pdf": {
-      "sha256": "faa020b10882c88603b219472ac7eb21a7959bfd8680aca25774857b47bda9b7",
+      "sha256": "953928767cbf303ebfb16ef4d3cc93dfaea37f5467a714dc6e5bf639feb33cd5",
       "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+      "basis": "Owner-requested Nalaquq title correction; public copy reviewed; one-page PDF rendered and exact bytes checked"
     },
     "resumes/ai-automation.pdf": {
-      "sha256": "aa2a5f59c47438786899e6679fedc0a8211c0286cc2d2f58fde881be8fe6f8e5",
+      "sha256": "0c27d8743500769a9d7dd8720e54edb039967165b884606cca5839a988ae1299",
       "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+      "basis": "Owner-requested Nalaquq title correction; public copy reviewed; one-page PDF rendered and exact bytes checked"
     },
     "resumes/bioinformatics.pdf": {
-      "sha256": "84ae501f10441b4b280dfe5ca0fa2526524d57578ec4e18dc3c8e7f1a5de8a97",
+      "sha256": "c850175bdd0fc3847ff657fc2d27282a49ad12df5c1fe99b9308e6d3315cbc5f",
       "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+      "basis": "Owner-requested Nalaquq title correction; public copy reviewed; one-page PDF rendered and exact bytes checked"
     },
     "resumes/business-operations.pdf": {
-      "sha256": "3ca085af9596d6b6be20d660a7cdca9be03e22383248eccf1923373bcb587abd",
+      "sha256": "f5c522cd1170990a72ce3ed8457daa0464f6d0065d73b05275275d0a04731c84",
       "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+      "basis": "Owner-requested Nalaquq title correction; public copy reviewed; one-page PDF rendered and exact bytes checked"
     },
     "resumes/data-analytics.pdf": {
-      "sha256": "faa020b10882c88603b219472ac7eb21a7959bfd8680aca25774857b47bda9b7",
+      "sha256": "f8b55ac57902538a0b5634a40a4d30daeb60ba0a781c7361438fbaf449b5d29e",
       "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+      "basis": "Owner-requested Nalaquq title correction; public copy reviewed; one-page PDF rendered and exact bytes checked"
     },
     "resumes/software-engineering.pdf": {
-      "sha256": "f274c7d0ba11ea0bdee3faf795e29dec11108e87c24abdbd8eb6e8f1ac9786c5",
+      "sha256": "953928767cbf303ebfb16ef4d3cc93dfaea37f5467a714dc6e5bf639feb33cd5",
       "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+      "basis": "Owner-requested Nalaquq title correction; public copy reviewed; one-page PDF rendered and exact bytes checked"
     },
     "resumes/software-qa.pdf": {
-      "sha256": "e979c02932c0269c16d5e3a0b4d85f13471981d789df4508a5e167968ad4fb4a",
+      "sha256": "ebd766b9fcdda5a48913f78cce2bf3a3e0922e25c53e4e69d85ae6197d09b605",
       "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+      "basis": "Owner-requested Nalaquq title correction; public copy reviewed; one-page PDF rendered and exact bytes checked"
     },
     "sample-beauty-preview.html": {
       "sha256": "0ebd030aa2472ade327d7b4de962d8953ee7a4acf405dc55800e875b64913e7c",

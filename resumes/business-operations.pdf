@@ -1,114 +1,73 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<<
-/F1 2 0 R /F2 3 0 R
->>
+<< /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
->>
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
 endobj
 4 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (mailto:brandon.duplantier@gmail.com)
->> /Border [ 0 0 0 ] /Rect [ 113.846 710.65 259.8905 723.25 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://brandonpython.netlify.app)
->> /Border [ 0 0 0 ] /Rect [ 44 692.525 164.8235 705.125 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/brandonduplantier-juice)
->> /Border [ 0 0 0 ] /Rect [ 185.0675 692.525 349.0565 705.125 ] /Subtype /Link /Type /Annot
->>
+<< /Length 4160 >>
+stream
+BT /F2 18 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 756.00 Tm (Charles Brandon Duplantier) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 728.00 Tm (Dayton, Ohio | brandon.duplantier@gmail.com) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 712.60 Tm (brandonpython.netlify.app | github.com/brandonduplantier-juice | linkedin.com/in/charles-brandon-duplantier) Tj ET
+BT /F2 10.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 694.20 Tm (BACK-OFFICE AND BUSINESS OPERATIONS) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 677.00 Tm (I turn recurring business questions into reports and follow-up workflows. Since 2018 I have helped a tailoring) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 664.80 Tm (shop use website and campaign data to plan seasonal advertising.) Tj ET
+BT /F2 10.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 646.40 Tm (RELEVANT SKILLS) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 629.20 Tm (Microsoft Word | Excel: sorting, filters, pivots, Power Query | Outlook | Documentation | Records accuracy |) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 617.00 Tm (Research | Google Sheets | Typing at least 40 WPM) Tj ET
+BT /F2 10.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 598.60 Tm (PROFESSIONAL EXPERIENCE) Tj ET
+BT /F2 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 581.40 Tm (Senior Software Engineer | Nalaquq, LLC) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 566.00 Tm (Part-time | Employment since May 2026 | Remote) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 550.60 Tm (Build and test a bridge that carries casualty reports between mapping tools. Check simulated submissions for) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 538.40 Tm (duplicate reports, feedback loops and incomplete forms.) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 523.00 Tm (Develop GPS coverage models and reporting rules that suppress small counts. Testing with operational records) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 510.80 Tm (depends on confirmation of the source data format.) Tj ET
+BT /F2 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 495.40 Tm (Data Analyst and Consultant | Duplantier Advertising) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 480.00 Tm (2018-present | Intermittent paid client projects) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 464.60 Tm (Built the client website and set up Google Analytics. Annual visits rose from 927 in 2018 to 3,020 in 2025. Use) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 452.40 Tm (campaign and traffic records to help the owner time advertising.) Tj ET
+BT /F2 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 437.00 Tm (Pathologist Assistant | Montgomery County Coroner's Office) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 421.60 Tm (January 2010-December 2013 | Produced precise anatomical documentation under confidentiality protocols and) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 409.40 Tm (quality standards.) Tj ET
+BT /F2 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 394.00 Tm (Technical Support Specialist | Geek Squad) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 378.60 Tm (January 2013-December 2014 | Diagnosed and resolved computer hardware and software problems.) Tj ET
+BT /F2 10.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 360.20 Tm (SELECTED PROJECT) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 343.00 Tm (Client reporting | Organized website leads in Google Sheets and used the shop's seasonal calendar to plan) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 330.80 Tm (follow-up campaigns.) Tj ET
+BT /F2 10.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 312.40 Tm (EDUCATION AND TRAINING) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 295.20 Tm (B.S. Bioinformatics | University of Arizona Online | IN PROGRESS | Expected December 2027 | Cumulative GPA) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 283.00 Tm (3.483) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 267.60 Tm (Google Data Analytics Professional Certificate \(2024\) and Global Career Accelerator Python and Data training) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 255.40 Tm (\(2025\).) Tj ET
+BT /F1 9.5 Tf 0.12 0.17 0.16 rg 1 0 0 1 36 240.00 Tm (Available immediately for fully remote work, with occasional internal meetings.) Tj ET
+endstream
 endobj
 7 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://linkedin.com/in/charles-brandon-duplantier)
->> /Border [ 0 0 0 ] /Rect [ 369.3005 692.525 567.1205 705.125 ] /Subtype /Link /Type /Annot
->>
-endobj
-8 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://brandonpython.netlify.app/case-study-alterations)
->> /Border [ 0 0 0 ] /Rect [ 145.535 258.4 241.253 271 ] /Subtype /Link /Type /Annot
->>
-endobj
-9 0 obj
-<<
-/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R ] /Contents 13 0 R /MediaBox [ 0 0 612 792 ] /Parent 12 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
->>
-endobj
-10 0 obj
-<<
-/PageMode /UseNone /Pages 12 0 R /Type /Catalog
->>
-endobj
-11 0 obj
-<<
-/Author (Charles Brandon Duplantier) /CreationDate (D:20000101000000+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20000101000000+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (unspecified) /Title (Back-Office And Business Operations | Charles Brandon Duplantier) /Trapped /False
->>
-endobj
-12 0 obj
-<<
-/Count 1 /Kids [ 9 0 R ] /Type /Pages
->>
-endobj
-13 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2206
->>
-stream
-Gatm<gN)%.&q0LUo\2E22T(HOb<E$Z.k](+[`;9Xp)u(##t]q=J-J;d23j6["&Ke\-D@2o8lak>+P;+Rqt+Sk']Kf%n#RYCR*kdA&OeG!()1nC%aD.j4?IgNM)HkG*U:WB+AT0_[tCpBNI*)X;'ueXI2ok-YMUM04Mb@ODYm1Z7C*'-`tT!<mW%6)?.8%O`Jijm>o9GZXm!&C,u[i`o8[EiB_G57_/K+][NZ'2BP0f!o\pQs,[iOn7KgWtY>,dS#=6,RV'nmidXpI,%Jk]2h;48NI;NU:FCT6&Pka'CT*HVM;J5Xrh5/Rn[^KA1dHsP>qF]W<DqO0;c5TQ3I-9b/QN\$XaE5hlF*A2)q]"s/NT)YUa2oi5'k/'b@CMTkf-OiDKPC06l]O6HhVjB8C$ZE,$0YQd.+`VG5SU\*/CjhPb6G]s]SV.o[Gnh5G#cj/Wp_n8fcttFV%sq5``o68%m1ZN^IP6s=d.1pRoc3E5EsK"Q`Ie%bA)gCYH&,\Hi-YmL8/,%Da/W:N5d]e\YP-Ze&fjZ3i1TCnbmDb\\4E>g6D7.$P'HK-+9rKkZ]r>aOWhCiE:#V:eR8/Pu,,nkcs98'j=T_Pgrl5C1AaqMR:`.lK@cMUh=Nc(-&K!RL5="MSlAg'3_Xg:+IqiSeE?,C=7"oXa?tr8s`LYS=]Ph&siE31KK`6//@9jiZV#K;H.X:BuM@&r.u@C@,<YP`@:'V7ulC'pj2l8n7G/=?ROIWX\h^fl+qcF<ffM&bihYP/H)8:NY33/2rjI9<$<GNj,=a?>&L>r.`IU[38Wn4DWnQuRl-MhelHPaJ?qn>eHK$?\]Ee,SnH[f;9]Z%Q=9;97/%\BRr!dY='@7'Vs0([AAD98X\5!1b`YA5/9O;Uj6gD-.c'/SIlL>*md>!XTR9Qp6hJ@tTSOrTS'earNm<c(\9+]27!c"eK1k3\Z@$@)HnY:/Qb#R1^=!ISm'2"%U[.5CX+bQfVjQY:$$=3U:*h^igkp]qK'#O&.oF0fO)0fUNP"AM6,]&]=]&kUgT9`Mdc5Dr74i'<6+#F@8TQ-I,q$;kVI^26"C71qWb0\^GD%g9p6ftj"ko3a8uo?&*K=)^H_<tF[:C%(<7US,<0\i<L#.slWTsd5_ijDAW$]g]3Q';oR^-?aE18IPafu6b(KDsdFh4+d3AcD-J[<HE]"4A/VSRooa:p\uZE^X=h>q#!Vr'UM<F*27<`Bf-8j$0*$Z'F8fs1)c*LU/]qK)n[RYD=Gi:)m[ci\;KdqU%"d3Q/,@"/[cW=:iEe$Xg^flgU]h1M]si;+B9^pUPn-h:TVdW"),>&Aq_rY_I,B'`c$Hr441,"s/]FdJpTbtJIoDY+a:frE<4AFP*<_iIcgoc`-no!0iKg_*fhV?qLKXiQSn6`!V:oE7ufLZhP_%\jCM`'"f.,6cH5PHuqQRiB_ZoVpP!bNZ1iqk?#cYn5SH$/M@O6$Ta.ZU,'`H2XZM8:(5BMppG/3<#VNif6;A9>)$1[NW_fg>ppWXmAq%Y1ntANOa\hC83LZs3Vf9\oeLk&o5q[*@bCP$LTPU@5<l(U[\2EB=sT693`dIr6FN=cG5K3cV.:jilpZhN$p-),o16\j"X=33Go0N"oLd2>+Oo4KQ_?`XIEQ;4uktagERFD%d2$ELge<0Q1Afd6%Yb!R[3FSG#^/(=.DM%'R&W@Q:93I0\0Ie87%"Fis8;^V*Z?e)c!TDI):SQ4uGk5]%Z5kb\RV"MU5]Q#]n,FkXoiEE-qsMKeORm`g6f[p']/L%7kh!R-QgiEth)0R_5#0UHoD68A71Lm]ul^rs2('fBkXIPd4FI-2n&.>6]btc.rZt(D6$'Y?dZG+2g#-3KE-75HH!t\4cef(pb`PrTpm;5;6g+5^O"D)JWk4ccXi7\eX<P%?=^ej3(4C5G.eWF`p!>ge;Ug>-/&l8#EQ_0F6]FfSsV=N.r'@"1f%IW()!(+!Gs&PX'/c*:lFh%#t#qZ(P;I1"!SHHfNQHlJ@NUDMA373+_lZ#19rpd\ul.&R.P;%C]Yurk1nMkpL>.8%n!Ij523Tp/8rC$g(c705-Jc,M*PENK3rG]b,HP^[jI3-2$'l%[q>\.)Xj(jIS8OkPsW5Mu:k6^I#W(dJZ8nkBF&0&uFj_p!W>d$->GH,`73:!aa!V;jaqjV0(/CbpWM:LU2trbtoDi'[:TLP6-FFJ,[HFFRhZ.8=Q(~>endstream
+<< /Title (business-operations resume) /Author (Charles Brandon Duplantier) >>
 endobj
 xref
-0 14
+0 8
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000503 00000 n 
-0000000680 00000 n 
-0000000872 00000 n 
-0000001072 00000 n 
-0000001270 00000 n 
-0000001507 00000 n 
-0000001577 00000 n 
-0000001912 00000 n 
-0000001972 00000 n 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000348 00000 n 
+0000000450 00000 n 
+0000004661 00000 n 
 trailer
-<<
-/ID 
-[<151e01711d2a02adc7de00c3b690f9d9><151e01711d2a02adc7de00c3b690f9d9>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 11 0 R
-/Root 10 0 R
-/Size 14
->>
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
 startxref
-4270
+4755
 %%EOF

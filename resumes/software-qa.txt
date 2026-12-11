@@ -14,9 +14,9 @@ Functional and regression testing | Reproducible test cases | Input validation |
 
 PROFESSIONAL EXPERIENCE
 
-Data Analyst and Integration Developer | Nalaquq, LLC
+Senior Software Engineer | Nalaquq, LLC
 
-Paid part-time internship | May 2026-present | Remote
+Part-time | Employment since May 2026 | Remote
 
 Build and test a bridge that carries casualty reports between mapping tools. Check simulated submissions for duplicate reports, feedback loops and incomplete forms.
 

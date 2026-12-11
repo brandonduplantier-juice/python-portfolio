@@ -4,9 +4,9 @@ Dayton, Ohio | brandon.duplantier@gmail.com
 
 brandonpython.netlify.app | github.com/brandonduplantier-juice | linkedin.com/in/charles-brandon-duplantier
 
-SOFTWARE DEVELOPMENT AND INTEGRATION
+SENIOR SOFTWARE ENGINEER
 
-I build Python integrations for a search and rescue team in western Alaska. I also direct AI-assisted software projects, define their requirements and test how they handle incomplete or conflicting input.
+Senior Software Engineer at Nalaquq, LLC, developing and testing Python integrations for search and rescue operations. Independent work includes AI-assisted software architecture, mobile applications, automated testing and release review.
 
 RELEVANT SKILLS
 
@@ -14,9 +14,9 @@ Python | SQL | REST integration projects | Flask projects | Git/GitHub workflows
 
 PROFESSIONAL EXPERIENCE
 
-Data Analyst and Integration Developer | Nalaquq, LLC
+Senior Software Engineer | Nalaquq, LLC
 
-Paid part-time internship | May 2026-present | Remote
+Part-time | Employment since May 2026 | Remote
 
 Build and test a bridge that carries casualty reports between mapping tools. Check simulated submissions for duplicate reports, feedback loops and incomplete forms.
 
@@ -38,7 +38,9 @@ January 2013-December 2014 | Diagnosed and resolved computer hardware and softwa
 
 SELECTED PROJECTS
 
-Casualty reporting | Used ordinary map markers to carry iPhone reports. Tested how the parser handles empty forms, partial reports and duplicate inputs.
+Casualty reporting | Used ordinary map markers to carry iPhone reports. Tested empty forms, partial reports and duplicate inputs.
+
+Omega | Directed development of a local Python framework with task state, scheduling, resource limits and approval decisions. Independent project.
 
 UNPHUCKED | Directed AI-assisted React Native/Django development; defined review, undo and missing-data requirements. Reviewed dated Android candidate evidence, keeping source, automated tests and device acceptance distinct. Independent private project.
 
