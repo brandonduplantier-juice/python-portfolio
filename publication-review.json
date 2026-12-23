@@ -737,9 +737,9 @@
       "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
     },
     {
-      "project": "fame",
+      "project": "community-automation",
       "name": "Community workflow automation",
-      "case_study": "case-study-fame.html",
+      "case_study": "case-study-community-automation.html",
       "demonstrated_skills": [
         "Python",
         "Workflow Design",

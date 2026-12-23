@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-03",
+  "review_date": "2026-12-23",
   "source_commit": "83748c08d2bad7ecf5bb86c38127a4628d54a540",
   "source_branch": "integration/strategic-20261127",
   "capture_source": "8e18ca9",
@@ -204,5 +204,84 @@
     "sqlite_backend_skipped": 48,
     "live_server_e2e_passed": 37
   },
-  "verification_boundary": "Project test reports were inspected, not rerun for the portfolio. Earlier emulator captures do not validate every later workflow. Physical-device/iOS acceptance, production activation and independent security certification are not established."
+  "verification_boundary": "Project test reports were inspected, not rerun for the portfolio. Earlier emulator captures do not validate every later workflow. Physical-device/iOS acceptance, production activation and independent security certification are not established.",
+  "current_update": {
+    "date": "2026-12-23",
+    "source_commit": "b32ec05",
+    "name": "Life Revised",
+    "former_name": "UNPHUCKED",
+    "summary": "On December 23, 2026 the app was renamed Life Revised. The repository, package ID and the eight captures on this page keep the earlier name, UNPHUCKED. The app now has a guide character called Keysworth, which prepares suggestions the person accepts one at a time.",
+    "image": {
+      "src": "img/life-revised-screens-20261223.webp",
+      "width": 1600,
+      "height": 1132,
+      "alt": "Three Life Revised screens with sample data: Today showing an electric bill due tomorrow, Keysworth offering meals and a day plan to accept, and a confirmation with an Undo button",
+      "caption": "Current design from the project's design files, December 23, 2026. Sample data, not a device capture."
+    },
+    "facts": [
+      {
+        "label": "SOURCE SIZE",
+        "value": "11,054 tracked files",
+        "note": "Counted at checkpoint b32ec05, including 1,324 TypeScript and 818 Python files. A file count shows scope, not quality."
+      },
+      {
+        "label": "RECENT ACTIVITY",
+        "value": "593 commits in 11 days",
+        "note": "Commits dated December 13 to 23 that are reachable from the checkpoint. AI coding assistants wrote the code under my direction."
+      },
+      {
+        "label": "INSTALLED BUILDS",
+        "value": "Version 61 checked",
+        "note": "The project's emulator record for version 61 reports no lost records in the journeys tested, three defects sent to version 62, and a list of areas left unchecked."
+      },
+      {
+        "label": "TESTER PROGRAM",
+        "value": "January 1 target",
+        "note": "A separate tester server went online December 23. Tester builds use made-up data only. Signing keys and the tester Android file are still to be made."
+      }
+    ],
+    "added": [
+      {
+        "name": "Bank data lock",
+        "status": "Emulator-checked in version 61",
+        "description": "Money, accounts, spending and exports ask for the device fingerprint, face or passcode first, and lock again after five minutes away. Two screens that opened without asking were found by the check and sent for the next version."
+      },
+      {
+        "name": "Connected calendars and tasks",
+        "status": "Source implemented; partly emulator-checked",
+        "description": "Imports from calendar files and task services, with a preview, a single saved change and Undo when a meeting moves or is cancelled."
+      },
+      {
+        "name": "Planning guide",
+        "status": "Source implemented; partly emulator-checked",
+        "description": "Suggestions for meals, tasks and the order of a day. Nothing is selected in advance, each suggestion is accepted separately, and a guess is labeled as a guess."
+      },
+      {
+        "name": "Family and group sharing",
+        "status": "Source implemented",
+        "description": "Shared to-do lists, dates and groceries between phones, with messages that explain why a shared list closed or went missing."
+      },
+      {
+        "name": "Community and moderation",
+        "status": "Source implemented; internal attack tests",
+        "description": "Posts with reporting, a moderator role and removals that get a second look. The project's own security self-tests are not an outside review."
+      },
+      {
+        "name": "Exercise guides",
+        "status": "Source implemented",
+        "description": "The project checked all 191 exercise guides against their written steps and hid the 12 that disagreed."
+      },
+      {
+        "name": "Languages",
+        "status": "Spanish offered; others held back",
+        "description": "A shared translation catalog. Each additional language stays hidden until its translations and safety messages are complete."
+      },
+      {
+        "name": "Store preparation",
+        "status": "Drafts only",
+        "description": "Draft store listing, Terms of Use and Privacy Policy, an age check and subscription cancellation paths. Nothing has been submitted to a store."
+      }
+    ],
+    "remaining": "Before a public launch the project still needs store accounts, permanent signing keys, an outside security review, approval of its third-party sign-ins, an iPhone check and testing on real phones. I did not rerun the app's test suites for this update; the figures above come from the repository and its own dated records."
+  }
 }

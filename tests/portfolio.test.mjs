@@ -7,6 +7,8 @@ const read = (name) => readFileSync(new URL(name, root), "utf8");
 const studies = JSON.parse(read("project-evidence.json"));
 const home = read("index.html");
 const archive = read("work.html");
+// Folded studies stay published and are linked from their parent study, but are not listed or counted.
+const listed = studies.filter((p) => !p.folded);
 
 test("complete evidence, stable URLs and six targeted PDF resumes", () => {
   assert.equal(studies.length, 48);
@@ -17,7 +19,11 @@ test("complete evidence, stable URLs and six targeted PDF resumes", () => {
       for (let i = 0; i < 16; i++) assert.ok(page.includes('id="section-' + i + '"'), project.file);
     }
     assert.ok(page.includes('href="index.html#projects"'), project.file);
-    assert.ok(archive.includes('href="' + project.file + '"'), project.file);
+    if (project.folded) {
+      const parent = studies.find((s) => s.id === project.companion_to);
+      assert.ok(read(parent.file).includes('href="' + project.file + '"'), project.file);
+      assert.ok(!archive.includes('href="' + project.file + '"'), project.file);
+    } else assert.ok(archive.includes('href="' + project.file + '"'), project.file);
   }
   const pathways = readdirSync(root).filter(
     (x) => x.startsWith("pathway-") && x.endsWith(".html"),
@@ -57,7 +63,7 @@ test("all local navigation, assets, page headings and fragments resolve", () => 
 
 test("curated home, complete archive, categories, technology and capability routes", () => {
   assert.equal([...home.matchAll(/<article class="project(?: [^"]*)?"/g)].length, 3);
-  assert.equal([...archive.matchAll(/class="card project"/g)].length, studies.length);
+  assert.equal([...archive.matchAll(/class="card project"/g)].length, listed.length);
   assert.equal([...archive.matchAll(/data-filter="/g)].length, 14);
   for (const id of [
     "engineering",
@@ -93,9 +99,10 @@ test("curated home, complete archive, categories, technology and capability rout
 
 test("the homepage directory has exactly one link to every case, open by default", () => {
   const region = home.split("<!-- directory -->")[1].split("<!-- end directory -->")[0];
-  for (const p of studies) assert.equal(region.split('href="' + p.file + '"').length, 2, p.file);
+  for (const p of studies) assert.equal(region.split('href="' + p.file + '"').length, p.folded ? 1 : 2, p.file);
+  assert.equal(listed.length, 41);
   assert.equal([...region.matchAll(/<details open>/g)].length, 10);
-  assert.equal(studies.filter(p => !p.companion_to).length, 37);
+  assert.equal(listed.filter(p => !p.companion_to).length, 37);
 });
 
 

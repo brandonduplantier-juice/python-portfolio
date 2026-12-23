@@ -218,8 +218,11 @@
   },
   {
     "id": "unphucked-money-body-and-life-app",
-    "title": "UNPHUCKED: Money, Body, and Life App",
-    "summary": "UNPHUCKED is a private Android application spanning money, nutrition, training and daily routines. I defined product requirements, privacy boundaries, review/undo behavior and acceptance criteria, and directed AI-assisted implementation. A December 3 source audit examined integration checkpoint 83748c0 and separated it from earlier frozen Android candidates. React Native/Expo and TypeScript provide the mobile interface; Python/Django/DRF and PostgreSQL support server workflows, while local-first modules remain gated where verification is incomplete. Actual synthetic-data emulator captures from source 8e18ca9 are presented separately from later source features. The e6aa802 candidate report records 3,094 mobile tests passing with 37 skipped and 1,476 SQLite backend tests OK with 48 skipped; those dated records were inspected, not rerun for this portfolio. No public launch, complete physical-device acceptance, iOS acceptance or independent security certification is claimed.",
+    "title": "Life Revised: Money, Body, and Life App",
+    "aliases": [
+      "UNPHUCKED"
+    ],
+    "summary": "Life Revised, developed under the name UNPHUCKED until December 23, 2026, is a private Android application spanning money, nutrition, training and daily routines. I defined product requirements, privacy boundaries, review/undo behavior and acceptance criteria, and directed AI-assisted implementation. A December 3 source audit examined integration checkpoint 83748c0 and separated it from earlier frozen Android candidates. React Native/Expo and TypeScript provide the mobile interface; Python/Django/DRF and PostgreSQL support server workflows, while local-first modules remain gated where verification is incomplete. Actual synthetic-data emulator captures from source 8e18ca9 are presented separately from later source features. The e6aa802 candidate report records 3,094 mobile tests passing with 37 skipped and 1,476 SQLite backend tests OK with 48 skipped; those dated records were inspected, not rerun for this portfolio. No public launch, complete physical-device acceptance, iOS acceptance or independent security certification is claimed.",
     "skills": [
       "React Native",
       "Expo",
@@ -277,7 +280,7 @@
     "file": "case-study-unphucked.html",
     "source": "",
     "presentation": {
-      "name": "UNPHUCKED",
+      "name": "Life Revised",
       "industry": "Personal productivity",
       "kind": "Mobile systems / AI-assisted development",
       "status": "Private mobile development",
@@ -322,8 +325,18 @@
     ],
     "validation": "Source-inspected at 83748c0. Recorded e6aa802 candidate: 3,094 mobile tests passed / 37 skipped; SQLite 1,476 OK / 48 skipped. Intact emulator captures are from earlier source 8e18ca9. Current app test suites were not rerun by the portfolio audit.",
     "status": "Unlaunched private Android development. Later local-first, device, AI and external-integration capabilities carry separate verification/activation gates.",
-    "last_reviewed": "2026-12-03",
+    "last_reviewed": "2026-12-23",
     "development_timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "Rename to Life Revised and record the current state",
+        "problem": "The public page described the December 3 state under the earlier name.",
+        "challenge": "Report three more weeks of work without treating source changes as tested or released.",
+        "decision": "Add a dated update with its own checkpoint and keep the December 3 review unchanged below it.",
+        "implemented": "New name, current design image, repository figures and eight added areas with their verification status.",
+        "verification": "Figures counted at checkpoint b32ec05. The project's own emulator record for version 61 was read, not rerun.",
+        "limitations": "No store submission, real-phone testing, iPhone check or outside security review yet."
+      },
       {
         "date": "2026-12-03",
         "title": "Review the engineering evidence",
@@ -395,7 +408,34 @@
       "Game development and simulation",
       "Software testing and quality assurance"
     ],
-    "last_reviewed": "2026-12-03"
+    "last_reviewed": "2026-12-23",
+    "repository_evidence": {
+      "checkpoint": "6577f7e",
+      "facts": [
+        {
+          "label": "COMMITS",
+          "value": "60"
+        },
+        {
+          "label": "ACTIVE DATES",
+          "value": "Nov 17 to 26, 2026"
+        },
+        {
+          "label": "TRACKED FILES",
+          "value": "1,864, mostly game assets, with 96 C# files"
+        },
+        {
+          "label": "TEST SOURCE FILES",
+          "value": "23"
+        }
+      ],
+      "excerpt": {
+        "caption": "A test from the private repository: a second player can join in carrying a heavy item, and the first player stays in charge of it.",
+        "code": "public void SecondHolder_JoinsHeavyItem_AsCooperative()\n{\n    Assert.IsTrue(auth.RequestGrab(Skull, P1, out _));\n    Assert.AreEqual(ItemState.HeldSingle, auth.GetState(Skull));\n    Assert.IsTrue(auth.RequestGrab(Skull, P2, out _));\n    Assert.AreEqual(ItemState.HeldCooperative, auth.GetState(Skull));\n    Assert.AreEqual(2, auth.GetHolderCount(Skull));\n    Assert.IsTrue(auth.IsHolding(Skull, P1) && auth.IsHolding(Skull, P2));\n    Assert.AreEqual(P1, auth.GetHolder(Skull), \"first grabber stays primary\");\n    Assert.AreEqual(P2, auth.GetHolderAt(Skull, 1));\n}"
+      },
+      "reviewed": "2026-12-23",
+      "boundary": "Counted from the private repository at the checkpoint shown. The tests were read, not run, for this portfolio. Source, records and credentials stay private."
+    }
   },
   {
     "id": "does-genomic-ai-beat-the-cheap-baselines",
@@ -1019,6 +1059,12 @@
   },
   {
     "id": "hospital-readmission-analysis-in-six-tools",
+    "aliases": [
+      "Snowflake",
+      "Google Sheets",
+      "Python",
+      "Excel workbook"
+    ],
     "title": "Hospital Readmission Analysis in Six Tools",
     "summary": "A readmission happens when a patient returns to the hospital within 30 days of being discharged. Hospitals can be penalized when their readmission rates are too high. This project looks at which patients appear most at risk and answers the same question in six different tools. The dataset is a synthetic practice dataset containing 300 patients and was designed to resemble the structure of the Medicare program. The logistic regression compared readmission odds across diagnoses. Results come from a synthetic practice dataset and do not establish effects in real patients. Patients with a follow up appointment also appeared less likely to return, but the difference was not large enough to support a confident conclusion. I reported that uncertainty instead of presenting the pattern as a proven result.",
     "skills": [
@@ -1603,7 +1649,7 @@
       "Systems integration and operational software"
     ],
     "contribution": "I defined the product objectives, engineering requirements and acceptance boundaries, and directed AI-assisted development and review. I distinguish agent-authored work, supervisor interventions, historical reports and newly checked portfolio examples. This is not a claim that every module was coded unaided.",
-    "last_reviewed": "2026-12-03",
+    "last_reviewed": "2026-12-23",
     "development_timeline": [
       {
         "date": "2026-11–12",
@@ -1635,7 +1681,36 @@
         "verification": "Recorded focused checks and artifact comparisons have explicit fixture boundaries.",
         "limitations": "Broader dispatch, unrestricted local generation and production authority remain held."
       }
-    ]
+    ],
+    "repository_evidence": {
+      "checkpoint": "f82b3a9",
+      "facts": [
+        {
+          "label": "COMMITS",
+          "value": "278"
+        },
+        {
+          "label": "ACTIVE DATES",
+          "value": "Nov 29 to Dec 2, 2026"
+        },
+        {
+          "label": "TRACKED FILES",
+          "value": "676, including 324 Python files"
+        },
+        {
+          "label": "TEST SOURCE FILES",
+          "value": "75"
+        }
+      ],
+      "checks": [
+        "A helper process really runs with reduced permissions.",
+        "A reduced-permission process cannot write outside the folders set aside for it.",
+        "A process started by that helper inherits the same reduced permissions."
+      ],
+      "checks_note": "Three of the 20 tests in the isolation test file, described in plain words.",
+      "reviewed": "2026-12-23",
+      "boundary": "Counted from the private repository at the checkpoint shown. The tests were read, not run, for this portfolio. Source, records and credentials stay private."
+    }
   },
   {
     "id": "new-normal",
@@ -1699,7 +1774,7 @@
       "Software and application development",
       "Software testing and quality assurance"
     ],
-    "last_reviewed": "2026-12-03",
+    "last_reviewed": "2026-12-23",
     "development_timeline": [
       {
         "date": "2026-12-03",
@@ -1711,7 +1786,37 @@
         "verification": "Existing private README records Android 14/15/16 CI/emulator acceptance for source/signing, upgrade and recovery. The separate reminder engineering record reports nine browser preference/validation/accessibility cases and eleven native phase executions, with native delivery, pause/remove, reboot/time-zone behavior and unchanged administration history checked. These are dated project records, not checks rerun for this portfolio. Physical Samsung/OEM and overnight behavior, real external services, beta users and independent professional certification remain unperformed.",
         "limitations": "Implemented private-beta recording and reminder workflows. No laboratory interpretation, dose recommendation, organ-rejection prediction, medical decision-making or clinical validation is claimed."
       }
-    ]
+    ],
+    "repository_evidence": {
+      "checkpoint": "75e2f75",
+      "facts": [
+        {
+          "label": "COMMITS",
+          "value": "205"
+        },
+        {
+          "label": "ACTIVE DATES",
+          "value": "Oct 22 to Nov 26, 2026"
+        },
+        {
+          "label": "TRACKED FILES",
+          "value": "352"
+        },
+        {
+          "label": "TEST SOURCE FILES",
+          "value": "25"
+        }
+      ],
+      "checks": [
+        "A portable backup round trip preserves full Unicode records without recognizable plaintext.",
+        "Each export uses a fresh independent salt and nonce.",
+        "A wrong passphrase or a corrupted file refuses restoration.",
+        "Malformed, truncated and oversized headers are rejected before key derivation."
+      ],
+      "checks_note": "Four of the seven tests in the backup encryption test file, summarized from their titles.",
+      "reviewed": "2026-12-23",
+      "boundary": "Counted from the private repository at the checkpoint shown. The tests were read, not run, for this portfolio. Source, records and credentials stay private."
+    }
   },
   {
     "id": "warframe-research",
@@ -1776,7 +1881,7 @@
       "Game development and simulation",
       "Software testing and quality assurance"
     ],
-    "last_reviewed": "2026-12-03",
+    "last_reviewed": "2026-12-23",
     "development_timeline": [
       {
         "date": "2026-12-03",
@@ -1788,7 +1893,34 @@
         "verification": "Recorded validation report dated December2:301 original-suite tests and3918 configuration tests, plus7976 subtests; real-game tests0. These are existing report values, not tests rerun by this portfolio task.",
         "limitations": "Private unofficial fan research. Code checks do not establish game parity or a level-cap clear."
       }
-    ]
+    ],
+    "repository_evidence": {
+      "checkpoint": "a98797f",
+      "facts": [
+        {
+          "label": "COMMITS",
+          "value": "12"
+        },
+        {
+          "label": "ACTIVE DATES",
+          "value": "Nov 21 to 27, 2026"
+        },
+        {
+          "label": "TRACKED FILES",
+          "value": "178, including 68 Python files and 33 data tables"
+        },
+        {
+          "label": "TEST SOURCE FILES",
+          "value": "13"
+        }
+      ],
+      "excerpt": {
+        "caption": "Tests from the private repository that pin the model to known game rules before any simulation result is trusted.",
+        "code": "def test_armor_dr_cap(self):\n self.assertAlmostEqual(enemy_armor_dr(0),0)\n self.assertAlmostEqual(enemy_armor_dr(2700),.9)\n self.assertAlmostEqual(enemy_armor_dr(675),.45)\ndef test_viral_stacks(self):\n self.assertEqual([viral_multiplier(n) for n in [0,1,2,10,15]],[1,2,2.25,4.25,4.25])"
+      },
+      "reviewed": "2026-12-23",
+      "boundary": "Counted from the private repository at the checkpoint shown. The tests were read, not run, for this portfolio. Source, records and credentials stay private."
+    }
   },
   {
     "id": "controller-software",
@@ -1853,7 +1985,7 @@
       "Software and application development",
       "Systems integration and operational software"
     ],
-    "last_reviewed": "2026-12-03",
+    "last_reviewed": "2026-12-23",
     "development_timeline": [
       {
         "date": "2026-12-03",
@@ -1865,7 +1997,34 @@
         "verification": "README records365 passing tests for the November30 baseline. Physical hardware behavior and measured hardware latency are explicitly unverified; in-memory benchmarks are not device latency.",
         "limitations": "Private Founder Edition, software-only development. Hardware work suspended; no game-policy approval or universal compatibility claimed."
       }
-    ]
+    ],
+    "repository_evidence": {
+      "checkpoint": "232eda1",
+      "facts": [
+        {
+          "label": "COMMITS",
+          "value": "92"
+        },
+        {
+          "label": "ACTIVE DATES",
+          "value": "Nov 27 to 30, 2026"
+        },
+        {
+          "label": "TRACKED FILES",
+          "value": "550, including 178 C# files and 21 interface layouts"
+        },
+        {
+          "label": "TEST SOURCE FILES",
+          "value": "54"
+        }
+      ],
+      "excerpt": {
+        "caption": "Part of a test from the private repository: when a person withdraws consent during an upload, the upload stops and nothing queued is sent.",
+        "code": "var flush = uploader.FlushAsync();\nawait started.Task.WaitAsync(TimeSpan.FromSeconds(5));\nconsent.AggregateUsage = false;\nuploader.Revoke();\n\nvar outcome = await flush.WaitAsync(TimeSpan.FromSeconds(5));\nAssert.Equal(UploadOutcome.Revoked, outcome);\nAssert.Equal(0, uploader.QueuedCount);\nAssert.True(uploader.CancelledAfterRevocation >= 1);\nAssert.Equal(0, uploader.AcceptedBeforeRevocation);"
+      },
+      "reviewed": "2026-12-23",
+      "boundary": "Counted from the private repository at the checkpoint shown. The tests were read, not run, for this portfolio. Source, records and credentials stay private."
+    }
   },
   {
     "id": "amazon-sourcing",
@@ -2036,10 +2195,38 @@
       "Systems integration and operational software",
       "Data analytics and business intelligence"
     ],
-    "last_reviewed": "2026-12-03"
+    "last_reviewed": "2026-12-23",
+    "repository_evidence": {
+      "checkpoint": "23955b5",
+      "facts": [
+        {
+          "label": "COMMITS",
+          "value": "50"
+        },
+        {
+          "label": "ACTIVE DATES",
+          "value": "Nov 12 to 26, 2026"
+        },
+        {
+          "label": "TRACKED FILES",
+          "value": "146, including 68 Python files and 41 page templates"
+        },
+        {
+          "label": "TEST SOURCE FILES",
+          "value": "13"
+        }
+      ],
+      "checks": [
+        "Two sign-in methods removed at the same moment still leave one trusted method on the account.",
+        "Replacing recovery codes from two sessions at once does not cancel the codes a person was just shown."
+      ],
+      "checks_note": "The two tests in the concurrent account security file, described in plain words.",
+      "reviewed": "2026-12-23",
+      "boundary": "Counted from the private repository at the checkpoint shown. The tests were read, not run, for this portfolio. Source, records and credentials stay private."
+    }
   },
   {
-    "id": "fame",
+    "id": "community-automation",
     "title": "Community Workflow Automation",
     "summary": "Consent-aware modular automation, documented without private community records.",
     "skills": [
@@ -2054,7 +2241,7 @@
       "software-engineering",
       "ai-automation"
     ],
-    "file": "case-study-fame.html",
+    "file": "case-study-community-automation.html",
     "source": "",
     "problem": "Community automation needs explicit scope and consent boundaries across multiple modules.",
     "implementation": "Private Python application documentation describes opt-in community features, temporary voice modules and a fictional no-stakes ledger.",
@@ -2091,7 +2278,34 @@
       "Artificial intelligence and automation",
       "Systems integration and operational software"
     ],
-    "last_reviewed": "2026-12-03"
+    "last_reviewed": "2026-12-23",
+    "repository_evidence": {
+      "checkpoint": "0118c91",
+      "facts": [
+        {
+          "label": "COMMITS",
+          "value": "5, all on Nov 27, 2026"
+        },
+        {
+          "label": "TRACKED FILES",
+          "value": "52, including 29 Python files"
+        },
+        {
+          "label": "TEST SOURCE FILES",
+          "value": "5"
+        },
+        {
+          "label": "DATABASE CHANGES",
+          "value": "Versioned migration scripts"
+        }
+      ],
+      "excerpt": {
+        "caption": "A test from the private repository: a startup failure report names the step that failed and leaves secrets out.",
+        "code": "def test_startup_traceback_omits_error_text_and_keeps_specific_step():\n    try:\n        with startup_step(\"Discord authentication\"), startup_step(\"Discord command registration\"):\n            raise ValueError(\"sentinel: bot-token and postgres://account:password@localhost\")\n    except ValueError as error:\n        report = startup_diagnostic(error)\n    assert report[\"step\"] == \"Discord command registration\"\n    assert report[\"exception\"] == \"ValueError\"\n    assert any(\"test_startup_traceback\" in location for location in report[\"traceback\"])\n    assert \"password\" not in json.dumps(report)\n    assert \"bot-token\" not in json.dumps(report)"
+      },
+      "reviewed": "2026-12-23",
+      "boundary": "Counted from the private repository at the checkpoint shown. The tests were read, not run, for this portfolio. Source, records and credentials stay private."
+    }
   },
   {
     "id": "field-atlas",
@@ -2360,7 +2574,34 @@
       ]
     },
     "study_record": true,
-    "last_reviewed": "2026-12-03"
+    "last_reviewed": "2026-12-23",
+    "repository_evidence": {
+      "checkpoint": "c903b5e",
+      "facts": [
+        {
+          "label": "COMMITS",
+          "value": "36"
+        },
+        {
+          "label": "ACTIVE DATES",
+          "value": "Nov 28 to Dec 1, 2026"
+        },
+        {
+          "label": "TRACKED FILES",
+          "value": "112, including 59 Python files"
+        },
+        {
+          "label": "TEST SOURCE FILES",
+          "value": "17"
+        }
+      ],
+      "excerpt": {
+        "caption": "A test from the private repository: the same inputs must always produce the same experiment fingerprint, whatever order the parts arrive in.",
+        "code": "def test_deterministic_complete_component_versions(self):\n    first = self.fingerprint()\n    second = self.fingerprint()\n    self.assertEqual(first, second)\n    self.assertEqual(set(first), set(versioning._COMPONENT_SPECS))\n    self.assertEqual(len(first), 10)\n    for value in first.values():\n        self.assertRegex(value, r\"^sha256:[0-9a-f]{64}$\")\n    self.assertEqual(\n        versioning.fingerprint_experiment(first),\n        versioning.fingerprint_experiment(dict(reversed(list(first.items())))),\n    )"
+      },
+      "reviewed": "2026-12-23",
+      "boundary": "Counted from the private repository at the checkpoint shown. The tests were read, not run, for this portfolio. Source, records and credentials stay private."
+    }
   },
   {
     "id": "aging-clock-dashboard",
@@ -2415,6 +2656,7 @@
   },
   {
     "id": "readmission-r",
+    "folded": true,
     "file": "case-study-readmission-r.html",
     "title": "Readmission odds in R",
     "summary": "I used logistic regression to express associations as odds ratios with confidence intervals.",
@@ -2460,6 +2702,7 @@
   },
   {
     "id": "readmission-python",
+    "folded": true,
     "file": "case-study-readmission-python.html",
     "title": "Readmission classification in Python",
     "summary": "I used a random forest to examine predictions on the synthetic readmission dataset.",
@@ -2505,6 +2748,7 @@
   },
   {
     "id": "readmission-power-bi",
+    "folded": true,
     "file": "case-study-readmission-power-bi.html",
     "title": "Hospital readmission Power BI dashboard",
     "summary": "The Power BI report lets a reader filter synthetic patient records by insurance, department and gender.",
@@ -2550,6 +2794,7 @@
   },
   {
     "id": "readmission-excel",
+    "folded": true,
     "file": "case-study-readmission-excel.html",
     "title": "Hospital readmission Excel workbook",
     "summary": "I organized the same synthetic records into an Excel workbook with summaries by diagnosis, insurance and discharge disposition.",
@@ -2595,6 +2840,7 @@
   },
   {
     "id": "readmission-snowflake",
+    "folded": true,
     "file": "case-study-readmission-snowflake.html",
     "title": "Snowflake readmission SQL study",
     "summary": "This archived implementation illustrates loading the coursework data and comparing groups with Snowflake SQL.",
@@ -2641,6 +2887,7 @@
   },
   {
     "id": "readmission-looker",
+    "folded": true,
     "file": "case-study-readmission-looker.html",
     "title": "Looker Studio readmission report",
     "summary": "The historical portfolio records a Looker Studio report with scorecards and breakdowns by diagnosis, coverage and discharge group.",
@@ -2684,6 +2931,7 @@
   },
   {
     "id": "readmission-sheets",
+    "folded": true,
     "file": "case-study-readmission-sheets.html",
     "title": "Google Sheets readmission analysis",
     "summary": "The historical workbook used pivot tables, conditional counts and lookups to summarize the synthetic records.",

@@ -8,7 +8,7 @@
 <link rel="icon" href="studio/mark.svg">
 <script src="studio/theme.js"></script>
 <link rel="stylesheet" href="studio/site.css">
-<script defer src="studio/site.js"></script><link rel="stylesheet" href="studio/intelligence.css"><link rel="stylesheet" href="studio/acceptance.css"></head>
+<script defer src="studio/site.js"></script><link rel="stylesheet" href="studio/intelligence.css"><link rel="stylesheet" href="studio/acceptance.css"><link rel="stylesheet" href="studio/samples.css"></head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="mast">
 <div class="frame mast-inner"><a class="brand" href="index.html" aria-label="Brandon Duplantier home"><img class="brand-symbol" src="studio/mark.svg" width="35" height="35" alt=""><span>Brandon Duplantier</span></a><a class="mobile-projects" href="index.html#projects">Projects</a><button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" hidden>Menu</button>
@@ -383,7 +383,17 @@
 </section>
 <section>
 <p class="eyeline">RELATED WORK</p>
-<div class="related"><a href="case-study-unphucked.html">UNPHUCKED</a><a href="case-study-warframe-research.html">Warframe build research</a></div></section></div></div><div class="frame return-directory"><a class="textlink" href="index.html#projects">← Back to all projects</a></div><div class="frame"><!-- living evidence --><p class="review-date">Last portfolio evidence review: 2026-12-03</p><!-- end living evidence --></div></main>
+<div class="related"><a href="case-study-unphucked.html">UNPHUCKED</a><a href="case-study-warframe-research.html">Warframe build research</a></div></section></div></div><div class="frame return-directory"><a class="textlink" href="index.html#projects">← Back to all projects</a></div><div class="frame"><!-- living evidence --><p class="review-date">Last portfolio evidence review: 2026-12-23</p><section><h2>Repository evidence</h2><div class="module-grid"><article><p class="eyeline">COMMITS</p><h3>60</h3></article><article><p class="eyeline">ACTIVE DATES</p><h3>Nov 17 to 26, 2026</h3></article><article><p class="eyeline">TRACKED FILES</p><h3>1,864, mostly game assets, with 96 C# files</h3></article><article><p class="eyeline">TEST SOURCE FILES</p><h3>23</h3></article></div><p style="margin:24px 0 12px">A test from the private repository: a second player can join in carrying a heavy item, and the first player stays in charge of it.</p><pre style="white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%"><code>public void SecondHolder_JoinsHeavyItem_AsCooperative()
+{
+    Assert.IsTrue(auth.RequestGrab(Skull, P1, out _));
+    Assert.AreEqual(ItemState.HeldSingle, auth.GetState(Skull));
+    Assert.IsTrue(auth.RequestGrab(Skull, P2, out _));
+    Assert.AreEqual(ItemState.HeldCooperative, auth.GetState(Skull));
+    Assert.AreEqual(2, auth.GetHolderCount(Skull));
+    Assert.IsTrue(auth.IsHolding(Skull, P1) &amp;&amp; auth.IsHolding(Skull, P2));
+    Assert.AreEqual(P1, auth.GetHolder(Skull), &quot;first grabber stays primary&quot;);
+    Assert.AreEqual(P2, auth.GetHolderAt(Skull, 1));
+}</code></pre><p class="review-date">Private checkpoint 6577f7e, reviewed 2026-12-23. Counted from the private repository at the checkpoint shown. The tests were read, not run, for this portfolio. Source, records and credentials stay private.</p></section><!-- end living evidence --></div></main>
 <footer class="foot">
 <div class="frame">
 <div><span class="eyeline">CONTACT</span>

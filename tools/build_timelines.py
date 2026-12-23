@@ -47,6 +47,13 @@ def render(check=False):
         update=project.get('verified_update',{})
         addition='<p class="review-date">Last portfolio evidence review: '+e(reviewed)+'</p>' if reviewed else ''
         if update:addition+='<section><h2>Reviewed update</h2><p>'+e(update['summary'])+'</p><p>'+e(update['status'])+' · '+e(update['limitations'])+'</p><div class="skills">'+''.join('<a class="skill" href="skills.html#'+re.sub(r'[^a-z0-9]+','-',skill.lower()).strip('-')+'">'+e(skill)+'</a>' for skill in update['capabilities'])+'</div></section>'
+        repo=project.get('repository_evidence')
+        if repo:
+            addition+='<section><h2>Repository evidence</h2><div class="module-grid">'+''.join('<article><p class="eyeline">'+e(f['label'])+'</p><h3>'+e(f['value'])+'</h3></article>' for f in repo['facts'])+'</div>'
+            if repo.get('checks'):addition+='<h3 style="margin:28px 0 10px">What the tests check</h3><ul style="margin:0 0 12px 22px">'+''.join('<li>'+e(c)+'</li>' for c in repo['checks'])+'</ul><p>'+e(repo['checks_note'])+'</p>'
+            if repo.get('excerpt'):addition+='<p style="margin:24px 0 12px">'+e(repo['excerpt']['caption'])+'</p><pre style="white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%"><code>'+e(repo['excerpt']['code'])+'</code></pre>'
+            addition+='<p class="review-date">Private checkpoint '+e(repo['checkpoint'])+', reviewed '+e(repo['reviewed'])+'. '+e(repo['boundary'])+'</p></section>'
+            if 'studio/samples.css' not in html:html=html.replace('</head>','<link rel="stylesheet" href="studio/samples.css"></head>')
         addition+=timeline(project)
         if addition:
             if 'studio/intelligence.css' not in html:html=html.replace('</head>','<link rel="stylesheet" href="studio/intelligence.css"></head>')

@@ -42,7 +42,13 @@ def card_copy(project):
     ])
 
 
+def listed(projects):
+    """Folded studies stay published and linked from their parent, but are not listed or counted."""
+    return [p for p in projects if not p.get("folded")]
+
+
 def directory_html(projects):
+    projects = listed(projects)
     categories = list(dict.fromkeys(c for p in projects for c in p["categories"]))
     families = sum(not p.get("companion_to") for p in projects)
     companions = len(projects) - families
@@ -102,7 +108,7 @@ def refresh(check):
         ids = REGION.findall(original)
         if not ids or len(ids) != len(set(ids)):
             raise ValueError(f"Missing or repeated project cards in {page.name}")
-        if page.name == "work.html" and set(ids) != set(catalog):
+        if page.name == "work.html" and set(ids) != {p["id"] for p in listed(projects)}:
             raise ValueError("Archive and evidence manifest differ")
         rendered = REGION.sub(lambda match: card_copy(catalog[match[1]]), original)
         def card_metadata(match):
@@ -127,8 +133,8 @@ def refresh(check):
             before, remaining = rendered.split(start)
             _, after = remaining.split(end)
             rendered = before + start + "\n" + directory_html(projects) + "\n" + end + after
-        families = sum(not p.get("companion_to") for p in projects)
-        companions = len(projects) - families
+        families = sum(not p.get("companion_to") for p in listed(projects))
+        companions = len(listed(projects)) - families
         if page.name == "index.html":
             rendered = re.sub(r'(<p class="index-size">).*?(</p>)',
                               rf'\g<1>{families} projects · {companions} companion studies\g<2>', rendered)

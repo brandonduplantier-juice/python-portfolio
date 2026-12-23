@@ -83,7 +83,7 @@ The comparison covers 44 distinct homepage revisions reachable in the fetched po
 | Project or companion study | Evidence / status | Previous visibility |
 | --- | --- | --- |
 | [Omega](https://brandonpython.netlify.app/case-study-omega) | Private development | Archive |
-| [Community workflow automation](https://brandonpython.netlify.app/case-study-fame) | Private release candidate | Archive |
+| [Community workflow automation](https://brandonpython.netlify.app/case-study-community-automation) | Private release candidate | Archive |
 | [Prompt Kit](https://brandonpython.netlify.app/case-study-prompt-kit) | Public source | Absent from production archive |
 
 ## Software testing and quality assurance

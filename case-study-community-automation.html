@@ -8,7 +8,7 @@
 <link rel="icon" href="studio/mark.svg">
 <script src="studio/theme.js"></script>
 <link rel="stylesheet" href="studio/site.css">
-<script defer src="studio/site.js"></script><link rel="stylesheet" href="studio/intelligence.css"><link rel="stylesheet" href="studio/acceptance.css"></head>
+<script defer src="studio/site.js"></script><link rel="stylesheet" href="studio/intelligence.css"><link rel="stylesheet" href="studio/acceptance.css"><link rel="stylesheet" href="studio/samples.css"></head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="mast">
 <div class="frame mast-inner"><a class="brand" href="index.html" aria-label="Brandon Duplantier home"><img class="brand-symbol" src="studio/mark.svg" width="35" height="35" alt=""><span>Brandon Duplantier</span></a><a class="mobile-projects" href="index.html#projects">Projects</a><button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" hidden>Menu</button>
@@ -103,7 +103,17 @@
 <span class="legacy-anchor" id="section-15" aria-hidden="true"></span></details>
 <section>
 <p class="eyeline">RELATED WORK</p>
-<div class="related"><a href="case-study-omega.html">Omega</a><a href="case-study-loadout-oracle.html">Loadout Oracle</a></div></section></div></div><div class="frame return-directory"><a class="textlink" href="index.html#projects">← Back to all projects</a></div><div class="frame"><!-- living evidence --><p class="review-date">Last portfolio evidence review: 2026-12-03</p><!-- end living evidence --></div></main>
+<div class="related"><a href="case-study-omega.html">Omega</a><a href="case-study-loadout-oracle.html">Loadout Oracle</a></div></section></div></div><div class="frame return-directory"><a class="textlink" href="index.html#projects">← Back to all projects</a></div><div class="frame"><!-- living evidence --><p class="review-date">Last portfolio evidence review: 2026-12-23</p><section><h2>Repository evidence</h2><div class="module-grid"><article><p class="eyeline">COMMITS</p><h3>5, all on Nov 27, 2026</h3></article><article><p class="eyeline">TRACKED FILES</p><h3>52, including 29 Python files</h3></article><article><p class="eyeline">TEST SOURCE FILES</p><h3>5</h3></article><article><p class="eyeline">DATABASE CHANGES</p><h3>Versioned migration scripts</h3></article></div><p style="margin:24px 0 12px">A test from the private repository: a startup failure report names the step that failed and leaves secrets out.</p><pre style="white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%"><code>def test_startup_traceback_omits_error_text_and_keeps_specific_step():
+    try:
+        with startup_step(&quot;Discord authentication&quot;), startup_step(&quot;Discord command registration&quot;):
+            raise ValueError(&quot;sentinel: bot-token and postgres://account:password@localhost&quot;)
+    except ValueError as error:
+        report = startup_diagnostic(error)
+    assert report[&quot;step&quot;] == &quot;Discord command registration&quot;
+    assert report[&quot;exception&quot;] == &quot;ValueError&quot;
+    assert any(&quot;test_startup_traceback&quot; in location for location in report[&quot;traceback&quot;])
+    assert &quot;password&quot; not in json.dumps(report)
+    assert &quot;bot-token&quot; not in json.dumps(report)</code></pre><p class="review-date">Private checkpoint 0118c91, reviewed 2026-12-23. Counted from the private repository at the checkpoint shown. The tests were read, not run, for this portfolio. Source, records and credentials stay private.</p></section><!-- end living evidence --></div></main>
 <footer class="foot">
 <div class="frame">
 <div><span class="eyeline">CONTACT</span>
