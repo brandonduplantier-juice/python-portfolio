@@ -80,9 +80,9 @@
       "verification": "Existing case study/evidence manifest reviewed; new sample checks recorded separately."
     },
     {
-      "project": "unphucked-money-body-and-life-app",
-      "name": "UNPHUCKED",
-      "case_study": "case-study-unphucked.html",
+      "project": "life-revised-money-body-and-life-app",
+      "name": "Life Revised",
+      "case_study": "case-study-life-revised.html",
       "demonstrated_skills": [
         "React Native",
         "Expo",
@@ -133,12 +133,12 @@
         "business-operations"
       ],
       "curated_samples": [
-        "unphucked-screens",
+        "life-revised-screens",
         "review-undo",
         "offline-replay",
         "known-budget",
         "measured-portion",
-        "unphucked-engineering-brief",
+        "life-revised-engineering-brief",
         "portfolio-test-plan"
       ],
       "existing_public_references": [],
@@ -1122,13 +1122,13 @@
   ],
   "withheld": [
     {
-      "project": "UNPHUCKED",
+      "project": "Life Revised",
       "sample": "Private planning engines, vault internals, native modules and release artifacts",
       "classification": "Must remain private",
       "reason": "Proprietary implementation, security-sensitive details and non-public distribution controls."
     },
     {
-      "project": "UNPHUCKED",
+      "project": "Life Revised",
       "sample": "Later candidate screenshot sets",
       "classification": "Must remain private",
       "reason": "32 captured PNG files have invalid image signatures; not presented as rendered evidence."

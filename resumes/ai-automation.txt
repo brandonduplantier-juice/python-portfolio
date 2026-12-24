@@ -40,7 +40,7 @@ SELECTED PROJECTS
 
 Omega | Directed development of a local Python framework that stores task state in SQLite and separates scheduling, resource limits and approval decisions.
 
-UNPHUCKED | Directed AI-assisted React Native/Django development; defined review, undo and missing-data requirements. Reviewed dated Android candidate evidence, keeping source, automated tests and device acceptance distinct. Independent private project.
+Life Revised | Directed AI-assisted React Native/Django development; defined review, undo and missing-data requirements. Reviewed dated Android candidate evidence, keeping source, automated tests and device acceptance distinct. Independent private project.
 
 EDUCATION AND TRAINING
 

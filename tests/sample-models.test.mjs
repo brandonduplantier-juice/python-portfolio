@@ -53,9 +53,9 @@ test('publication inventory and screenshot provenance remain complete and safe',
   assert.equal(samples.length,28);assert.equal(new Set(samples.map(s=>s.id)).size,28);
   assert.equal(review.projects.length,48);assert.equal(new Set(review.projects.map(p=>p.project)).size,48);
   for(const sample of samples)for(const key of ['source','limitation','safety','sanitization','contribution'])assert.ok(sample[key],sample.id+' '+key);
-  const captures=JSON.parse(readFileSync(new URL('../samples/unphucked-capture-provenance.json',import.meta.url),'utf8'));
+  const captures=JSON.parse(readFileSync(new URL('../samples/life-revised-capture-provenance.json',import.meta.url),'utf8'));
   assert.equal(captures.length,8);
-  for(const capture of captures){const bytes=readFileSync(new URL('../img/unphucked-'+capture.screen+'.png',import.meta.url));assert.equal(bytes.subarray(0,8).toString('hex'),'89504e470d0a1a0a');assert.equal(createHash('sha256').update(bytes).digest('hex'),capture.sha256);}
+  for(const capture of captures){const bytes=readFileSync(new URL('../img/life-revised-'+capture.screen+'.png',import.meta.url));assert.equal(bytes.subarray(0,8).toString('hex'),'89504e470d0a1a0a');assert.equal(createHash('sha256').update(bytes).digest('hex'),capture.sha256);}
 });
 
 test('public HTML remains readable UTF-8 and skill facets are case-consistent',()=>{

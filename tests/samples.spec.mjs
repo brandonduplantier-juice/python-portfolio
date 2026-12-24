@@ -6,7 +6,7 @@ const samples=JSON.parse(readFileSync(new URL('../work-samples.json',import.meta
 for(const width of [320,390,768,1440,2560]) test(`original screenshots, safe gallery states and sample layouts at ${width}`,async({page},info)=>{
   await page.setViewportSize({width,height:1000});await page.emulateMedia({reducedMotion:'reduce'});
   const errors=[];page.on('pageerror',error=>errors.push(error.message));
-  await page.goto(base+'case-study-unphucked.html');await page.evaluate(()=>document.fonts.ready);
+  await page.goto(base+'case-study-life-revised.html');await page.evaluate(()=>document.fonts.ready);
   await expect(page.locator('[id^="section-"]')).toHaveCount(16);
   const gallery=page.locator('[data-phone-gallery]');const heights=[];
   for(const button of await page.locator('[data-screen]').all()) {
@@ -49,8 +49,8 @@ test('all five work-sample facets filter, reset and survive a shareable URL',asy
     }
     await select.selectOption('');
   }
-  await form.locator('[name="project"]').selectOption('unphucked-money-body-and-life-app');
-  await page.reload();await expect(form.locator('[name="project"]')).toHaveValue('unphucked-money-body-and-life-app');
+  await form.locator('[name="project"]').selectOption('life-revised-money-body-and-life-app');
+  await page.reload();await expect(form.locator('[name="project"]')).toHaveValue('life-revised-money-body-and-life-app');
   await form.locator('[name="q"]').fill('unmatchable-zz');await expect(page.locator('#sample-empty')).toBeVisible();
   await form.getByRole('button',{name:'Clear sample filters'}).click();await expect(cards).toHaveCount(samples.length);await expect(form.locator('[name="q"]')).toBeFocused();
 });
@@ -67,7 +67,7 @@ test('review, ambiguous retry, calculations, validation and original Python down
   const event=page.waitForEvent('download');await page.getByRole('link',{name:'Download the previously published Python excerpt'}).click();const file=await(await event).path();expect(readFileSync(file,'utf8')).toContain('def suppress_small');
 });
 
-for(const key of ['unphucked-engineering-brief','portfolio-test-plan']) test(`professional document visibly renders and downloads: ${key}`,async({page},info)=>{
+for(const key of ['life-revised-engineering-brief','portfolio-test-plan']) test(`professional document visibly renders and downloads: ${key}`,async({page},info)=>{
   await page.goto(base+'artifact-viewer.html?artifact='+key);await expect(page.locator('html')).toHaveAttribute('data-pdf-ready','true');
   const canvases=page.locator('canvas[data-rendered="true"]');expect(await canvases.count()).toBeGreaterThan(0);
   for(const canvas of await canvases.all())expect(await canvas.evaluate(c=>{const p=c.getContext('2d').getImageData(0,0,c.width,c.height).data;let ink=0;for(let i=0;i<p.length;i+=4)if(p[i]<180&&p[i+1]<180&&p[i+2]<180)ink++;return ink>1000;})).toBeTruthy();
@@ -79,7 +79,7 @@ test('inventory download, themes, code fallback and no-JS access',async({page,br
   await page.goto(base+'lab.html');await page.locator('.theme').click();const theme=await page.locator('html').getAttribute('data-theme');await page.goto(base+'sample-response-curve.html');await expect(page.locator('html')).toHaveAttribute('data-theme',theme);
   await page.locator('[name="input"]').fill('0');await expect(page.locator('[data-result]')).toContainText('0.0000');await page.locator('[name="input"]').fill('1');await expect(page.locator('[data-result]')).toContainText('1.0000');
   await page.goto(base+'lab.html');const event=page.waitForEvent('download');await page.getByRole('link',{name:'Download sample inventory'}).click();expect(readFileSync(await(await event).path(),'utf8')).toContain('Publication safety');
-  const context=await browser.newContext({javaScriptEnabled:false});const plain=await context.newPage();await plain.goto(base+'lab.html');await expect(plain.locator('.sample-card')).toHaveCount(samples.length);await plain.goto(base+'case-study-unphucked.html');await expect(plain.locator('noscript a[href^="img/unphucked-"]')).toHaveCount(8);await context.close();
+  const context=await browser.newContext({javaScriptEnabled:false});const plain=await context.newPage();await plain.goto(base+'lab.html');await expect(plain.locator('.sample-card')).toHaveCount(samples.length);await plain.goto(base+'case-study-life-revised.html');await expect(plain.locator('noscript a[href^="img/life-revised-"]')).toHaveCount(8);await context.close();
 });
 
 for(const width of [320,1440]) test(`sample feedback preserves surrounding layout at ${width}`,async({page})=>{

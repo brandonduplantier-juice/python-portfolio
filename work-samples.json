@@ -1,9 +1,9 @@
 [
   {
-    "id": "unphucked-screens",
-    "title": "UNPHUCKED: actual Android screens",
+    "id": "life-revised-screens",
+    "title": "Life Revised: actual Android screens",
     "projects": [
-      "unphucked-money-body-and-life-app"
+      "life-revised-money-body-and-life-app"
     ],
     "skills": [
       "Mobile UI/UX",
@@ -17,10 +17,10 @@
     ],
     "type": "Application screenshots",
     "description": "Explore eight genuine Android emulator captures from the internal synthetic-data candidate.",
-    "source": "Private UNPHUCKED acceptance record, source 8e18ca9, November 28–29, 2026.",
+    "source": "Private Life Revised acceptance record, source 8e18ca9, November 28–29, 2026.",
     "limitation": "These are captures of an earlier candidate, not a live application or proof that every current feature works on a device.",
     "body": "",
-    "url": "case-study-unphucked.html#screens",
+    "url": "case-study-life-revised.html#screens",
     "safety": "Approved for public release",
     "sanitization": "Only pre-existing public material or reviewed synthetic captures; no personal records.",
     "contribution": "Product requirements, boundary decisions and AI-assisted development/review; this portfolio example was newly created in December 2026.",
@@ -36,7 +36,7 @@
     "id": "review-undo",
     "title": "Approve, detect a stale proposal, preserve later edits",
     "projects": [
-      "unphucked-money-body-and-life-app"
+      "life-revised-money-body-and-life-app"
     ],
     "skills": [
       "Workflow automation",
@@ -48,7 +48,7 @@
     ],
     "type": "Interactive example",
     "description": "Change a routine estimate, approve once, then try to undo after a later edit.",
-    "source": "New independent example; informed by the reviewed approval/undo contracts in UNPHUCKED.",
+    "source": "New independent example; informed by the reviewed approval/undo contracts in Life Revised.",
     "limitation": "Generic version checks, not the private Autopilot planner. No actions outside this page.",
     "body": "review",
     "url": "sample-review-undo.html",
@@ -67,7 +67,7 @@
     "id": "offline-replay",
     "title": "A lost receipt must not become a duplicate",
     "projects": [
-      "unphucked-money-body-and-life-app",
+      "life-revised-money-body-and-life-app",
       "building-for-a-search-and-rescue-team-in-western-alaska"
     ],
     "skills": [
@@ -80,7 +80,7 @@
     ],
     "type": "Interactive example",
     "description": "Lose a simulated reply after a write, then retry with the same event identity.",
-    "source": "New independent example; reviewed UNPHUCKED offline contract and published CASEVAC duplicate-prevention discussion.",
+    "source": "New independent example; reviewed Life Revised offline contract and published CASEVAC duplicate-prevention discussion.",
     "limitation": "All storage is in page memory. This does not reproduce the encrypted vault, networking or operational deployment.",
     "body": "replay",
     "url": "sample-offline-replay.html",
@@ -99,7 +99,7 @@
     "id": "known-budget",
     "title": "Unknown is different from zero",
     "projects": [
-      "unphucked-money-body-and-life-app"
+      "life-revised-money-body-and-life-app"
     ],
     "skills": [
       "Data validation",
@@ -110,7 +110,7 @@
     ],
     "type": "Interactive example",
     "description": "Clear an amount and see why a remaining-balance figure must become unknown.",
-    "source": "New independent arithmetic example; UNPHUCKED money summary contract.",
+    "source": "New independent arithmetic example; Life Revised money summary contract.",
     "limitation": "Synthetic monthly figures. No bank connection, forecast engine or financial advice.",
     "body": "budget",
     "url": "sample-known-budget.html",
@@ -130,7 +130,7 @@
     "title": "A measured portion, with missing data preserved",
     "projects": [
       "new-normal",
-      "unphucked-money-body-and-life-app"
+      "life-revised-money-body-and-life-app"
     ],
     "skills": [
       "Data processing",
@@ -141,7 +141,7 @@
     ],
     "type": "Interactive example",
     "description": "Scale a known batch total by measured finished weight; keep an unknown nutrient unknown.",
-    "source": "New independent arithmetic example; inspected UNPHUCKED weighedRecipe.ts and existing New Normal recipe evidence.",
+    "source": "New independent arithmetic example; inspected Life Revised weighedRecipe.ts and existing New Normal recipe evidence.",
     "limitation": "Not the private recipe engine, a nutrition database or a clinical tool.",
     "body": "portion",
     "url": "sample-measured-portion.html",
@@ -526,10 +526,10 @@
     ]
   },
   {
-    "id": "unphucked-engineering-brief",
-    "title": "UNPHUCKED engineering evidence brief",
+    "id": "life-revised-engineering-brief",
+    "title": "Life Revised engineering evidence brief",
     "projects": [
-      "unphucked-money-body-and-life-app"
+      "life-revised-money-body-and-life-app"
     ],
     "skills": [
       "Software architecture",
@@ -546,7 +546,7 @@
     "source": "Inspected integration branch 83748c0; candidate source e6aa802; corrected capture source 8e18ca9.",
     "limitation": "A portfolio summary of recorded project evidence, not an independent security certification or a newly rerun application test suite.",
     "body": "",
-    "url": "artifact-viewer.html?artifact=unphucked-engineering-brief",
+    "url": "artifact-viewer.html?artifact=life-revised-engineering-brief",
     "safety": "Approved for public release",
     "sanitization": "Only pre-existing public material or reviewed synthetic captures; no personal records.",
     "contribution": "Product requirements, boundary decisions and AI-assisted development/review; this portfolio example was newly created in December 2026.",
@@ -557,7 +557,7 @@
       "data-analytics",
       "business-operations"
     ],
-    "download": "samples/unphucked-engineering-brief.pdf"
+    "download": "samples/life-revised-engineering-brief.pdf"
   },
   {
     "id": "commerce-boundary",
@@ -628,7 +628,7 @@
     "title": "Test the example, not just the happy path",
     "projects": [
       "field-atlas",
-      "unphucked-money-body-and-life-app",
+      "life-revised-money-body-and-life-app",
       "controller-software"
     ],
     "skills": [

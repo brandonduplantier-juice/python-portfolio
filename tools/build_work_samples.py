@@ -114,15 +114,15 @@ def render(check=False):
     withheld=''.join(f'<li><strong>{e(w["project"])}: {e(w["sample"])}</strong><p>{e(w["classification"])}. {e(w["reason"])}</p></li>' for w in review['withheld'])
     audit=''.join('<tr><td><a href="'+p['case_study']+'">'+e(p['name'])+'</a></td><td>'+e(', '.join(p['demonstrated_skills']))+'</td><td>'+e(p['sample_review'])+'</td><td>'+e(p['decision'])+'</td></tr>' for p in review['projects'])
     updates[ROOT/'sample-inventory.html']=re.sub(r'<title>.*?</title>','<title>Work sample inventory: Brandon Duplantier</title>',head)+f'<main id="main" class="frame inventory-main"><a class="crumb" href="lab.html#work-samples">← Work Samples</a><h1>Evidence and publication inventory</h1><p>Reviewed December 3, 2026. {len(samples)} curated samples; all {len(projects)} project and companion-study records reviewed. Private artifacts without a safe publication basis remain withheld.</p><div class="table-scroll"><table><caption>Curated work samples</caption><thead><tr>'+''.join('<th scope="col">'+x+'</th>' for x in ['Project','Sample / public URL','Type','Skills','Original source','Safety classification','Sanitization','Pathways','Verification'])+'</tr></thead><tbody>'+''.join(table)+'</tbody></table></div><section><h2>Withheld samples</h2><ul>'+withheld+'</ul></section><details><summary>Review of all {len(projects)} projects and companion studies</summary><div class="table-scroll"><table><caption>Project-by-project publication decisions</caption><thead><tr><th scope="col">Project</th><th scope="col">Demonstrated skills</th><th scope="col">Additional sample status</th><th scope="col">Decision</th></tr></thead><tbody>'+audit+'</tbody></table></div></details></main>'+foot
-    from unphucked_showcase import render as showcase
-    updates[ROOT/'case-study-unphucked.html'] = showcase(head, foot, ROOT)
-    old=(ROOT/'case-study-unphucked.html').read_text(encoding='utf-8')
+    from life_revised_showcase import render as showcase
+    updates[ROOT/'case-study-life-revised.html'] = showcase(head, foot, ROOT)
+    old=(ROOT/'case-study-life-revised.html').read_text(encoding='utf-8')
     living=re.search(r'<div class="frame"><!-- living evidence -->.*?<!-- end living evidence --></div>',old,re.S)
     if living:
-        updates[ROOT/'case-study-unphucked.html']=updates[ROOT/'case-study-unphucked.html'].replace('</main>',living[0]+'</main>').replace('</head>','<link rel="stylesheet" href="studio/intelligence.css"></head>')
+        updates[ROOT/'case-study-life-revised.html']=updates[ROOT/'case-study-life-revised.html'].replace('</main>',living[0]+'</main>').replace('</head>','<link rel="stylesheet" href="studio/intelligence.css"></head>')
     # Link each curated example from its real project. Other private artifacts stay withheld.
     for project in projects:
-        if project['file'] == 'case-study-unphucked.html':
+        if project['file'] == 'case-study-life-revised.html':
             continue
         related = [s for s in samples if project['id'] in s['projects']]
         if not related:

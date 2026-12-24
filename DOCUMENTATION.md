@@ -11,7 +11,7 @@ The following map points to existing resources; their contents and authority are
 ## Portfolio and studies
 
 - [index.html](index.html)
-- [case-study-unphucked.html](case-study-unphucked.html)
+- [case-study-life-revised.html](case-study-life-revised.html)
 - [case-study-genomic-ai.html](case-study-genomic-ai.html)
 - [case-study-night-shift.html](case-study-night-shift.html)
 - [case-study-beauty-platform.html](case-study-beauty-platform.html)

@@ -18,7 +18,7 @@ PUBLIC_FOLDERS = {
 
 def build():
     audit()
-    files = [*ROOT.glob("*.html"), ROOT / "resume.pdf", *[ROOT / name for name in ["project-evidence.json", "work-samples.json", "publication-review.json", "unphucked-evidence.json"]]]
+    files = [*ROOT.glob("*.html"), ROOT / "resume.pdf", *[ROOT / name for name in ["project-evidence.json", "work-samples.json", "publication-review.json", "life-revised-evidence.json"]]]
     for folder, extensions in PUBLIC_FOLDERS.items():
         files.extend(path for path in (ROOT / folder).iterdir() if path.suffix in extensions)
     for path in files:

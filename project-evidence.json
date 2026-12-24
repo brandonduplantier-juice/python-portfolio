@@ -130,7 +130,17 @@
       "Game development and simulation",
       "Software and application development"
     ],
-    "last_reviewed": "2026-12-03"
+    "last_reviewed": "2026-12-23",
+    "verified_update": {
+      "summary": "On December 15, 2026 the public repository merged a 1.0 release of the crafting workspace. The 27 commits that day add a guided crafting flow that compares protected strategies, validation of sessions and drafts before a plan is committed, readable layouts on narrow phones, and browser tests on desktop and mobile Chromium.",
+      "status": "Public source at commit 96b938e",
+      "limitations": "I read the commit history for this update. I did not rerun the tests or recheck the hosted app.",
+      "capabilities": [
+        "Flask",
+        "Python",
+        "REST API"
+      ]
+    }
   },
   {
     "id": "beauty-storefront-and-merchant-platform",
@@ -202,7 +212,7 @@
       "Front-end development and UI/UX",
       "Software testing and quality assurance"
     ],
-    "last_reviewed": "2026-12-03",
+    "last_reviewed": "2026-12-23",
     "development_timeline": [
       {
         "date": "2026-12-03",
@@ -214,10 +224,43 @@
         "verification": "Review of the already published portfolio evidence; no new private-app test run.",
         "limitations": "Source and project-specific verification boundaries remain in the case study."
       }
-    ]
+    ],
+    "repository_evidence": {
+      "checkpoint": "888dd16 (storefront) and 81e7e7c (merchant dashboard)",
+      "reviewed": "2026-12-23",
+      "boundary": "Counted from the private repositories at the checkpoints shown. The tests were counted, not run, for this portfolio. Source, records and credentials stay private.",
+      "facts": [
+        {
+          "label": "STOREFRONT COMMITS",
+          "value": "391, Nov 11 to Dec 23, 2026"
+        },
+        {
+          "label": "STOREFRONT FILES",
+          "value": "862, mostly product imagery, with 48 test source files"
+        },
+        {
+          "label": "DASHBOARD COMMITS",
+          "value": "415, Nov 11 to Dec 22, 2026"
+        },
+        {
+          "label": "DASHBOARD FILES",
+          "value": "552, including 248 Python files and 75 test source files"
+        }
+      ]
+    },
+    "verified_update": {
+      "summary": "Since the December 3 review the storefront repository gained 49 commits, most of them scheduled refreshes that copy approved public data from the merchant dashboard, plus saving named looks from the phone view. The dashboard repository gained 5 commits on work branches covering merchant audit and reliability changes and keeping private looks hidden after a review approval.",
+      "status": "Private development, latest commits December 22 and 23",
+      "limitations": "I read commit history only and did not run either test suite. The dashboard changes are on work branches, not its default branch.",
+      "capabilities": [
+        "Python",
+        "Flask",
+        "PostgreSQL"
+      ]
+    }
   },
   {
-    "id": "unphucked-money-body-and-life-app",
+    "id": "life-revised-money-body-and-life-app",
     "title": "Life Revised: Money, Body, and Life App",
     "aliases": [
       "UNPHUCKED"
@@ -277,7 +320,7 @@
       "data-analytics",
       "business-operations"
     ],
-    "file": "case-study-unphucked.html",
+    "file": "case-study-life-revised.html",
     "source": "",
     "presentation": {
       "name": "Life Revised",
@@ -1710,6 +1753,16 @@
       "checks_note": "Three of the 20 tests in the isolation test file, described in plain words.",
       "reviewed": "2026-12-23",
       "boundary": "Counted from the private repository at the checkpoint shown. The tests were read, not run, for this portfolio. Source, records and credentials stay private."
+    },
+    "verified_update": {
+      "summary": "Between December 3 and 7, 2026 the private repository recorded 476 more commits on work branches. They add a layer that interprets a typed request against stored evidence, and a cycle of fresh blind test sets with the repairs recorded after each one. The record keeps unfavorable results: one blind set found the candidate worse than the baseline on misleading answers, and repairs followed.",
+      "status": "Private work branches, latest commit December 7",
+      "limitations": "I read commit history only. No test was rerun, and these branches are not merged into the default branch described above.",
+      "capabilities": [
+        "Python",
+        "SQLite",
+        "Software Architecture"
+      ]
     }
   },
   {

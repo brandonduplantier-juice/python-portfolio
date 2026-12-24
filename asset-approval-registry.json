@@ -11,9 +11,9 @@
       "basis": "Owner-requested Nalaquq title correction; public copy reviewed; existing publication boundary preserved"
     },
     "artifact-viewer.html": {
-      "sha256": "c45748e848a22786bc397199be12b0ae2ee966dfea01e99e1dd60c85637c50ae",
+      "sha256": "825f81ff074888b2e73dba3c4edbb44d51cafa91f83e18aec1a97d04d4ac352f",
       "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "case-study-aging-clock-dashboard.html": {
       "sha256": "b8c3bdb0e1f1d43fcc2efa1ff61fddf9778fe2d352cf38cfa99262a20f5683a6",
@@ -41,9 +41,9 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-beauty-platform.html": {
-      "sha256": "752a3370f776e82d97061e7ce83ad9196ad4beab79389ba15bb96c2f12a0e77c",
+      "sha256": "47626bcac7f2a70d0a62c9192a95bb295ff8929837095392667d05d81d32fb5c",
       "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "case-study-beauty-storefront.html": {
       "sha256": "37b2d7b1164de9cce5a050732e66255f6f0d8d53089e3d5fc8927781bdd59f48",
@@ -76,9 +76,9 @@
       "basis": "Owner-directed December 23 release: slug rename, directory consolidation, Life Revised update and repository evidence; re-bound on the owner's instruction without separate per-file human review"
     },
     "case-study-craftpath.html": {
-      "sha256": "dd8798766a422336ab89986af449b57687dbf3e59d0e6bbbbfeece568aa8c4fa",
+      "sha256": "22ae1a14c9f87395144fc3f58291bc3e2d12b263a661fbcf3b3ef55581193606",
       "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "case-study-dna-methylation.html": {
       "sha256": "426f1d67552f3e02df953d49fb407eacb10f516b64353b4efa413fc20c3317f4",
@@ -111,9 +111,9 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-genomic-ai.html": {
-      "sha256": "c69c69d12f4deb9870ba44fbf80d767a8ebe8ceea84ba467e4a8f87b11e9f591",
+      "sha256": "5c035dcd80881b418ecce73b18234ddd565cd1b4d6cdcfff049fba8739b85b96",
       "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "case-study-global-happiness-dashboard.html": {
       "sha256": "f022a1977a90b4ef2af7d9536c43d753670b0215b2d869df0337b6fc5978b4ea",
@@ -140,6 +140,11 @@
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
+    "case-study-life-revised.html": {
+      "sha256": "d601e7dcb9b428f5800fdf6243539a747bfda08801625094abda6644a68a1bb7",
+      "status": "APPROVED",
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
+    },
     "case-study-loadout-oracle.html": {
       "sha256": "a57e5909bbe8a6cb9feb2ff774d61ae67ffcb357f1d420e4bcc35d77a4f8cbb1",
       "status": "APPROVED",
@@ -161,14 +166,14 @@
       "basis": "Owner-directed December 23 release: slug rename, directory consolidation, Life Revised update and repository evidence; re-bound on the owner's instruction without separate per-file human review"
     },
     "case-study-night-shift.html": {
-      "sha256": "81a8f918c6275313804541e33b645215ac43637930b40a56475eb1d2c3d16fa8",
+      "sha256": "4685792ef274d4a71be988959735b4bc5314d9a0382525df73eb7a179f33e71f",
       "status": "APPROVED",
-      "basis": "Owner-directed December 23 release: slug rename, directory consolidation, Life Revised update and repository evidence; re-bound on the owner's instruction without separate per-file human review"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "case-study-omega.html": {
-      "sha256": "133737e7e91498632afee03b46a1d264d2d7f2a36089ec864245fae7325f6880",
+      "sha256": "bf96e05ef42eafd80614bd30836b062ffe7f6d5f056f29a55c596bbad437dc84",
       "status": "APPROVED",
-      "basis": "Owner-directed December 23 release: slug rename, directory consolidation, Life Revised update and repository evidence; re-bound on the owner's instruction without separate per-file human review"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "case-study-portfolio-intelligence.html": {
       "sha256": "efed5e37bacb8fbf080f17c3b3fd21ad455f73ec1bdfad2886f95cf7dbf95512",
@@ -241,19 +246,14 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-sql-analytics.html": {
-      "sha256": "c8c35b0f6b8f6d52028eeb025fc871a9cf27aa514ad752010d1c49a048077cd3",
+      "sha256": "a2d5e602bbf2003774ce9b8aa0ed93672d1a3c0546da7f47c60c996a23fa08f5",
       "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
-    },
-    "case-study-unphucked.html": {
-      "sha256": "c570d5aa6f0124e4b8f031eba58189ef74e204588e8f1e1fc5484f4ae38554ef",
-      "status": "APPROVED",
-      "basis": "Owner-directed December 23 release: slug rename, directory consolidation, Life Revised update and repository evidence; re-bound on the owner's instruction without separate per-file human review"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "case-study-warframe-research.html": {
-      "sha256": "b660d4d9f9ebd7da9df76db763dac7ed2cc75a2785c234885bf11b26c4aa4066",
+      "sha256": "2734dea80bbfbd426986f76f782e264e22d91f17923afc907e464ab6706c400b",
       "status": "APPROVED",
-      "basis": "Owner-directed December 23 release: slug rename, directory consolidation, Life Revised update and repository evidence; re-bound on the owner's instruction without separate per-file human review"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "img/beauty-storefront-qa.jpg": {
       "sha256": "87065e46709f0f0ec5de4c18f77cc22b44845cd78c6f3fb953e7ac7a8e679008",
@@ -265,10 +265,60 @@
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
+    "img/life-revised-account.png": {
+      "sha256": "c94f47b08bba0d927dbf1f2cdb7129aeccdfc14ef391c2944e3f6ed7c4af8700",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/life-revised-appearance.png": {
+      "sha256": "aa9b4c70bbe2f93e1771998ae76416f732061ecfba2e2e193ed5d0c9e24af651",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/life-revised-body.png": {
+      "sha256": "9e9cb16e5f1420741cbc73df8e584a78e71e1613db9c41db197fb0981bf19685",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/life-revised-coach.png": {
+      "sha256": "21b588618db343a0a233b57e7bfa01a5e045068d311186a486d781f1230c1d06",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/life-revised-life.png": {
+      "sha256": "86adb161243f88a1850f33edff081b6a73b6358af58ff3491f35fac2c71d2ff9",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/life-revised-money-thumb.webp": {
+      "sha256": "ad276ecccb408c8485428d4b4c9475c4dd555781eadb2aceeb08477047da5cac",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/life-revised-money.png": {
+      "sha256": "390c25405997bea790159b3b58ed18f8a7a363a878371e62c9b1f6b2d57f004c",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
     "img/life-revised-screens-20261223.webp": {
       "sha256": "572173ca200e1a4602620da93688ecd2087aa6ab533b58b3150bf890b9355f17",
       "status": "APPROVED",
       "basis": "Owner-directed December 23 release: slug rename, directory consolidation, Life Revised update and repository evidence; re-bound on the owner's instruction without separate per-file human review"
+    },
+    "img/life-revised-today-thumb.webp": {
+      "sha256": "dc4dfd377ff20fe9774073c1e545f9efa11f7ab439861e35b5ab3f609bd2c6b1",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/life-revised-today.png": {
+      "sha256": "16c5865bdb15290dc06ad2332c97bae1a99529857e39dab7805c0a61044dcea9",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "img/life-revised-training.png": {
+      "sha256": "1d92b01b28fdaafbb9dae288abca02a9e11650f82c63a726af77ff09ca69aaa0",
+      "status": "APPROVED",
+      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "img/look-studio-qa-after.jpg": {
       "sha256": "8c75624f1cafad16c95e121bdff914793d52a711b8945e3a2d3a8ac79ac13108",
@@ -315,65 +365,20 @@
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
-    "img/unphucked-account.png": {
-      "sha256": "c94f47b08bba0d927dbf1f2cdb7129aeccdfc14ef391c2944e3f6ed7c4af8700",
-      "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
-    },
-    "img/unphucked-appearance.png": {
-      "sha256": "aa9b4c70bbe2f93e1771998ae76416f732061ecfba2e2e193ed5d0c9e24af651",
-      "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
-    },
-    "img/unphucked-body.png": {
-      "sha256": "9e9cb16e5f1420741cbc73df8e584a78e71e1613db9c41db197fb0981bf19685",
-      "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
-    },
-    "img/unphucked-coach.png": {
-      "sha256": "21b588618db343a0a233b57e7bfa01a5e045068d311186a486d781f1230c1d06",
-      "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
-    },
-    "img/unphucked-life.png": {
-      "sha256": "86adb161243f88a1850f33edff081b6a73b6358af58ff3491f35fac2c71d2ff9",
-      "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
-    },
-    "img/unphucked-money-thumb.webp": {
-      "sha256": "ad276ecccb408c8485428d4b4c9475c4dd555781eadb2aceeb08477047da5cac",
-      "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
-    },
-    "img/unphucked-money.png": {
-      "sha256": "390c25405997bea790159b3b58ed18f8a7a363a878371e62c9b1f6b2d57f004c",
-      "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
-    },
-    "img/unphucked-today-thumb.webp": {
-      "sha256": "dc4dfd377ff20fe9774073c1e545f9efa11f7ab439861e35b5ab3f609bd2c6b1",
-      "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
-    },
-    "img/unphucked-today.png": {
-      "sha256": "16c5865bdb15290dc06ad2332c97bae1a99529857e39dab7805c0a61044dcea9",
-      "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
-    },
-    "img/unphucked-training.png": {
-      "sha256": "1d92b01b28fdaafbb9dae288abca02a9e11650f82c63a726af77ff09ca69aaa0",
-      "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
-    },
     "index.html": {
-      "sha256": "7855cfcf1550d7abaf5d8db7bc5775c5de5c31ee345cc19a1c6f244aa68881b2",
+      "sha256": "4cb1d310669a128346664d453322b4bb56b6db4dc2e743524e7ada4d31e6c444",
       "status": "APPROVED",
-      "basis": "Owner-directed December 23 release: slug rename, directory consolidation, Life Revised update and repository evidence; re-bound on the owner's instruction without separate per-file human review"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "lab.html": {
-      "sha256": "0db6e4437e9c26999cc9818430071a55620afb6d47302f64562f751cc73273a5",
+      "sha256": "80542e90a41e6d1a220a346c21fd42e3cd78d39c2ae473c1b40d40c3bc14c627",
       "status": "APPROVED",
-      "basis": "Owner-directed December 23 release: slug rename, directory consolidation, Life Revised update and repository evidence; re-bound on the owner's instruction without separate per-file human review"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
+    },
+    "life-revised-evidence.json": {
+      "sha256": "89421db66172f2580043e7bd5902fed9f95f814fbeb3d89f1084b735bc8f8f25",
+      "status": "APPROVED",
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "media/look-studio-lighting.mp4": {
       "sha256": "7cf07daa2885870dc71fde044ff30ce68091f8f96e54e80f12541ccf4b4019ca",
@@ -381,9 +386,9 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "pathway-ai-automation.html": {
-      "sha256": "ccbca08cdf28b59aaf9e79872e674e0b44b44c2cecd13ec8f4fd9584aea93756",
+      "sha256": "24be8a1de73c73c2e47e0a14da87ff98ee82a75a02249da06293308e5d814f27",
       "status": "APPROVED",
-      "basis": "Owner-directed December 23 release: slug rename, directory consolidation, Life Revised update and repository evidence; re-bound on the owner's instruction without separate per-file human review"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "pathway-bioinformatics.html": {
       "sha256": "c49ce7628b0e8046901722eaba6011f6f6278cf33f4408b24f5966d2eaf9fcae",
@@ -391,34 +396,34 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "pathway-business-operations.html": {
-      "sha256": "50a8ea5a94073453d980e3ec6126e39d2619254d68733e0733fd9f577eb3e6d4",
+      "sha256": "6a64bf2485d89f1782841f43750efcdf6a01928b9a27302d63ae09dc07b587ad",
       "status": "APPROVED",
-      "basis": "Owner-directed December 23 release: slug rename, directory consolidation, Life Revised update and repository evidence; re-bound on the owner's instruction without separate per-file human review"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "pathway-data-analytics.html": {
-      "sha256": "d8bf42dca509b6b76141c49722ab24bf25f1c3adacf27689218259d4d51d54da",
+      "sha256": "cda7d206c5992b4c1b12691e3c0afbb691197fc654ca0a4f15a9a16056264350",
       "status": "APPROVED",
-      "basis": "Owner-directed December 23 release: slug rename, directory consolidation, Life Revised update and repository evidence; re-bound on the owner's instruction without separate per-file human review"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "pathway-software-engineering.html": {
-      "sha256": "bc7c6251c0cdc80552319a1a048b04a4e1f4e6a494ec96cb17ea9042d342defc",
+      "sha256": "b2f211fe8ce03bb7f7f4c11e883162aa7fa43e99427bc5a3b134b4f1a17b069f",
       "status": "APPROVED",
-      "basis": "Owner-directed December 23 release: slug rename, directory consolidation, Life Revised update and repository evidence; re-bound on the owner's instruction without separate per-file human review"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "pathway-software-qa.html": {
-      "sha256": "56c6f84c794526f6a6c6e75c93f05e28151f862c526c7b9f53e9465635abf745",
+      "sha256": "b1efba53733cd758ae6c6eef1ac2a8a8b07c4f2a0385fe0f849f82a5aa1acd28",
       "status": "APPROVED",
-      "basis": "Owner-directed December 23 release: slug rename, directory consolidation, Life Revised update and repository evidence; re-bound on the owner's instruction without separate per-file human review"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "project-evidence.json": {
-      "sha256": "cec45fa04993a9859cfa3e166faa1b69cd51b64b1aa14ad84dd4fec73162afc7",
+      "sha256": "8f308888a0946cff602607327cdd6b60b16837e3759b825960810d001c06dd67",
       "status": "APPROVED",
-      "basis": "Owner-directed December 23 release: slug rename, directory consolidation, Life Revised update and repository evidence; re-bound on the owner's instruction without separate per-file human review"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "publication-review.json": {
-      "sha256": "77d5392c7f2688b22f3d9425140bdf278c5dfb6fb5eb2e849fdbd333eb4a1667",
+      "sha256": "764753c6f6c2e0ed1b05d9b4d7e9892ecb02e394d9e20d7f5b3627ae46adf38b",
       "status": "APPROVED",
-      "basis": "Owner-directed December 23 release: slug rename, directory consolidation, Life Revised update and repository evidence; re-bound on the owner's instruction without separate per-file human review"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "qualifications.html": {
       "sha256": "44212e02c0c20b14c161bef4497f4282737716419b06b068cba61800d042440d",
@@ -431,14 +436,14 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "resume.pdf": {
-      "sha256": "953928767cbf303ebfb16ef4d3cc93dfaea37f5467a714dc6e5bf639feb33cd5",
+      "sha256": "9d0d6d2f944efe77cc500b46833131a0699157bb4f476f440bb4acf2e6d3a616",
       "status": "APPROVED",
-      "basis": "Owner-requested Nalaquq title correction; public copy reviewed; one-page PDF rendered and exact bytes checked"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "resumes/ai-automation.pdf": {
-      "sha256": "0c27d8743500769a9d7dd8720e54edb039967165b884606cca5839a988ae1299",
+      "sha256": "818059a19a3a58497b143a24481b5f3610e15221ea2b0b35a1b1308e1e6d501e",
       "status": "APPROVED",
-      "basis": "Owner-requested Nalaquq title correction; public copy reviewed; one-page PDF rendered and exact bytes checked"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "resumes/bioinformatics.pdf": {
       "sha256": "c850175bdd0fc3847ff657fc2d27282a49ad12df5c1fe99b9308e6d3315cbc5f",
@@ -456,14 +461,14 @@
       "basis": "Owner-requested Nalaquq title correction; public copy reviewed; one-page PDF rendered and exact bytes checked"
     },
     "resumes/software-engineering.pdf": {
-      "sha256": "953928767cbf303ebfb16ef4d3cc93dfaea37f5467a714dc6e5bf639feb33cd5",
+      "sha256": "9d0d6d2f944efe77cc500b46833131a0699157bb4f476f440bb4acf2e6d3a616",
       "status": "APPROVED",
-      "basis": "Owner-requested Nalaquq title correction; public copy reviewed; one-page PDF rendered and exact bytes checked"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "resumes/software-qa.pdf": {
-      "sha256": "ebd766b9fcdda5a48913f78cce2bf3a3e0922e25c53e4e69d85ae6197d09b605",
+      "sha256": "b4d41e659d6fc1e83497fa984594c30757c574e346a3645864da1a845acb7c13",
       "status": "APPROVED",
-      "basis": "Owner-requested Nalaquq title correction; public copy reviewed; one-page PDF rendered and exact bytes checked"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "sample-beauty-preview.html": {
       "sha256": "0ebd030aa2472ade327d7b4de962d8953ee7a4acf405dc55800e875b64913e7c",
@@ -491,19 +496,19 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "sample-inventory.html": {
-      "sha256": "0e93af42cab8b95e2ba2200618a8bc83d51068a30ba26e3cce96e0885c23bce7",
+      "sha256": "90c24c3cee52aae9f916535c5d7ff1c20d1b2465b426ab4eddd879bc2692c75c",
       "status": "APPROVED",
-      "basis": "Owner-directed December 23 release: slug rename, directory consolidation, Life Revised update and repository evidence; re-bound on the owner's instruction without separate per-file human review"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "sample-known-budget.html": {
-      "sha256": "7f8f4cee4720eb80faca0c8c8bbe008ce5e43853ca3fe7bb010c39a14c1385aa",
+      "sha256": "7469893a85806f775ae405836e910ac63f28eb34cd0fa014afff5cdd176b3c8e",
       "status": "APPROVED",
-      "basis": "Owner-directed December 23 release: slug rename, directory consolidation, Life Revised update and repository evidence; re-bound on the owner's instruction without separate per-file human review"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "sample-measured-portion.html": {
-      "sha256": "128554c4b5744e253a528f152713c4f8f6098e8377c663359b4195e9a8c1618f",
+      "sha256": "f06d7b88ca2b870f778bd4baffb052dcfc556a7d870e704b7002616f874bb4ca",
       "status": "APPROVED",
-      "basis": "Owner-directed December 23 release: slug rename, directory consolidation, Life Revised update and repository evidence; re-bound on the owner's instruction without separate per-file human review"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "sample-merchant-record.html": {
       "sha256": "ac46833b5bff1351c9c49eda65377bf5c55a9f64a6d8a3bbf5a7bcf17d6885f2",
@@ -511,9 +516,9 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "sample-offline-replay.html": {
-      "sha256": "5d65e4e49696824da6fd426b9f507fc09831625271e77698ebd7acf0536b6da6",
+      "sha256": "d7151f5e3b0c422e3a0b78b6ff0bdeb3f4d19b0e934b60d13e65a067876d60c7",
       "status": "APPROVED",
-      "basis": "Owner-directed December 23 release: slug rename, directory consolidation, Life Revised update and repository evidence; re-bound on the owner's instruction without separate per-file human review"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "sample-resource-gate.html": {
       "sha256": "25f10e50b8cc8e12ae3fc898c47b21b8a6a414a638ec6ddcb78a398a58618859",
@@ -526,49 +531,49 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "sample-review-undo.html": {
-      "sha256": "146c2210285e484775c6864536bad57242f23e49718348c63c805e7eedf2c399",
+      "sha256": "1c75fa381fcdf1a88967ec3262bac59f9d3feb65d5d679d5c25793cf73460df0",
       "status": "APPROVED",
-      "basis": "Owner-directed December 23 release: slug rename, directory consolidation, Life Revised update and repository evidence; re-bound on the owner's instruction without separate per-file human review"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "sample-small-counts.html": {
       "sha256": "136ca653ac6205a01e12ccb99c015f05a0c42094631afcc8b0fc2fb0b4145399",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
-    "samples/portfolio-test-plan.pdf": {
-      "sha256": "f99a77b724edf0fc55da3b4dcb5b54be94ff49739c97606f883b183ae2791d0f",
+    "samples/life-revised-capture-provenance.json": {
+      "sha256": "2834b790edd6a48621665bdd098f22084cbcba73de5cac406f84a8c3cc1ebf72",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+    },
+    "samples/life-revised-engineering-brief.pdf": {
+      "sha256": "6ba41d3c2a2cdda3e65fd0c0b80d502a3d0177d24248f3925eb2de6f795b92fd",
+      "status": "APPROVED",
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
+    },
+    "samples/portfolio-test-plan.pdf": {
+      "sha256": "44293d4216133c29cb19abc434f9341e4c31c4b99be3f66cda3d6c3958cd6d5b",
+      "status": "APPROVED",
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "samples/small-counts.py": {
       "sha256": "8e8002990d4da27ac9162f02c67bc3cd7e2b6beff81ea696075adfe743af60bd",
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
-    "samples/unphucked-capture-provenance.json": {
-      "sha256": "2834b790edd6a48621665bdd098f22084cbcba73de5cac406f84a8c3cc1ebf72",
-      "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
-    },
-    "samples/unphucked-engineering-brief.pdf": {
-      "sha256": "b707e15d87af5efaa266885e97a7e64adbddf9604b5e9b345f638a2d1a4ad936",
-      "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
-    },
     "samples/work-sample-inventory.csv": {
-      "sha256": "5aa008493e7edb8d455ac3000983d72b830d15c154739e46b08734f8bb7baffc",
+      "sha256": "5cc808ab952d69dcf36d2edee6af19420d5e4869f3830c3160369835c9b75519",
       "status": "APPROVED",
-      "basis": "Owner-directed December 23 release: slug rename, directory consolidation, Life Revised update and repository evidence; re-bound on the owner's instruction without separate per-file human review"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "skills.html": {
-      "sha256": "6d8ac258bbb12aa0b85dfdae5ed97ed72f6a3de5e2f107ebbea30b15daf59cb9",
+      "sha256": "c0056a4ebeb1cb8d3e346c3c0a2079f8ad890bff8f6fcc0a7d3cd54805b34d5c",
       "status": "APPROVED",
-      "basis": "Owner-directed December 23 release: slug rename, directory consolidation, Life Revised update and repository evidence; re-bound on the owner's instruction without separate per-file human review"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "studio/acceptance.css": {
-      "sha256": "8cc589952634e6e03b106e9106f225aed27ebef28c7b900515d20a6e2926a184",
+      "sha256": "ac2615361412170c52176c0753ac9c04745a42228263b46fa5a0c217497a0a4c",
       "status": "APPROVED",
-      "basis": "Focused typography, hierarchy and navigation refinements under owner acceptance-audit authorization."
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "studio/beauty-models.mjs": {
       "sha256": "3c2ca693b015e1268318a008fe77579e1beddb7f00e973e5ff708459c2cc7f36",
@@ -586,9 +591,9 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "studio/capabilities.json": {
-      "sha256": "7f986a6e5a65ea43d11d5b4dc0d8b4a300541e2684bcd442a88155b062f45cad",
+      "sha256": "62c28fd803d75b8739f71fa95bc328e5c4995574b34bab357731598056e8982e",
       "status": "APPROVED",
-      "basis": "Owner-directed December 23 release: slug rename, directory consolidation, Life Revised update and repository evidence; re-bound on the owner's instruction without separate per-file human review"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "studio/directory.js": {
       "sha256": "e428ceaae8a353419684a9b52efd16a27ffac4d863dfaa6bb63f085b7ddf448a",
@@ -681,9 +686,9 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "studio/samples.css": {
-      "sha256": "2719f7db5f2af282b3eb3ffec1cc42627282c91584b03a952ed8ee923a420819",
+      "sha256": "f13ec9887159b73a2b3eaa0373d18ca869ee5470232e07ce2d186f788f79dc5f",
       "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "studio/samples.js": {
       "sha256": "b292e798fe416198f84b7373717f04f1b841298439cfc077998729a6edf3315f",
@@ -710,20 +715,15 @@
       "status": "APPROVED",
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
-    "unphucked-evidence.json": {
-      "sha256": "ec4e35c8e28f456b2c59e0b6ba0bd24924148e3148a02ac85f713e940b354bc0",
-      "status": "APPROVED",
-      "basis": "Owner-directed December 23 release: slug rename, directory consolidation, Life Revised update and repository evidence; re-bound on the owner's instruction without separate per-file human review"
-    },
     "work-samples.json": {
-      "sha256": "b1e5d13bc4c6523053e51a4ada2ee074653e9a29af1776bac0ec721a09fbbc06",
+      "sha256": "ce1c3339590a815af399b974b985d3ee0420a852b525a45547125137ba1b83b0",
       "status": "APPROVED",
-      "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "work.html": {
-      "sha256": "bb977f83984979caecc40bcaebce05892081cdd1d51796afebb00df47fbf00c2",
+      "sha256": "1d439447ed387b6c56e4ed3eab13b76a9d186625928bc5251ee6d43755c7f643",
       "status": "APPROVED",
-      "basis": "Owner-directed December 23 release: slug rename, directory consolidation, Life Revised update and repository evidence; re-bound on the owner's instruction without separate per-file human review"
+      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     }
   },
   "restricted_asset_groups": [

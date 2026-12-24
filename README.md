@@ -14,7 +14,7 @@ The public portfolio includes case studies of deployed applications and developm
 - [Loadout Oracle](https://github.com/brandonduplantier-juice/loadout-oracle) - game inventory integration and loadout analysis.
 - [CraftPath](https://github.com/brandonduplantier-juice/CraftPath) - crafting probability and decision-support tooling.
 - [Beauty storefront and merchant platform](case-study-beauty-platform.html) - commerce and operations case study.
-- [Unphucked](case-study-unphucked.html) - mobile product and privacy architecture case study.
+- [Life Revised](case-study-life-revised.html) - mobile product and privacy architecture case study.
 - [Night Shift](case-study-night-shift.html) - game development case study.
 - [Genomic AI](case-study-genomic-ai.html) - experimental variant-effect prediction and baseline comparison.
 

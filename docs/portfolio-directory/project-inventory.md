@@ -12,7 +12,7 @@ The comparison covers 44 distinct homepage revisions reachable in the fetched po
 | --- | --- | --- |
 | [Loadout Oracle](https://brandonpython.netlify.app/case-study-loadout-oracle) | Public source | Archive |
 | [Beauty merchant platform](https://brandonpython.netlify.app/case-study-beauty-platform) | Private development | Archive |
-| [UNPHUCKED](https://brandonpython.netlify.app/case-study-unphucked) | Private Android beta | Archive |
+| [Life Revised](https://brandonpython.netlify.app/case-study-life-revised) | Private Android beta | Archive |
 | [New Normal](https://brandonpython.netlify.app/case-study-new-normal) | Private Android beta | Featured and in archive |
 
 ## Game development and simulation

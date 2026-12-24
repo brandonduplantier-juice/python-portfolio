@@ -110,6 +110,6 @@ test("recruiter entry points are prominent and the lead selection is intentional
  assert.ok(home.includes('Senior Software Engineer')); assert.ok(home.includes('At Nalaquq, LLC'));
  for(const target of ['lab.html#work-samples','resume-viewer.html?resume=general','case-study-look-studio.html','case-study-portfolio-intelligence.html','case-study-field-atlas.html'])assert.ok(home.includes('href="'+target+'"'),target);
  const selected=[...home.matchAll(/<!-- project-copy: ([a-z0-9-]+) -->/g)].map(m=>m[1]);
- assert.deepEqual(selected,['building-for-a-search-and-rescue-team-in-western-alaska','unphucked-money-body-and-life-app','omega']);
+ assert.deepEqual(selected,['building-for-a-search-and-rescue-team-in-western-alaska','life-revised-money-body-and-life-app','omega']);
  assert.ok(home.indexOf('id="sample-entry"')<home.indexOf('id="selected-heading"'));
 });

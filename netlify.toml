@@ -21,3 +21,14 @@
   [headers.values]
     Content-Type = "text/javascript; charset=utf-8"
     X-Content-Type-Options = "nosniff"
+
+# The app was renamed Life Revised on December 23, 2026. Keep old links working.
+[[redirects]]
+  from = "/case-study-unphucked"
+  to = "/case-study-life-revised"
+  status = 301
+
+[[redirects]]
+  from = "/case-study-unphucked.html"
+  to = "/case-study-life-revised"
+  status = 301

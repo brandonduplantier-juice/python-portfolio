@@ -14,11 +14,11 @@ main p{max-width:75ch}
 .supporting-work ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .supporting-work li{margin:0}
 .featured-grid>.omega-feature{display:block}.featured-grid .omega-art{min-height:320px;padding:28px}
-.featured-grid .unphucked-feature .project-art{min-height:320px;max-height:380px}
+.featured-grid .life-revised-feature .project-art{min-height:320px;max-height:380px}
 .beauty-related{font-size:.9rem}
 .case-sections>section>p{max-width:75ch}.case-sections>section>ul{max-width:75ch;padding-left:24px;line-height:1.8}
 .eyeline,.availability,.atlas-bar,.atlas-index,.project-meta,.caption,.crumb,.scope{font-size:.78rem}
 .project .skill{font-size:.8rem}
 @media(min-width:761px) and (max-width:1100px){.brand>span{display:none}#main-nav{gap:16px}#main-nav a{font-size:.82rem}.mast-end{gap:10px}}
-@media(max-width:760px){.hero .intro h1{font-size:clamp(3.8rem,14vw,6rem)}.sample-entry,.supporting-work{grid-template-columns:minmax(0,1fr)}.sample-entry-links a,.supporting-work li a{padding-block:18px}.hero .actions{flex-wrap:wrap}.contribution-note{font-size:.875rem}.featured-grid .omega-art{min-height:240px}.featured-grid .unphucked-feature .project-art{min-height:300px}}
+@media(max-width:760px){.hero .intro h1{font-size:clamp(3.8rem,14vw,6rem)}.sample-entry,.supporting-work{grid-template-columns:minmax(0,1fr)}.sample-entry-links a,.supporting-work li a{padding-block:18px}.hero .actions{flex-wrap:wrap}.contribution-note{font-size:.875rem}.featured-grid .omega-art{min-height:240px}.featured-grid .life-revised-feature .project-art{min-height:300px}}
 @media(prefers-reduced-motion:no-preference){.sample-entry-links strong,.supporting-work strong{transition:color 150ms ease}}
