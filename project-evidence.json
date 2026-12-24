@@ -953,8 +953,18 @@
       "Software and application development",
       "Software testing and quality assurance"
     ],
-    "last_reviewed": "2026-12-03",
+    "last_reviewed": "2026-12-23",
     "development_timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "Add repository counts",
+        "problem": "The page described the work but gave a reader nothing to count.",
+        "challenge": "Show scale without exposing anything covered by the organization's confidentiality terms.",
+        "decision": "Publish counts and already-approved behaviors only. No code, names or infrastructure.",
+        "implemented": "A repository evidence block with commit, branch, file and test module counts.",
+        "verification": "Counted from my working copy of the private repository, last synced August 6, 2026.",
+        "limitations": "Later work is not counted. Tests were not rerun for this portfolio."
+      },
       {
         "date": "2026-12-03",
         "title": "Review the engineering evidence",
@@ -965,7 +975,38 @@
         "verification": "Review of the already published portfolio evidence; no new private-app test run.",
         "limitations": "Source and project-specific verification boundaries remain in the case study."
       }
-    ]
+    ],
+    "repository_evidence": {
+      "source_note": "Counted on December 23, 2026 from my working copy of the organization's private repository, last synced August 6, 2026.",
+      "checkpoint": "",
+      "reviewed": "2026-12-23",
+      "boundary": "Work after that sync is not counted here. The tests were read, not rerun, for this portfolio. No code, names, addresses, infrastructure details or mission data are shown.",
+      "facts": [
+        {
+          "label": "MY COMMITS",
+          "value": "46, July 8 to 22, 2026"
+        },
+        {
+          "label": "FEATURE BRANCHES",
+          "value": "5, plus 2 documentation commits merged to the main line"
+        },
+        {
+          "label": "FILES CHANGED",
+          "value": "72 across the branches, 55 of them Python"
+        },
+        {
+          "label": "TEST MODULES",
+          "value": "9"
+        }
+      ],
+      "checks": [
+        "A map marker left as a blank template never files a casualty request, and a partly filled one keeps what the responder typed.",
+        "The crew board refuses access when its sign-in check cannot be completed.",
+        "The callout report shows raw counts only until enough records exist, and hides any count small enough to identify a person.",
+        "The coverage model reports a probability and does not mark an area as searched."
+      ],
+      "checks_note": "Behaviors already described in this case study, each covered by one of the nine test modules."
+    }
   },
   {
     "id": "alterations-client-analytics",

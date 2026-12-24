@@ -191,9 +191,9 @@
       "basis": "Existing reviewed production asset or sanitized asset reviewed under owner conditional approval"
     },
     "case-study-qsar.html": {
-      "sha256": "4b0c3e86befe28d08a2fbefa7196abc5981e767585b11cb7aadb0d9fa41b4117",
+      "sha256": "188dd17759b6100763277f62de66ae724ac77eb87910c29bc3f3d3d0e3ccefaf",
       "status": "APPROVED",
-      "basis": "Owner-requested Nalaquq title correction; public copy reviewed; existing publication boundary preserved"
+      "basis": "Owner-directed December 23 third release: search and rescue repository counts; re-bound on the owner's instruction without separate per-file human review"
     },
     "case-study-readmission-excel.html": {
       "sha256": "5aeef94c304cf83d612bccb78d8913e04eb7ca87f5c7fd9f15b8ffaf8c875022",
@@ -416,9 +416,9 @@
       "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
     },
     "project-evidence.json": {
-      "sha256": "8f308888a0946cff602607327cdd6b60b16837e3759b825960810d001c06dd67",
+      "sha256": "6118cd5b36adc4131b4114763eb69925884cf0878f749d92084bb2ba7431415b",
       "status": "APPROVED",
-      "basis": "Owner-directed December 23 second release: Life Revised rename completed, PDFs rebuilt, project refresh; re-bound on the owner's instruction without separate per-file human review"
+      "basis": "Owner-directed December 23 third release: search and rescue repository counts; re-bound on the owner's instruction without separate per-file human review"
     },
     "publication-review.json": {
       "sha256": "764753c6f6c2e0ed1b05d9b4d7e9892ecb02e394d9e20d7f5b3627ae46adf38b",
